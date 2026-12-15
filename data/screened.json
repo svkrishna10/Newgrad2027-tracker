@@ -637,6 +637,18 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:accenturefederalservices:4714235006": {
+"classes": [],
+"clearance": "TS/SCI",
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+1.0
+],
+"yoe_specific": []
+},
 "greenhouse:accenturefederalservices:4714349006": {
 "classes": [],
 "clearance": "Public Trust",
@@ -1840,6 +1852,16 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:accenturefederalservices:4734719006": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:accenturefederalservices:4734864006": {
 "classes": [],
 "clearance": "Secret",
@@ -2526,6 +2548,18 @@
 "seen": "2026-12-14",
 "v": 1,
 "yoe_general": [],
+"yoe_specific": []
+},
+"greenhouse:altentechnologyusa:5324856007": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+7.0
+],
 "yoe_specific": []
 },
 "greenhouse:altentechnologyusa:5327218007": {
@@ -3920,6 +3954,29 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:andurilindustries:5327668007": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+2.0,
+2.0
+],
+"yoe_specific": []
+},
+"greenhouse:andurilindustries:5327747007": {
+"classes": [],
+"clearance": "Clearance",
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:anthropic:5206870008": {
 "classes": [],
 "clearance": null,
@@ -5116,6 +5173,16 @@
 1.0,
 1.0
 ]
+},
+"greenhouse:axle:5323298007": {
+"classes": [],
+"clearance": null,
+"degree": "PhD",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
 },
 "greenhouse:axon:7822062003": {
 "classes": [],
@@ -6801,6 +6868,18 @@
 "yoe_specific": [
 3.0
 ]
+},
+"greenhouse:cssmerge:8967076002": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+4.0
+],
+"yoe_specific": []
 },
 "greenhouse:cssmerge:8967463002": {
 "classes": [],
@@ -9786,6 +9865,18 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:grvty:4554780009": {
+"classes": [],
+"clearance": "Clearance",
+"degree": "BS/MS/PhD",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+3.0
+],
+"yoe_specific": []
+},
 "greenhouse:guidepointsecurity:6209861004": {
 "classes": [],
 "clearance": "TS/SCI",
@@ -10688,6 +10779,18 @@
 "seen": "2026-12-14",
 "v": 1,
 "yoe_general": [],
+"yoe_specific": []
+},
+"greenhouse:inversionspace:4714666005": {
+"classes": [],
+"clearance": "Top Secret",
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+1.0
+],
 "yoe_specific": []
 },
 "greenhouse:ionq:6285309004": {
@@ -13785,6 +13888,18 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:robinhood:8348044": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+5.0
+]
+},
 "greenhouse:robinhood:8355577": {
 "classes": [],
 "clearance": null,
@@ -14065,7 +14180,7 @@
 "clearance": null,
 "degree": "BS/MS/PhD",
 "ng_text": "",
-"seen": "2026-12-14",
+"seen": "2026-12-15",
 "v": 1,
 "yoe_general": [
 4.0
@@ -14562,7 +14677,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-14",
+"seen": "2026-12-15",
 "v": 1,
 "yoe_general": [
 8.0
@@ -17723,6 +17838,19 @@
 1.0
 ]
 },
+"greenhouse:spacex:8987261002": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+2.0,
+1.0
+],
+"yoe_specific": []
+},
 "greenhouse:sparksoftcorporation:5281686007": {
 "classes": [],
 "clearance": "Public Trust",
@@ -18712,6 +18840,16 @@
 10.0
 ]
 },
+"greenhouse:tenstorrent:5227711007": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:tenstorrent:5227720007": {
 "classes": [],
 "clearance": null,
@@ -18812,6 +18950,16 @@
 "yoe_general": [
 7.0
 ],
+"yoe_specific": []
+},
+"greenhouse:tenstorrent:5324902007": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [],
 "yoe_specific": []
 },
 "greenhouse:terranorbitalcorporation:4464814009": {
@@ -25907,6 +26055,18 @@
 ],
 "yoe_specific": []
 },
+"smartrecruiters:BostonEngineeringCorporation:744000167300583": {
+"classes": [],
+"clearance": "Clearance",
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+3.0
+]
+},
 "smartrecruiters:BryceTech:744000148599209": {
 "classes": [],
 "clearance": "TS/SCI",
@@ -26051,6 +26211,18 @@
 "seen": "2026-12-14",
 "v": 1,
 "yoe_general": [],
+"yoe_specific": []
+},
+"smartrecruiters:CityofPhiladelphia:744000167294247": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+3.0
+],
 "yoe_specific": []
 },
 "smartrecruiters:Cricut:744000155306769": {
@@ -28295,6 +28467,18 @@
 "yoe_specific": [
 15.0
 ]
+},
+"workable:credence:E6104E99C6": {
+"classes": [],
+"clearance": "Secret",
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-15",
+"v": 1,
+"yoe_general": [
+3.0
+],
+"yoe_specific": []
 },
 "workable:cwill-us:1BC6285A3C": {
 "classes": [

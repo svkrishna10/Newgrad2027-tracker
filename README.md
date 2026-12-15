@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 590 open roles (514 listed below) · 590 new this week
+### 582 open roles (507 listed below) · 582 new this week
 
-5,321 employers tracked · data as of Dec 15, 2026 at 18:10 UTC
+5,321 employers tracked · data as of Dec 15, 2026 at 21:31 UTC
 
-[New Grad: 167](#section-new-grad) · [Program: 11](#section-program) · [Entry level: 96](#section-level) · [Entry level (posting): 145](#section-text) · [Hardware: 171](#section-hardware)
+[New Grad: 166](#section-new-grad) · [Program: 10](#section-program) · [Entry level: 95](#section-level) · [Entry level (posting): 143](#section-text) · [Hardware: 168](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 129 · New Grad 2026: 27 · Not stated: 445_
+_Graduating class named by the employer: New Grad 2027: 128 · New Grad 2026: 24 · Not stated: 438_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -60,7 +60,7 @@ Only about **1 in 50** entry-level tech postings says "new grad" in the title. T
 
 <a id="section-new-grad"></a>
 
-## 🎓 New Grad & Early Career  (154)
+## 🎓 New Grad & Early Career  (153)
 
 _The employer's own title says new grad, new college grad (NCG), university/college grad, early career, entry level, or names a graduating class. The strongest evidence there is._
 
@@ -117,7 +117,6 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 | Fortinet ✓ | Early Careers: Embedded Software Developer 🛂 🆕 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24852) | Sunnyvale, CA, United States | Early Careers · asks 0 yrs | Nov 02, 2026 |
 | Amazon ✓ | Software Development Engineer (Database) Early Career- 2027 (US) 🆕 | [Apply](https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) | Seattle, Washington, USA | Early Career · Class of 2027 | Oct 30, 2026 |
 | Northwood Space | Software Engineer- Early Career (Platform) 🇺🇸 🆕 | [Apply](https://jobs.ashbyhq.com/northwoodspace/f7b9e8d5-7368-4a54-b445-ff647f12b1b6) | Torrance, CA | Early Career · asks 0 yrs | Oct 29, 2026 |
-| JND | [Entry Level] Software Tester (2605-3) 🆕 | [Apply](https://jnd-inc.breezy.hr/p/5b8c79658b3a-entry-level-software-tester-2605-3) | Plano, TX | Entry Level | Oct 27, 2026 |
 | Hearst | 2027 Hearst AI Newsroom Developer Fellowship Program 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466321009) | Albany +17 more | 2027 in title · Class of 2027 | Oct 26, 2026 |
 | Fortinet ✓ | Early Careers: AI Automation Engineer 🛂 🆕 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24771) | Sunnyvale, CA, United States | Early Careers | Oct 23, 2026 |
 | Rendezvous Robotics | Flight Software Engineer (Early Career) 🆕 | [Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009) | Golden, CO | Early Career · Class of 2027 · asks 2+ yrs | Oct 22, 2026 |
@@ -209,7 +208,7 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 | Headlands Tech Holdings | Quantitative Researcher – New Grad 🆕 | [Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009) | Amsterdam; Chicago; London; New York | New Grad | May 29, 2026 |
 | Julius AI | Software Engineer - Product (New Grad) 🆕 | [Apply](https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6) | San Francisco, CA | New Grad | May 21, 2026 |
 | Sigma Computing ✓ | Software Engineer (New Grad Program) 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003) | San Francisco, CA and New York City, NY | New Grad | Apr 06, 2026 |
-| Aquatic Capital Management | Quantitative Researcher, Early Career ⚠️ 🆕 | [Apply](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002) | Chicago; New York | Early Career · Class of 2026/2027 · asks 3+ yrs | Apr 01, 2026 |
+| Aquatic Capital Management | Quantitative Researcher, Early Career ⚠️ 🆕 | [Apply](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002) | Chicago; New York | Early Career · Class of 2027 · asks 3+ yrs | Apr 01, 2026 |
 | True Anomaly | Software Engineer I, Full Stack (New Grad) 🇺🇸 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007) | Denver, CO; Long Beach, CA | New Grad · asks 0 yrs | Mar 27, 2026 |
 | Ellipsis Labs | Software Engineer - 2027 New Grads 🆕 | [Apply](https://jobs.ashbyhq.com/ellipsislabs/256c2ec2-01c8-4ff6-9ad0-b926fe40472d) | New York, New York | New Grads · Class of 2027 | Mar 26, 2026 |
 | Latitude | Entry Level Software Consultant (Data/Databases) 🆕 | [Apply](https://jobs.lever.co/latitudeinc/097d57a4-c69f-4a0b-9350-61bf9fea0434) | Baltimore, MD | Entry Level | Mar 26, 2026 |
@@ -223,7 +222,7 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 
 <a id="section-program"></a>
 
-## 🔁 Graduate Programs, Rotations & Residencies  (11)
+## 🔁 Graduate Programs, Rotations & Residencies  (10)
 
 _Structured programs for recent graduates: graduate schemes, rotational and development programs, AI residencies, and roles posted on a company's dedicated university-hiring site._
 
@@ -236,14 +235,13 @@ _Structured programs for recent graduates: graduate schemes, rotational and deve
 | Normal Computing | AI Research Resident (Algorithms Codesign) 🆕 | [Apply](https://jobs.ashbyhq.com/NormalComputing/edfcbcf6-047f-4c12-801b-c78b199e0080) | New York, NY | Research Resident | Oct 27, 2026 |
 | RoboForce | AI Resident 🎓PhD 🆕 | [Apply](https://job-boards.greenhouse.io/roboforce/jobs/5459229008) | Milpitas, CA | AI Resident | Oct 20, 2026 |
 | Constant Contact ✓ | Software Engineering Development Program - Hybrid from Waltham, MA 🆕 | [Apply](https://job-boards.greenhouse.io/constantcontact/jobs/8212432) | Waltham, MA | Engineering Development Program | Oct 05, 2026 |
-| Texas Instruments ✓ | Career Accelerator Program - Data Engineer 🆕 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015894) | Richardson, TX, United States | Career Accelerator Program | Sep 15, 2026 |
 | Normal Computing | AI Research Resident 🆕 | [Apply](https://jobs.ashbyhq.com/NormalComputing/975c754f-e5dd-4137-9e3e-63c81405d84f) | New York, NY | Research Resident | Aug 19, 2026 |
 | PMG | Graduate Leadership Program - AI & Software Engineering (June Start) 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/pmg/jobs/8587038002) | Dallas, Texas | Graduate Leadership Program | Jul 20, 2026 |
 | 1X | AI Residency 🆕 | [Apply](https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57) | San Carlos, CA | AI Residency | Jun 17, 2026 |
 
 <a id="section-level"></a>
 
-## 🟢 Entry Level: Level I · Associate · Junior  (96)
+## 🟢 Entry Level: Level I · Associate · Junior  (95)
 
 _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, Junior Developer) and the posting doesn't ask for 3+ years. Open to new grads in practice, though not exclusively for them._
 
@@ -332,7 +330,6 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | WebFX | Jr. Business Data Analyst 🆕 | [Apply](https://jobs.ashbyhq.com/webfx/8a29234f-1b15-4f4f-ac20-a38b650fc72c) | Harrisburg, PA | Jr. | Sep 14, 2026 |
 | mthree | Junior Software Engineer 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713126006) | USA | Junior | Sep 14, 2026 |
 | GRVTY | Junior Software Engineer 🇺🇸 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4401839009) | Aurora +5 more | Junior · asks 2+ yrs | Sep 10, 2026 |
-| Aechelon Technology | Associate Platform Engineer 🆕 | [Apply](https://job-boards.greenhouse.io/aechelontechnology/jobs/5407414008) | South San Francisco, California | Associate Platform | Sep 04, 2026 |
 | Garner Health | Associate Software Engineer 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004) | New York City, New York | Associate Software · Class of 2027 | Sep 04, 2026 |
 | Accenture ✓ | Associate Software Engineer-Hire-to-Train Program (Pega) 🇺🇸 🔒 🆕 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4711147006?gh_jid=4711147006) | Washington, DC | Associate Software | Sep 03, 2026 |
 | City of Philadelphia ✓ | Junior Cloud Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759) | Philadelph​ia, PA, United States | Junior | Aug 31, 2026 |
@@ -348,7 +345,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 
 <a id="section-text"></a>
 
-## 📄 Entry Level by Posting: the posting asks for little or no experience  (125)
+## 📄 Entry Level by Posting: the posting asks for little or no experience  (124)
 
 _The title says nothing about level, but the posting itself asks for at most 1 year of experience (or explicitly welcomes recent graduates). Read once from the posting text and cited in the last column._
 
@@ -361,7 +358,6 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | Meow | Software Engineer 🛂 🆕 | [Apply](https://jobs.ashbyhq.com/meow/09ed72a6-32f0-4215-bd13-c23ac18c87e1) | New York City | Posting asks 1+ yr | Dec 14, 2026 |
 | eClerx ✓ | AI Engineer 🆕 | [Apply](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124) | New York, New York, United States | Posting: "no experience required" | Dec 14, 2026 |
 | Roblox ✓ | Software Engineer, Identity and Access Management 🆕 | [Apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) | San Mateo, CA, United States | Posting asks 1+ yr | Dec 11, 2026 |
-| Experian | Software Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/Experian/744000166670489) | United States +2 more | Posting asks 1+ yr | Dec 11, 2026 |
 | 42dot | Machine Learning Engineer, Autonomy 🆕 | [Apply](https://jobs.ashbyhq.com/42dot/a3788235-4a51-492c-abfd-23b89d6dd411) | Sunnyvale, United States | Posting asks 1+ yr | Dec 10, 2026 |
 | SpaceX | Software Engineer, C++ - Top Secret Clearance 🔒 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) | Hawthorne, CA | Posting asks 1+ yr | Dec 10, 2026 |
 | Zoox ✓ | Software Systems Engineer - Software Health and Complexity 🆕 | [Apply](https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3) | Foster City, CA | Posting asks 1+ yr | Dec 10, 2026 |
@@ -404,12 +400,10 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | Verkada ✓ | Backend Engineer - Connectivity 🆕 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5296748007) | San Mateo, CA United States | Posting asks 1+ yr | Nov 16, 2026 |
 | Mach Industries | Security Engineer 🛂 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4507989009) | Huntington Beach +2 more | Posting asks 1+ yr | Nov 15, 2026 |
 | Voyager Technologies | Machine Learning Engineer 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4506412009) | El Segundo, CA | Posting: "no experience required" | Nov 13, 2026 |
-| Planet Technologies | Data Analyst 🔒 🆕 | [Apply](https://jobs.lever.co/planettechnologies/38ff5246-4074-4e57-ae32-07b8d7802fe5) | Washington, DC | Posting asks 1+ yr | Nov 13, 2026 |
 | Emerson Electric | Software Engineer - Applied AI 🛂 🆕 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909) | Austin, TX, United States | Posting: "no experience required" | Nov 13, 2026 |
 | Air | Data Engineer - Analytics 🇺🇸 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/air/jobs/4504874009) | Pittsburgh, Pennsylvan​ia, United States | Posting asks 1+ yr | Nov 12, 2026 |
 | Empire State Realty Trust | Applied AI Engineer 🆕 | [Apply](https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267) | New York, New York, United States | Posting: "no experience required" | Nov 12, 2026 |
 | Lila Sciences | ML Research Engineer, Performance Optimization 🆕 | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4455701009) | Cambridge, MA USA; San Francisco, CA USA | Posting asks 1+ yr | Nov 10, 2026 |
-| Roblox ✓ | Software Engineer, ROS Open Platform & AI Enablement 🆕 | [Apply](https://careers.roblox.com/jobs/8356764?gh_jid=8356764) | San Mateo, CA, United States | Posting asks 1+ yr | Nov 10, 2026 |
 | VAST | Information Security Analyst 🆕 | [Apply](https://boards.greenhouse.io/vast/jobs/4728775006?gh_jid=4728775006) | Long Beach, California, United States | Posting asks 1+ yr | Nov 10, 2026 |
 | Biointelli​sense | Android Engineer 🆕 | [Apply](https://jobs.lever.co/biointellisense/52cc3af7-e615-4f5f-9d4a-5eec094b3e28) | Redwood City, California | Posting: "no experience required" | Nov 10, 2026 |
 | Western Digital | Software Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000160973301) | San Jose, CA, United States | Posting: "no experience required" | Nov 10, 2026 |
@@ -447,6 +441,7 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | Welo Global | Project Perseus / Speech & Voice AI Analyst - Spanish (Spain) Speakers 🛂 🆕 | [Apply](https://jobs.lever.co/weloglobal/48b1496f-97ae-40e9-9637-f7829dbafaf4) | California | Posting asks 1+ yr | Oct 13, 2026 |
 | Welo Global | Project Perseus / Speech & Voice AI Analyst - Spanish (Mexico) Speakers 🛂 🆕 | [Apply](https://jobs.lever.co/weloglobal/8913ad03-6d17-48e7-be8e-4fa1817f0438) | California | Posting asks 1+ yr | Oct 13, 2026 |
 | Cricut ✓ | Firmware Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/Cricut/744000155306769) | South Jordan, UT, United States | Posting asks 1+ yr | Oct 13, 2026 |
+| Roblox ✓ | Software Engineer, ROS Knowledge Discovery 🆕 | [Apply](https://careers.roblox.com/jobs/8262223?gh_jid=8262223) | San Mateo, CA, United States | Posting asks 1+ yr | Oct 09, 2026 |
 | Squarepoint Capital | Quantitative Researcher, Volatility - Medium-Frequency 🆕 | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=8257346&gh_jid=8257346) | New York | Posting asks 1+ yr | Oct 09, 2026 |
 | Bot Auto | Software Engineer, Core Platforms 🆕 | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5448119008) | Houston, TX | Posting: "no experience required" | Oct 08, 2026 |
 | Network Bio | AI Scientist 🎓PhD 🆕 | [Apply](https://job-boards.greenhouse.io/networkbio/jobs/5445891008) | Seattle, WA or Palo Alto, CA | Posting: "early-career candidates" | Oct 06, 2026 |
@@ -461,15 +456,16 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | Roku ✓ | Software Engineer 🆕 | [Apply](https://www.weareroku.com/jobs/8223823?gh_jid=8223823) | San Jose, California | Posting asks 1+ yr | Sep 22, 2026 |
 | Starburst | AI Agent Engineer 🆕 | [Apply](https://job-boards.greenhouse.io/starburst/jobs/5430686008) | United States | Posting asks 1+ yr | Sep 22, 2026 |
 | DRW ✓ | Data Analyst, Exploration 🆕 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8189760) | Chicago, New York City | Posting asks 1+ yr | Sep 18, 2026 |
-| Garner Health | Associate Applied Scientist 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174213004) | New York City, New York | Posting: "expected graduation" · Class of 2026/2027 | Sep 11, 2026 |
+| Accenture ✓ | Software Engineer 🇺🇸 🔒 🆕 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4714235006?gh_jid=4714235006) | San Diego, CA | Posting asks 1+ yr | Sep 17, 2026 |
+| Garner Health | Associate Applied Scientist 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174213004) | New York City, New York | Posting: "expected graduation" · Class of 2027 | Sep 11, 2026 |
 | Evolver | Research Scientist - Information Theory and Statistical Inference 🆕 | [Apply](https://job-boards.greenhouse.io/evolver/jobs/4402424009) | Palo Alto, California | Posting: "recent graduates" | Sep 10, 2026 |
-| DataVisor | Software Engineer, AI Solutions 🆕 | [Apply](https://apply.workable.com/datavisor-jobs/j/5F7109B03C/) | Mountain View +2 more | Posting asks 1+ yr | Sep 09, 2026 |
 | Bertram Capital Management | Forward Deployed AI Engineer 🆕 | [Apply](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8789855002) | Foster City, CA | Posting: "no experience required" | Sep 09, 2026 |
+| DataVisor | Software Engineer, AI Solutions 🆕 | [Apply](https://apply.workable.com/datavisor-jobs/j/5F7109B03C/) | Mountain View +2 more | Posting asks 1+ yr | Sep 09, 2026 |
 | Noble Machines | Robotics Software Engineer 🆕 | [Apply](https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009) | Sunnyvale, CA | Posting: "no experience required" | Sep 08, 2026 |
 | Waymo ✓ | Research Scientist, Map Scalability 🆕 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8180692) | Mountain View +8 more | Posting asks 1+ yr | Sep 08, 2026 |
+| Castelion | Ground Software Engineer 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4385845009) | Torrance, CA | Posting asks 1+ yr | Sep 07, 2026 |
 | Castelion | Embedded Software Engineer (All Levels) 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386829009) | Torrance, CA | Posting: "early-career engineers" | Sep 07, 2026 |
 | Castelion | Flight Software Engineer (All Levels) 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386832009) | Torrance, CA | Posting: "early-career engineers" | Sep 07, 2026 |
-| Castelion | Ground Software Engineer 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4385845009) | Torrance, CA | Posting asks 1+ yr | Sep 07, 2026 |
 | Accenture ✓ | Appian Developer 🇺🇸 🔒 🆕 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4711282006?gh_jid=4711282006) | Washington, DC | Posting asks 1+ yr | Sep 04, 2026 |
 | Valinor | Full-Stack Software Engineer, C2 & Tactical Integration 🔒 🆕 | [Apply](https://jobs.ashbyhq.com/valinor/c2fbf6c0-fa83-4f51-885d-3ac09eb1e80e) | Cookeville, TN | Posting asks 1+ yr | Sep 03, 2026 |
 | Handshake | Forward Deployed Engineer, Enterprise AI 🆕 | [Apply](https://jobs.ashbyhq.com/handshake/c91b7ebf-2c69-4d91-809d-a30ea0b9dc18) | San Francisco, CA | Posting asks 1+ yr | Sep 02, 2026 |
@@ -482,20 +478,20 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 
 <a id="section-hardware"></a>
 
-## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (128)
+## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (125)
 
 _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence level above, kept together for EE/CE grads._
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
-| Keenfinity | Associate Electrical Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167041379) | Fairport, NY, United States | Associate Electrical | Dec 14, 2026 |
 | VAST | Test Engineer I, Structures Test 🆕 | [Apply](https://boards.greenhouse.io/vast/jobs/4736423006?gh_jid=4736423006) | Long Beach, California, United States | Engineer I · asks 1+ yr | Dec 14, 2026 |
+| Keenfinity | Associate Electrical Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167041379) | Fairport, NY, United States | Associate Electrical | Dec 14, 2026 |
 | Northwood Space | Lifecycle Electrical Engineer (Prism) - New Grad 🇺🇸 🆕 | [Apply](https://jobs.ashbyhq.com/northwoodspace/ca559bda-f67e-4bbd-a9d8-4737b5fe02e0) | Torrance, CA | New Grad · asks 2+ yrs | Dec 14, 2026 |
 | Northwood Space | Electrical Test Engineer 🇺🇸 🆕 | [Apply](https://jobs.ashbyhq.com/northwoodspace/e153b809-8535-4d9d-b48c-c25acdeadae7) | Torrance, CA | Posting: "no experience required" | Dec 14, 2026 |
 | SpaceX | DSP Engineer (Starshield) 🔒 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8972562002?gh_jid=8972562002) | Hawthorne, CA | Posting asks 1+ yr | Dec 11, 2026 |
 | Mission Critical Group | Electrical Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017410076) | Brookston, Indiana, United States | Posting asks 1+ yr | Dec 11, 2026 |
 | Mission Critical Group | Electrical Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017410106) | Harleysville +2 more | Posting asks 1+ yr | Dec 11, 2026 |
-| SpaceX | Electromag​netic Effects Test Engineer (Space Environmen​ts) 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8967789002?gh_jid=8967789002) | Bastrop, TX | Posting asks 1+ yr | Dec 10, 2026 |
+| SpaceX | Electromag​netic Effects Test Engineer (Space Environmen​ts) 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8987366002?gh_jid=8987366002) | Hawthorne, CA | Posting asks 1+ yr | Dec 10, 2026 |
 | Cummins ✓ | Product Engineer 🆕 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441733) | Columbus, IN, United States | Posting: "early career profession​al" | Dec 10, 2026 |
 | Citco | Junior Application Engineer - Fort Lauderdale FL 🆕 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22619) | Fort Lauderdale, FL, United States | Junior · asks 1+ yr | Dec 10, 2026 |
 | Cerebras | Electrical Engineer New Grad 🆕 | [Apply](https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676) | Sunnyvale, CA | New Grad | Dec 09, 2026 |
@@ -535,7 +531,6 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | DMC Engineering | Entry Level Electrical Design Engineer (University of Dayton Spring 2027) 🇺🇸 🆕 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480520008) | Boston +7 more | Entry Level · Class of 2027 · asks 0 yrs | Nov 12, 2026 |
 | DMC Engineering | Entry Level Electrical Design Engineer (Missouri S&T Spring 2027) 🇺🇸 🆕 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480521008) | Boston +7 more | Entry Level · Class of 2027 · asks 0 yrs | Nov 12, 2026 |
 | DMC Engineering | Entry Level Electrical Design Engineer (University of Cincinnati Spring 2027) 🇺🇸 🆕 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480522008) | Boston +7 more | Entry Level · Class of 2027 · asks 0 yrs | Nov 12, 2026 |
-| Zachry Group | Electrical Engineer I 🆕 | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16427) | Charlotte +5 more | Engineer I · asks 0 yrs | Nov 11, 2026 |
 | Western Digital | Hardware Engineer 🆕 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000160976229) | San Jose, CA, United States | Posting: "no experience required" | Nov 10, 2026 |
 | Space Kinetic | Electrical Design Engineer (Entry Level) 🆕 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5476158008) | El Segundo, California | Entry Level · asks 0 yrs | Nov 09, 2026 |
 | Sopra Steria | FPGA Verification Engineer (Entry Level) 🇺🇸 🆕 | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000160220699) | East Hartford +2 more | Entry Level | Nov 06, 2026 |
@@ -585,7 +580,6 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | K2 Space | Optical Engineer 🇺🇸 🆕 | [Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5431646008) | Los Angeles, CA | Posting asks 1+ yr | Sep 22, 2026 |
 | Anduril | 2027 Early Career Flight Test Engineer 🆕 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5246225007?gh_jid=5246225007) | Costa Mesa, California, United States | Early Career · Class of 2027 | Sep 22, 2026 |
 | Astera Labs ✓ | Applied AI NCG (Non Silicon) 🆕 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731594005) | San Jose, CA | NCG | Sep 15, 2026 |
-| Texas Instruments ✓ | Career Accelerator Program - Packaging Engineer 🛂 🆕 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25017933) | Dallas, TX, United States | Career Accelerator Program | Sep 11, 2026 |
 | Citco | Junior Application Engineer 🆕 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18225) | Charlotte, NC, United States | Junior · asks 1+ yr | Sep 11, 2026 |
 | Legrand | Applications Engineer 🆕 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/974) | Canonsburg, PA, United States | Posting: "Recent graduate" | Sep 09, 2026 |
 | Ralliant | Applications Engineer 🆕 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10351) | Beaverton +5 more | Posting: "early-career engineer" | Sep 09, 2026 |
@@ -599,8 +593,8 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | Castelion | Electrical Engineer 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4395018009) | Allen, TX | Posting: "early-career engineer" | Sep 07, 2026 |
 | Mach Industries | RF Engineer 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4394986009) | Huntington Beach +2 more | Posting asks 1+ yr | Sep 03, 2026 |
 | Arcadis | Entry-Level Electrical Engineer (Power) 🆕 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43843) | Columbus +11 more | Entry-Level · asks 0 yrs | Sep 03, 2026 |
-| Mach Industries | Electrical Engineer 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4393392009) | Huntington Beach +2 more | Posting asks 1+ yr | Sep 02, 2026 |
 | Mach Industries | Flight Test Engineer 🛂 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4387970009) | Huntington Beach +2 more | Posting: "This is an entry-level" | Sep 02, 2026 |
+| Mach Industries | Electrical Engineer 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4393392009) | Huntington Beach +2 more | Posting asks 1+ yr | Sep 02, 2026 |
 | VAST | Avionics Test Engineer 🆕 | [Apply](https://boards.greenhouse.io/vast/jobs/4708985006?gh_jid=4708985006) | Long Beach, California, United States | Posting asks 1+ yr | Sep 02, 2026 |
 | Hudson River Trading ✓ | Design Verification (DV) Engineer - 2027 Grads 🆕 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167806) | New York, NY, United States | 2027 Grads · Class of 2027 | Aug 31, 2026 |
 | Hudson River Trading ✓ | Hardware Design Engineer - 2027 Grads 🆕 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167807) | New York, NY, United States | 2027 Grads · Class of 2027 | Aug 31, 2026 |
@@ -613,9 +607,8 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | Blissway | Electrical Engineer, Recent Graduate 🆕 | [Apply](https://jobs.ashbyhq.com/blissway/5f15b5dd-1eef-4e0e-a912-6993a9c746d2) | Denver, Colorado | Recent Graduate · Class of 2026 | Jul 24, 2026 |
 | Bridger | Early Career Product Engineer 🆕 | [Apply](https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f) | New York City | Early Career · asks 0 yrs | Jul 23, 2026 |
 | Appian ✓ | Associate Application Engineer (2027 Graduates) 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8035372) | McLean, Virginia | 2027 Graduates · Class of 2027 | Jul 23, 2026 |
-| Inversion Space | RF Test Engineer I (Entry-Level) 🆕 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4714666005) | Playa Vista, California, United States | Entry-Level | Jul 13, 2026 |
+| Inversion Space | RF Test Engineer I (Entry-Level) 🇺🇸 🔒 🆕 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4714666005) | Playa Vista, California, United States | Entry-Level · asks 1+ yr | Jul 13, 2026 |
 | Anduril | 2027 Early Career Electrical Engineer 🆕 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007) | Atlanta +26 more | Early Career · Class of 2027 | May 13, 2026 |
-| TRM Labs | University Grad – Product Engineer (2026-2027) - Los Angeles or San Francisco 🆕 | [Apply](https://jobs.ashbyhq.com/trm-labs/0b8546c0-39ba-44db-aba5-3425bcb2e68d) | Los Angeles, California | University Grad · Class of 2026/2027 | Sep 30, 2025 |
 
 <a id="drop-radar"></a>
 
@@ -633,15 +626,35 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | 🎯 Pure | Oct 29 | ~Oct 29 | ⏳ waiting |
 | 🎯 CWILL | Nov 18 | ~Nov 18 | ⏳ waiting |
 | 🎯 Veeva Systems | Aug 20 | dropped Aug 20 | ✅ [open now](https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd) |
-| 🎯 TRM Labs | Sep 30 | dropped Sep 30 | ✅ [open now](https://jobs.ashbyhq.com/trm-labs/0b8546c0-39ba-44db-aba5-3425bcb2e68d) |
 | 🎯 Ellipsis Labs | Mar 26 | dropped Mar 26 | ✅ [open now](https://jobs.ashbyhq.com/ellipsislabs/256c2ec2-01c8-4ff6-9ad0-b926fe40472d) |
 | 🎯 Aquatic Capital Management | Apr 01 | dropped Apr 01 | ✅ [open now](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002) |
 | 🎯 Anduril | May 13 | dropped May 13 | ✅ [open now](https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007) |
 | 🎯 Voloridge | Jun 16 | dropped Jun 16 | ✅ [open now](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224950009) |
 | 🎯 Palantir | Jun 29 | dropped Jun 29 | ✅ [open now](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) |
 | 🎯 IMC Trading | Jul 01 | dropped Jul 01 | ✅ [open now](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) |
+| 🎯 Tower Research Capital | Jul 05 | dropped Jul 05 | ✅ [open now](https://www.tower-research.com/open-positions/?gh_jid=8024142) |
+| 🎯 TRM Labs | Sep 30 | dropped Sep 30 · closed | 🗓️ dropped |
 
 _58 companies on the [full radar](https://svkrishna10.github.io/Newgrad2027-tracker/#radar)._
+
+<details>
+<summary><strong>Recently closed</strong>: 9 roles that left the employer's board in the last 14 days</summary>
+
+_Closed = two consecutive complete reads of the employer's board no longer returned it._
+
+| Company | Role | Closed |
+|---|---|---|
+| TRM Labs | University Grad – Product Engineer (2026-2027) - Los Angeles or San Francisco | 2026-12-15 |
+| JND | [Entry Level] Software Tester (2605-3) | 2026-12-15 |
+| Aechelon Technology | Associate Platform Engineer | 2026-12-15 |
+| Roblox | Software Engineer, ROS Open Platform & AI Enablement | 2026-12-15 |
+| Planet Technologies | Data Analyst | 2026-12-15 |
+| Texas Instruments | Career Accelerator Program - Data Engineer | 2026-12-15 |
+| Texas Instruments | Career Accelerator Program - Packaging Engineer | 2026-12-15 |
+| Zachry Group | Electrical Engineer I | 2026-12-15 |
+| Experian | Software Engineer | 2026-12-15 |
+
+</details>
 
 ---
 
@@ -658,7 +671,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,218 of 5,679 registered boards returned successfully across 12 ATS platforms (82% of boards attempted, 75% of the full registry) · completed in 340.1s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,159 of 5,679 registered boards returned successfully across 12 ATS platforms (80% of boards attempted, 72% of the full registry) · completed in 1193.7s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
