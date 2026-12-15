@@ -1,0 +1,27 @@
+{
+  "cycles": [
+    "New Grad 2027",
+    "New Grad 2026"
+  ],
+  "regions": [
+    "US"
+  ],
+  "role_scope": "tech",
+  "include_hardware": true,
+  "max_yoe": 1,
+  "max_age_days": 270,
+  "infer_undated": true,
+  "infer_max_age_days": 120,
+  "max_per_company": 6,
+  "allowlist_only": false,
+  "include_international": false,
+  "screen_budget": 1500,
+  "workday_shards": 3,
+  "section_limits": {
+    "new_grad": 600,
+    "program": 200,
+    "level": 500,
+    "text": 500,
+    "hardware": 400
+  }
+}

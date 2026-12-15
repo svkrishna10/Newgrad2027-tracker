@@ -1,0 +1,1112 @@
+{
+ "generated_at": "2026-12-15T18:10:06Z",
+ "data_as_of": "2026-12-15T18:10:06Z",
+ "rendered_at": "2026-12-15T18:10:07Z",
+ "cycle": "New Grad 2027",
+ "source": "https://github.com/svkrishna10/Newgrad2027-tracker",
+ "companies": [
+  {
+   "company": "Veeva Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2025-08-20",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2025-08-20",
+   "days_until": -482,
+   "status": "open",
+   "url": "https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2025-08-20"
+   }
+  },
+  {
+   "company": "TRM Labs",
+   "last_cycle_posted": "",
+   "posted_on": "2025-09-30",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2025-09-30",
+   "days_until": -441,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/trm-labs/0b8546c0-39ba-44db-aba5-3425bcb2e68d",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2025-09-30"
+   }
+  },
+  {
+   "company": "Ellipsis Labs",
+   "last_cycle_posted": "",
+   "posted_on": "2026-03-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-03-26",
+   "days_until": -264,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/ellipsislabs/256c2ec2-01c8-4ff6-9ad0-b926fe40472d",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-03-26"
+   }
+  },
+  {
+   "company": "Aquatic Capital Management",
+   "last_cycle_posted": "",
+   "posted_on": "2026-04-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-04-01",
+   "days_until": -258,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-04-01"
+   }
+  },
+  {
+   "company": "Anduril",
+   "last_cycle_posted": "",
+   "posted_on": "2026-05-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-05-13",
+   "days_until": -216,
+   "status": "open",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136925007?gh_jid=5136925007",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-05-13"
+   }
+  },
+  {
+   "company": "Voloridge",
+   "last_cycle_posted": "",
+   "posted_on": "2026-06-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-06-16",
+   "days_until": -182,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224950009",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-06-16"
+   }
+  },
+  {
+   "company": "Palantir",
+   "last_cycle_posted": "",
+   "posted_on": "2026-06-29",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-06-29",
+   "days_until": -169,
+   "status": "open",
+   "url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-06-29"
+   }
+  },
+  {
+   "company": "IMC Trading",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-01",
+   "days_until": -167,
+   "status": "open",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4912325101",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-07-01"
+   }
+  },
+  {
+   "company": "Tower Research Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-05",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-05",
+   "days_until": -163,
+   "status": "open",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8024142",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-07-05"
+   }
+  },
+  {
+   "company": "Hudson River Trading",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-13",
+   "days_until": -155,
+   "status": "open",
+   "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-07-13"
+   }
+  },
+  {
+   "company": "Charles River Associates (CRA)",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-14",
+   "days_until": -154,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-07-14"
+   }
+  },
+  {
+   "company": "Five Rings",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-14",
+   "days_until": -154,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5255334008",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-07-14"
+   }
+  },
+  {
+   "company": "Appian",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-23",
+   "days_until": -145,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/appian/jobs/8035372",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-07-23"
+   }
+  },
+  {
+   "company": "Old Mission",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-30",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-30",
+   "days_until": -138,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/old-mission-capital/e307627e-98e6-47ac-924e-b0dbef1984c8",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-07-30"
+   }
+  },
+  {
+   "company": "Belvedere Trading",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-04",
+   "days_until": -133,
+   "status": "open",
+   "url": "https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-04"
+   }
+  },
+  {
+   "company": "Roblox",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-05",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-05",
+   "days_until": -132,
+   "status": "open",
+   "url": "https://careers.roblox.com/jobs/8072244?gh_jid=8072244",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-05"
+   }
+  },
+  {
+   "company": "DV Trading",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-10",
+   "days_until": -127,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719106005",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-10"
+   }
+  },
+  {
+   "company": "Augsburg University",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-14",
+   "days_until": -123,
+   "status": "open",
+   "url": "https://jobs.smartrecruiters.com/AugsburgUniversity-MinneapolisMN/744000143534731",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-14"
+   }
+  },
+  {
+   "company": "SpaceX",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-14",
+   "days_until": -123,
+   "status": "open",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-14"
+   }
+  },
+  {
+   "company": "Freeform",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-19",
+   "days_until": -118,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895658003",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-19"
+   }
+  },
+  {
+   "company": "Solace Health",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-25",
+   "days_until": -112,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-25"
+   }
+  },
+  {
+   "company": "Marshall Wace",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-26",
+   "days_until": -111,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8646947002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-26"
+   }
+  },
+  {
+   "company": "Global Lending Services",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-27",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-27",
+   "days_until": -110,
+   "status": "open",
+   "url": "https://jobs.lever.co/glsllc/d81bfc16-2ba1-41ca-ab21-7d8cffac9e07",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-27"
+   }
+  },
+  {
+   "company": "Sierra",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-31",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-31",
+   "days_until": -106,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-08-31"
+   }
+  },
+  {
+   "company": "DoorDash",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -102,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-04"
+   }
+  },
+  {
+   "company": "Garner Health",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -102,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-04"
+   }
+  },
+  {
+   "company": "Hearst",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -102,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466321009",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-04"
+   }
+  },
+  {
+   "company": "Scale AI",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -102,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-04"
+   }
+  },
+  {
+   "company": "ID.me",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-08",
+   "days_until": -98,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986505003",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-08"
+   }
+  },
+  {
+   "company": "Syska Hennessy Group",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-08",
+   "days_until": -98,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8175061",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-08"
+   }
+  },
+  {
+   "company": "Mach Industries",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-10",
+   "days_until": -96,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/machindustries/jobs/4401995009",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-10"
+   }
+  },
+  {
+   "company": "WSP",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-11",
+   "days_until": -95,
+   "status": "open",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95113",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-11"
+   }
+  },
+  {
+   "company": "NOV",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-15",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-15",
+   "days_until": -91,
+   "status": "open",
+   "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44448",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-15"
+   }
+  },
+  {
+   "company": "SingleStore",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-15",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-15",
+   "days_until": -91,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205389",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-15"
+   }
+  },
+  {
+   "company": "SuperApp",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-16",
+   "days_until": -90,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/superapp/jobs/8813982002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-16"
+   }
+  },
+  {
+   "company": "Amazon",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-24",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-24",
+   "days_until": -82,
+   "status": "open",
+   "url": "https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-09-24"
+   }
+  },
+  {
+   "company": "Pure Storage",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-06",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-06",
+   "days_until": -70,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249851",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-10-06"
+   }
+  },
+  {
+   "company": "Macy's",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-14",
+   "days_until": -62,
+   "status": "open",
+   "url": "https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91780",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-10-14"
+   }
+  },
+  {
+   "company": "Graviton",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-19",
+   "days_until": -57,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-10-19"
+   }
+  },
+  {
+   "company": "Rendezvous Robotics",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-22",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-22",
+   "days_until": -54,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-10-22"
+   }
+  },
+  {
+   "company": "Verkada",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-02",
+   "days_until": -43,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-11-02"
+   }
+  },
+  {
+   "company": "The Brattle Group",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-06",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-06",
+   "days_until": -39,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-11-06"
+   }
+  },
+  {
+   "company": "DTCC",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-09",
+   "days_until": -36,
+   "status": "open",
+   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214463",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-11-09"
+   }
+  },
+  {
+   "company": "Shield AI",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-11",
+   "days_until": -34,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-11-11"
+   }
+  },
+  {
+   "company": "DMC Engineering",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-12",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-12",
+   "days_until": -33,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5480517008",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-11-12"
+   }
+  },
+  {
+   "company": "Further",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-20",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-20",
+   "days_until": -25,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-11-20"
+   }
+  },
+  {
+   "company": "Scout AI",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-26",
+   "days_until": -19,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-11-26"
+   }
+  },
+  {
+   "company": "HPR (Hyannis Port Research)",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-02",
+   "days_until": -13,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-02"
+   }
+  },
+  {
+   "company": "Oracle",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-04",
+   "days_until": -11,
+   "status": "open",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-04"
+   }
+  },
+  {
+   "company": "ION Group",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-08",
+   "days_until": -7,
+   "status": "open",
+   "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-08"
+   }
+  },
+  {
+   "company": "Space Kinetic",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-11",
+   "days_until": -4,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-11"
+   }
+  },
+  {
+   "company": "Astera Labs",
+   "last_cycle_posted": "2026-06-16",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2027-06-16",
+   "days_until": 183,
+   "status": "waiting",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-projection",
+    "cycle": "New Grad 2026",
+    "observed_on": "2026-06-16"
+   }
+  },
+  {
+   "company": "Blissway",
+   "last_cycle_posted": "2026-07-24",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2027-07-24",
+   "days_until": 221,
+   "status": "waiting",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-projection",
+    "cycle": "New Grad 2026",
+    "observed_on": "2026-07-24"
+   }
+  },
+  {
+   "company": "Notion",
+   "last_cycle_posted": "2026-08-14",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2027-08-14",
+   "days_until": 242,
+   "status": "waiting",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-projection",
+    "cycle": "New Grad 2026",
+    "observed_on": "2026-08-14"
+   }
+  },
+  {
+   "company": "Meow",
+   "last_cycle_posted": "2026-09-17",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2027-09-17",
+   "days_until": 276,
+   "status": "waiting",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-projection",
+    "cycle": "New Grad 2026",
+    "observed_on": "2026-09-17"
+   }
+  },
+  {
+   "company": "ZipRecruiter",
+   "last_cycle_posted": "2026-09-24",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2027-09-24",
+   "days_until": 283,
+   "status": "waiting",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-projection",
+    "cycle": "New Grad 2026",
+    "observed_on": "2026-09-24"
+   }
+  },
+  {
+   "company": "Pure",
+   "last_cycle_posted": "2026-10-29",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2027-10-29",
+   "days_until": 318,
+   "status": "waiting",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-projection",
+    "cycle": "New Grad 2026",
+    "observed_on": "2026-10-29"
+   }
+  },
+  {
+   "company": "CWILL",
+   "last_cycle_posted": "2026-11-18",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2027-11-18",
+   "days_until": 338,
+   "status": "waiting",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-projection",
+    "cycle": "New Grad 2026",
+    "observed_on": "2026-11-18"
+   }
+  }
+ ],
+ "count": 58
+}

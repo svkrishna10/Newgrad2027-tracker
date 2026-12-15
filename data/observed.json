@@ -1,0 +1,925 @@
+{
+ "companies": {
+  "amazon": {
+   "name": "Amazon",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-24",
+     "role_ids": [
+      "amazon:amazon:10558915",
+      "amazon:amazon:10558918",
+      "amazon:amazon:10567489",
+      "amazon:amazon:10576621",
+      "amazon:amazon:10583340",
+      "amazon:amazon:10593902",
+      "amazon:amazon:10595839",
+      "amazon:amazon:10597803",
+      "amazon:amazon:10598021",
+      "amazon:amazon:10601956"
+     ],
+     "count": 10
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-08-25",
+     "role_ids": [
+      "amazon:amazon:10513110",
+      "amazon:amazon:10529546"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "anduril": {
+   "name": "Anduril",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-05-13",
+     "role_ids": [
+      "greenhouse:andurilindustries:5136925007",
+      "greenhouse:andurilindustries:5162263007",
+      "greenhouse:andurilindustries:5228868007",
+      "greenhouse:andurilindustries:5246141007",
+      "greenhouse:andurilindustries:5246225007",
+      "greenhouse:andurilindustries:5270839007",
+      "greenhouse:andurilindustries:5289997007"
+     ],
+     "count": 7
+    }
+   }
+  },
+  "appian": {
+   "name": "Appian",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-07-23",
+     "role_ids": [
+      "greenhouse:appian:8035372"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "aquatic capital management": {
+   "name": "Aquatic Capital Management",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-04-01",
+     "role_ids": [
+      "greenhouse:aquaticcapitalmanagement:8489150002"
+     ],
+     "count": 1
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-04-01",
+     "role_ids": [
+      "greenhouse:aquaticcapitalmanagement:8489150002"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "astera labs": {
+   "name": "Astera Labs",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-06-16",
+     "role_ids": [
+      "greenhouse:asteralabs:4597484005"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "augsburg university": {
+   "name": "Augsburg University",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-14",
+     "role_ids": [
+      "smartrecruiters:AugsburgUniversity-MinneapolisMN:744000143534731",
+      "smartrecruiters:AugsburgUniversity-MinneapolisMN:744000149958109"
+     ],
+     "count": 2
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-08-14",
+     "role_ids": [
+      "smartrecruiters:AugsburgUniversity-MinneapolisMN:744000143534731",
+      "smartrecruiters:AugsburgUniversity-MinneapolisMN:744000149958109"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "belvedere trading": {
+   "name": "Belvedere Trading",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-04",
+     "role_ids": [
+      "lever:belvederetrading:337314ee-4de5-4b96-a419-1b9287a7df68",
+      "lever:belvederetrading:34369a5c-55c0-4e9f-9d2e-4f21b9418bee"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "blissway": {
+   "name": "Blissway",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-07-24",
+     "role_ids": [
+      "ashby:blissway:5f15b5dd-1eef-4e0e-a912-6993a9c746d2"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "brattle group": {
+   "name": "The Brattle Group",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-11-06",
+     "role_ids": [
+      "greenhouse:thebrattlegroup:4751955005"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "charles river associates cra": {
+   "name": "Charles River Associates (CRA)",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-07-14",
+     "role_ids": [
+      "greenhouse:charlesriverassociates:8053945"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "cwill": {
+   "name": "CWILL",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-11-18",
+     "role_ids": [
+      "workable:cwill-us:1BC6285A3C",
+      "workable:cwill-us:D6136D8314"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "dmc engineering": {
+   "name": "DMC Engineering",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-11-12",
+     "role_ids": [
+      "greenhouse:dmcengineering_campus:5480517008",
+      "greenhouse:dmcengineering_campus:5480518008",
+      "greenhouse:dmcengineering_campus:5480519008",
+      "greenhouse:dmcengineering_campus:5480520008",
+      "greenhouse:dmcengineering_campus:5480521008",
+      "greenhouse:dmcengineering_campus:5480522008",
+      "greenhouse:dmcengineering_campus:5480523008"
+     ],
+     "count": 7
+    }
+   }
+  },
+  "doordash": {
+   "name": "DoorDash",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-04",
+     "role_ids": [
+      "greenhouse:doordashusa:8163709"
+     ],
+     "count": 1
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-09-04",
+     "role_ids": [
+      "greenhouse:doordashusa:8163709"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "dtcc": {
+   "name": "DTCC",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-11-09",
+     "role_ids": [
+      "oracle:ebxr.fa.us2.oraclecloud.com:214463",
+      "oracle:ebxr.fa.us2.oraclecloud.com:214488"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "dv trading": {
+   "name": "DV Trading",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-10",
+     "role_ids": [
+      "greenhouse:dvtrading:4719106005",
+      "greenhouse:dvtrading:4719126005"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "ellipsis labs": {
+   "name": "Ellipsis Labs",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-03-26",
+     "role_ids": [
+      "ashby:ellipsislabs:256c2ec2-01c8-4ff6-9ad0-b926fe40472d"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "five rings": {
+   "name": "Five Rings",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-07-14",
+     "role_ids": [
+      "greenhouse:fiveringsllc:5255334008",
+      "greenhouse:fiveringsllc:5349839008",
+      "greenhouse:fiveringsllc:5394515008"
+     ],
+     "count": 3
+    }
+   }
+  },
+  "freeform": {
+   "name": "Freeform",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-08-07",
+     "role_ids": [
+      "greenhouse:freeformfuturecorp:7826634003",
+      "greenhouse:freeformfuturecorp:7826644003"
+     ],
+     "count": 2
+    },
+    "New Grad 2027": {
+     "first_posted": "2026-08-19",
+     "role_ids": [
+      "greenhouse:freeformfuturecorp:7895658003",
+      "greenhouse:freeformfuturecorp:7895902003",
+      "greenhouse:freeformfuturecorp:8016243003"
+     ],
+     "count": 3
+    }
+   }
+  },
+  "further": {
+   "name": "Further",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-11-20",
+     "role_ids": [
+      "greenhouse:furtherearlycareer:8906198002",
+      "greenhouse:furtherearlycareer:8932674002",
+      "greenhouse:furtherearlycareer:8932692002"
+     ],
+     "count": 3
+    }
+   }
+  },
+  "garner health": {
+   "name": "Garner Health",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-04",
+     "role_ids": [
+      "greenhouse:garnerhealth:6174210004",
+      "greenhouse:garnerhealth:6174213004"
+     ],
+     "count": 2
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-09-04",
+     "role_ids": [
+      "greenhouse:garnerhealth:6174210004",
+      "greenhouse:garnerhealth:6174213004"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "global lending services": {
+   "name": "Global Lending Services",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-27",
+     "role_ids": [
+      "lever:glsllc:d81bfc16-2ba1-41ca-ab21-7d8cffac9e07"
+     ],
+     "count": 1
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-08-27",
+     "role_ids": [
+      "lever:glsllc:d81bfc16-2ba1-41ca-ab21-7d8cffac9e07"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "graviton": {
+   "name": "Graviton",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-10-19",
+     "role_ids": [
+      "greenhouse:gravitonresearchcapital:8899670002"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "hearst": {
+   "name": "Hearst",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-04",
+     "role_ids": [
+      "greenhouse:hearst:4466321009",
+      "oracle:eevd.fa.us6.oraclecloud.com:2027417"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "hpr hyannis port research": {
+   "name": "HPR (Hyannis Port Research)",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-12-02",
+     "role_ids": [
+      "greenhouse:hyannisportresearch:7860829003"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "hudson river trading": {
+   "name": "Hudson River Trading",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-07-13",
+     "role_ids": [
+      "greenhouse:wehrtyou:8052122",
+      "greenhouse:wehrtyou:8059845",
+      "greenhouse:wehrtyou:8167806",
+      "greenhouse:wehrtyou:8167807"
+     ],
+     "count": 4
+    }
+   }
+  },
+  "id me": {
+   "name": "ID.me",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-08",
+     "role_ids": [
+      "greenhouse:idmeuniversityrecruiting:7986505003"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "imc trading": {
+   "name": "IMC Trading",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-07-01",
+     "role_ids": [
+      "greenhouse:imc:4912325101",
+      "greenhouse:imc:5039502101",
+      "greenhouse:imc:5040483101"
+     ],
+     "count": 3
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-07-01",
+     "role_ids": [
+      "greenhouse:imc:4912325101"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "ion group": {
+   "name": "ION Group",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-12-08",
+     "role_ids": [
+      "lever:ion:3ce4e48e-ad33-4492-8109-25b34f34ee41"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "mach industries": {
+   "name": "Mach Industries",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-09-02",
+     "role_ids": [
+      "greenhouse:machindustries:4390274009"
+     ],
+     "count": 1
+    },
+    "New Grad 2027": {
+     "first_posted": "2026-09-10",
+     "role_ids": [
+      "greenhouse:machindustries:4401995009"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "macy s": {
+   "name": "Macy's",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-10-14",
+     "role_ids": [
+      "oracle:ebwh.fa.us2.oraclecloud.com:91780"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "marshall wace": {
+   "name": "Marshall Wace",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-26",
+     "role_ids": [
+      "greenhouse:mw-tech-grad:8646947002"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "meow": {
+   "name": "Meow",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-09-17",
+     "role_ids": [
+      "ashby:meow:56e3b840-11a0-4e98-baca-44e8e26b5218"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "notion": {
+   "name": "Notion",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-08-14",
+     "role_ids": [
+      "ashby:notion:e32799d2-8ef8-4803-8189-c72514afa816"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "nov": {
+   "name": "NOV",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-15",
+     "role_ids": [
+      "oracle:egay.fa.us6.oraclecloud.com:44448"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "old mission": {
+   "name": "Old Mission",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-07-30",
+     "role_ids": [
+      "ashby:old-mission-capital:e307627e-98e6-47ac-924e-b0dbef1984c8"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "oracle": {
+   "name": "Oracle",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-12-04",
+     "role_ids": [
+      "oracle:eeho.fa.us2.oraclecloud.com:346357"
+     ],
+     "count": 1
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-11-12",
+     "role_ids": [
+      "oracle:eeho.fa.us2.oraclecloud.com:350510",
+      "oracle:eeho.fa.us2.oraclecloud.com:350824"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "palantir": {
+   "name": "Palantir",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-06-29",
+     "role_ids": [
+      "lever:palantir:66b495eb-aaf9-4bf9-a759-41854534add7",
+      "lever:palantir:e500bcf3-19d8-4d3c-b340-4d76e4a55b40"
+     ],
+     "count": 2
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-06-29",
+     "role_ids": [
+      "lever:palantir:66b495eb-aaf9-4bf9-a759-41854534add7",
+      "lever:palantir:e500bcf3-19d8-4d3c-b340-4d76e4a55b40"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "pure": {
+   "name": "Pure",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-10-29",
+     "role_ids": [
+      "ashby:pureapp:86b9bbba-268a-49d0-8c07-904ee802ceb4"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "pure storage": {
+   "name": "Pure Storage",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-10-06",
+     "role_ids": [
+      "greenhouse:purestorage:8249851"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "rendezvous robotics": {
+   "name": "Rendezvous Robotics",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-10-22",
+     "role_ids": [
+      "greenhouse:rendezvousrobotics:4464270009"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "roblox": {
+   "name": "Roblox",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-05",
+     "role_ids": [
+      "greenhouse:roblox:8072244",
+      "greenhouse:roblox:8379556",
+      "greenhouse:roblox:8384186"
+     ],
+     "count": 3
+    }
+   }
+  },
+  "scale ai": {
+   "name": "Scale AI",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-04",
+     "role_ids": [
+      "greenhouse:scaleai:4730836005",
+      "greenhouse:scaleai:4736426005"
+     ],
+     "count": 2
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-09-04",
+     "role_ids": [
+      "greenhouse:scaleai:4730836005",
+      "greenhouse:scaleai:4736426005"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "scout ai": {
+   "name": "Scout AI",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-11-26",
+     "role_ids": [
+      "ashby:scout-ai:1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+      "ashby:scout-ai:7da1991b-f264-4465-8747-8cc5421a9897",
+      "ashby:scout-ai:ad3dd69f-f568-4a7c-abbf-280424bc63ed"
+     ],
+     "count": 3
+    }
+   }
+  },
+  "shield ai": {
+   "name": "Shield AI",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-11-11",
+     "role_ids": [
+      "ashby:shield:24de5a65-86ce-4269-ad26-0a3e85b42eec",
+      "ashby:shield:29917792-e504-4cb5-9e70-9d74212d3b1f",
+      "ashby:shield:2aa92f37-7e2f-4c12-9f2c-1316e1a743a7",
+      "ashby:shield:7e0ae8a3-4872-431c-a04a-2f2b8988b527",
+      "ashby:shield:955d48ad-9380-4621-91f4-51f3f093ac10",
+      "ashby:shield:a97fe80e-3ff6-427c-8789-2a7480326bc3",
+      "ashby:shield:bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
+      "ashby:shield:c0735824-2b3c-46a2-a888-99e7376a9606",
+      "ashby:shield:e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7",
+      "ashby:shield:e7cb113f-9656-452c-a214-40241dfc04b0"
+     ],
+     "count": 10
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-11-05",
+     "role_ids": [
+      "ashby:shield:10eb4e64-8f2d-473f-a53a-1dc53e90f1d6",
+      "ashby:shield:24de5a65-86ce-4269-ad26-0a3e85b42eec",
+      "ashby:shield:29917792-e504-4cb5-9e70-9d74212d3b1f",
+      "ashby:shield:2aa92f37-7e2f-4c12-9f2c-1316e1a743a7",
+      "ashby:shield:7e0ae8a3-4872-431c-a04a-2f2b8988b527",
+      "ashby:shield:955d48ad-9380-4621-91f4-51f3f093ac10",
+      "ashby:shield:a97fe80e-3ff6-427c-8789-2a7480326bc3",
+      "ashby:shield:bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
+      "ashby:shield:c0735824-2b3c-46a2-a888-99e7376a9606",
+      "ashby:shield:e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7",
+      "ashby:shield:e7cb113f-9656-452c-a214-40241dfc04b0"
+     ],
+     "count": 11
+    }
+   }
+  },
+  "sierra": {
+   "name": "Sierra",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-31",
+     "role_ids": [
+      "ashby:sierra:149f368c-52d5-408f-ba26-ad888f318a00"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "singlestore": {
+   "name": "SingleStore",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-15",
+     "role_ids": [
+      "greenhouse:singlestore:8205389",
+      "greenhouse:singlestore:8205427"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "solace health": {
+   "name": "Solace Health",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-25",
+     "role_ids": [
+      "ashby:solace:db008474-d93e-41a7-939e-8d5825eb0d0f"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "space kinetic": {
+   "name": "Space Kinetic",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-12-11",
+     "role_ids": [
+      "greenhouse:spacekinetic:5482826008",
+      "greenhouse:spacekinetic:5493997008"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "spacex": {
+   "name": "SpaceX",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-08-14",
+     "role_ids": [
+      "greenhouse:spacex:8696058002",
+      "greenhouse:spacex:8696080002",
+      "greenhouse:spacex:8696097002",
+      "greenhouse:spacex:8724316002",
+      "greenhouse:spacex:8730567002",
+      "greenhouse:spacex:8743362002",
+      "greenhouse:spacex:8743440002",
+      "greenhouse:spacex:8802897002",
+      "greenhouse:spacex:8893406002"
+     ],
+     "count": 9
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-08-14",
+     "role_ids": [
+      "greenhouse:spacex:8696058002",
+      "greenhouse:spacex:8696080002",
+      "greenhouse:spacex:8696097002",
+      "greenhouse:spacex:8724316002",
+      "greenhouse:spacex:8730567002",
+      "greenhouse:spacex:8743440002",
+      "greenhouse:spacex:8802897002",
+      "greenhouse:spacex:8893406002"
+     ],
+     "count": 8
+    }
+   }
+  },
+  "superapp": {
+   "name": "SuperApp",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-16",
+     "role_ids": [
+      "greenhouse:superapp:8813982002"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "syska hennessy group": {
+   "name": "Syska Hennessy Group",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-08",
+     "role_ids": [
+      "greenhouse:syskahennessy:8175061",
+      "greenhouse:syskahennessy:8175119",
+      "greenhouse:syskahennessy:8175149",
+      "greenhouse:syskahennessy:8175254",
+      "greenhouse:syskahennessy:8175266",
+      "greenhouse:syskahennessy:8175334",
+      "greenhouse:syskahennessy:8175337",
+      "greenhouse:syskahennessy:8175424",
+      "greenhouse:syskahennessy:8175562",
+      "greenhouse:syskahennessy:8175597"
+     ],
+     "count": 10
+    },
+    "New Grad 2026": {
+     "first_posted": "2026-09-08",
+     "role_ids": [
+      "greenhouse:syskahennessy:8175061",
+      "greenhouse:syskahennessy:8175119",
+      "greenhouse:syskahennessy:8175149",
+      "greenhouse:syskahennessy:8175254",
+      "greenhouse:syskahennessy:8175266",
+      "greenhouse:syskahennessy:8175334",
+      "greenhouse:syskahennessy:8175337",
+      "greenhouse:syskahennessy:8175424",
+      "greenhouse:syskahennessy:8175562",
+      "greenhouse:syskahennessy:8175597"
+     ],
+     "count": 10
+    }
+   }
+  },
+  "tower research capital": {
+   "name": "Tower Research Capital",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-07-05",
+     "role_ids": [
+      "greenhouse:towerresearchcapital:8024142"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "trm labs": {
+   "name": "TRM Labs",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2025-09-30",
+     "role_ids": [
+      "ashby:trm-labs:0b8546c0-39ba-44db-aba5-3425bcb2e68d"
+     ],
+     "count": 1
+    },
+    "New Grad 2026": {
+     "first_posted": "2025-09-30",
+     "role_ids": [
+      "ashby:trm-labs:0b8546c0-39ba-44db-aba5-3425bcb2e68d"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "veeva systems": {
+   "name": "Veeva Systems",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2025-08-20",
+     "role_ids": [
+      "lever:veeva:52ba79af-1086-457d-b5d2-8e184f111ffd",
+      "lever:veeva:7272b636-1a5e-4e4b-a0af-763d2951429f",
+      "lever:veeva:8fe22df0-02b4-453d-919c-c8998cf913f6"
+     ],
+     "count": 3
+    }
+   }
+  },
+  "verkada": {
+   "name": "Verkada",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-11-02",
+     "role_ids": [
+      "greenhouse:verkada:5280545007",
+      "greenhouse:verkada:5298961007"
+     ],
+     "count": 2
+    }
+   }
+  },
+  "voloridge": {
+   "name": "Voloridge",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-06-16",
+     "role_ids": [
+      "greenhouse:voloridgeinvestmentmanagement:4224950009"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "wsp": {
+   "name": "WSP",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-09-11",
+     "role_ids": [
+      "oracle:emit.fa.ca3.oraclecloud.com:95113",
+      "oracle:emit.fa.ca3.oraclecloud.com:95121",
+      "oracle:emit.fa.ca3.oraclecloud.com:95124",
+      "oracle:emit.fa.ca3.oraclecloud.com:95125"
+     ],
+     "count": 4
+    }
+   }
+  },
+  "ziprecruiter": {
+   "name": "ZipRecruiter",
+   "cycles": {
+    "New Grad 2026": {
+     "first_posted": "2026-09-24",
+     "role_ids": [
+      "greenhouse:ziprecruiter:8127108"
+     ],
+     "count": 1
+    }
+   }
+  }
+ },
+ "updated_at": "2026-12-15T18:10:06Z"
+}

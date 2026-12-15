@@ -1,0 +1,118 @@
+{
+ "generated_at": "2026-12-15T18:10:06Z",
+ "fetched_at": "2026-12-15T18:10:06Z",
+ "duration_seconds": 340.1,
+ "companies_total": 5679,
+ "companies_by_source": {
+  "greenhouse": 1258,
+  "lever": 462,
+  "ashby": 966,
+  "recruitee": 9,
+  "workday": 2006,
+  "smartrecruiters": 323,
+  "rippling": 199,
+  "workable": 268,
+  "oracle": 165,
+  "amazon": 1,
+  "breezy": 21,
+  "eightfold": 1
+ },
+ "quarantined": 396,
+ "rotated_out_this_run": 1386,
+ "fetched_ok": 3218,
+ "fetch_errors": 679,
+ "errors_by_source": {
+  "workday": 620,
+  "greenhouse": 7,
+  "ashby": 4,
+  "workable": 47,
+  "lever": 1
+ },
+ "turned_away_by_source": {
+  "workday": 620
+ },
+ "fetch_success_rate": 0.826,
+ "fetch_success_rate_registry": 0.75,
+ "snapshots_complete": 3150,
+ "snapshots_partial": 68,
+ "partial_by_reason": {
+  "result-cap": 68
+ },
+ "degraded_fetches": 0,
+ "roles_matched": 595,
+ "dropped_stale_unstated": 6766,
+ "dropped_other_class": 0,
+ "roles_cycle_inferred": 445,
+ "roles_by_tier": {
+  "new_grad": 223,
+  "level": 133,
+  "program": 14,
+  "text": 220
+ },
+ "roles_by_category": {
+  "Software": 187,
+  "Data & Analytics": 46,
+  "Infra & Cloud": 24,
+  "Hardware & Silicon": 171,
+  "Embedded & Firmware": 31,
+  "Security": 22,
+  "ML/AI & Research": 70,
+  "Quant": 26,
+  "Solutions & Forward Deployed": 8,
+  "QA & Test": 5
+ },
+ "roles_with_clearance": 71,
+ "roles_by_source": {
+  "amazon": 14,
+  "ashby": 84,
+  "breezy": 6,
+  "greenhouse": 333,
+  "lever": 42,
+  "oracle": 70,
+  "rippling": 5,
+  "smartrecruiters": 30,
+  "workable": 6
+ },
+ "roles_by_cycle": {
+  "New Grad 2026": 27,
+  "Not stated": 445,
+  "New Grad 2027": 129
+ },
+ "roles_by_region": {
+  "US": 590
+ },
+ "sponsorship_counts": {
+  "citizens-only": 71,
+  "unknown": 454,
+  "offers": 5,
+  "no-sponsorship": 60
+ },
+ "posted_date_coverage": 0.992,
+ "enriched_this_run": 238,
+ "enrichment_detail_fetches": 32,
+ "purged_this_run": 0,
+ "new_this_run": 64,
+ "open_total": 590,
+ "detection_latency": {
+  "median_minutes": 5705.2,
+  "p95_minutes": 8687.3,
+  "sample_size": 54,
+  "window_days": 7,
+  "basis": "roles published in the window with an exact source timestamp"
+ },
+ "posting_lifetime": {
+  "median_days": null,
+  "sample_size": 0
+ },
+ "workday_shard": 1,
+ "workday_shards": 3,
+ "screening": {
+  "screen_fetched": 546,
+  "screen_deferred": 0,
+  "screen_rejected": 2600,
+  "screen_kept": 220,
+  "screen_failed": 0,
+  "final_rejected": 27
+ },
+ "rendered_at": "2026-12-15T18:10:07Z"
+}
