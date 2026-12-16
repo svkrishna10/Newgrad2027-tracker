@@ -611,9 +611,13 @@
      "role_ids": [
       "greenhouse:roblox:8072244",
       "greenhouse:roblox:8379556",
-      "greenhouse:roblox:8384186"
+      "greenhouse:roblox:8384186",
+      "greenhouse:roblox:8430269",
+      "greenhouse:roblox:8431693",
+      "greenhouse:roblox:8435831",
+      "greenhouse:roblox:8486186"
      ],
-     "count": 3
+     "count": 7
     }
    }
   },
@@ -921,5 +925,5 @@
    }
   }
  },
- "updated_at": "2026-12-15T21:31:35Z"
+ "updated_at": "2026-12-16T09:05:06Z"
 }

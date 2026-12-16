@@ -1,6 +1,28 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "ashby:shield:278bdf33-85f0-49ab-a448-567e7e362ca2",
+      "ashby:shield:bc09cfab-c16d-4996-9a75-f61a509f077a",
+      "greenhouse:impiricus:5511994008",
+      "greenhouse:inversionspace:4764905005",
+      "greenhouse:roblox:8435831",
+      "greenhouse:roblox:8430269",
+      "greenhouse:roblox:8486186",
+      "greenhouse:roblox:8431693",
+      "greenhouse:spacex:8977587002",
+      "greenhouse:spacex:8975383002"
+    ],
+    "telegram": [
+      "ashby:shield:278bdf33-85f0-49ab-a448-567e7e362ca2",
+      "ashby:shield:bc09cfab-c16d-4996-9a75-f61a509f077a",
+      "greenhouse:impiricus:5511994008",
+      "greenhouse:inversionspace:4764905005",
+      "greenhouse:roblox:8435831",
+      "greenhouse:roblox:8430269",
+      "greenhouse:roblox:8486186",
+      "greenhouse:roblox:8431693",
+      "greenhouse:spacex:8977587002",
+      "greenhouse:spacex:8975383002"
+    ]
   }
 }

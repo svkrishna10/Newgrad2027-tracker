@@ -5,8 +5,88 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-15T21:31:35Z</updated>
+  <updated>2026-12-16T09:05:06Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:ashby:shield:278bdf33-85f0-49ab-a448-567e7e362ca2</id>
+    <title>Shield AI: Electrical Engineer I, Integration &amp; Test - New Grad (R5136) 🇺🇸</title>
+    <link href="https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="New Grad"/>
+    <summary>New Grad · Hardware &amp; Silicon · Seattle, WA, US · $35 – $75 per hour · Python · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:ashby:shield:bc09cfab-c16d-4996-9a75-f61a509f077a</id>
+    <title>Shield AI: Junior 3D Graphics Software Engineer - KS</title>
+    <link href="https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · Software · Overland Park, KS, US · $108,800 – $151,320 · Python, C++, JavaScript, Bash, CUDA</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:impiricus:5511994008</id>
+    <title>Impiricus: Software Engineer</title>
+    <link href="https://job-boards.greenhouse.io/impiricus/jobs/5511994008"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "recent graduate" · Software · Atlanta, GA, New York, NY, or Remote, USA · Python, TypeScript, JavaScript, SQL, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:inversionspace:4764905005</id>
+    <title>Inversion Space: RF Engineer I (Entry-Level) 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/inversionspace/jobs/4764905005"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="New Grad"/>
+    <summary>Entry-Level · asks 1+ yr · Hardware &amp; Silicon · Playa Vista, California, United States · Python, MATLAB · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:roblox:8435831</id>
+    <title>Roblox: [2027] Engine Software Engineer, Early Career</title>
+    <link href="https://careers.roblox.com/jobs/8435831?gh_jid=8435831"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Class of 2027 · Software · San Mateo, CA, United States · C++, C#, Rust, TypeScript · H-1B track record: ~186 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:roblox:8430269</id>
+    <title>Roblox: [2027] Frontend Software Engineer, Early Career</title>
+    <link href="https://careers.roblox.com/jobs/8430269?gh_jid=8430269"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Class of 2027 · Software · San Mateo, CA, United States · React · H-1B track record: ~186 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:roblox:8486186</id>
+    <title>Roblox: [2027] Machine Learning Engineer, Early Career</title>
+    <link href="https://careers.roblox.com/jobs/8486186?gh_jid=8486186"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Class of 2027 · ML/AI &amp; Research · San Mateo, CA, United States · Python, Java, C++, LLMs, Computer Vision · H-1B track record: ~186 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:roblox:8431693</id>
+    <title>Roblox: [2027] Security Software Engineer, Early Career</title>
+    <link href="https://careers.roblox.com/jobs/8431693?gh_jid=8431693"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Class of 2027 · Security · San Mateo, CA, United States · Python, Rust · H-1B track record: ~186 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:8977587002</id>
+    <title>SpaceX: Antenna Engineer, Satellites (Starlink)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/8977587002?gh_jid=8977587002"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Redmond, WA · Python, C++, C#, MATLAB</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:8975383002</id>
+    <title>SpaceX: Hardware Test Engineer (Starlink)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002"/>
+    <updated>2026-12-16T09:05:06Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Redmond, WA · Python, C++, MATLAB</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:accenturefederalservices:4714235006</id>
     <title>Accenture: Software Engineer 🇺🇸</title>
@@ -205,7 +285,7 @@
     <link href="https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009"/>
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="New Grad"/>
-    <summary>New Grad · Software · Seattle, Washington</summary>
+    <summary>New Grad · Software · Seattle, Washington · Python, PyTorch, LLMs, CUDA · sponsorship: offers</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:olsson:5446793008</id>
@@ -221,7 +301,7 @@
     <link href="https://job-boards.greenhouse.io/olsson/jobs/5446806008"/>
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="Entry level"/>
-    <summary>Associate Electrical · Hardware &amp; Silicon · Arizona - Remote; Arkansas - Remote; Florida - Remote; Georgia - Remote; Iowa - Remote; Kansas - Remote; Missouri - Remote; Nebraska - Remote; Oklahoma - Remote; Texas - Remote</summary>
+    <summary>Associate Electrical · asks 1+ yr · Hardware &amp; Silicon · Arizona - Remote; Arkansas - Remote; Florida - Remote; Georgia - Remote; Iowa - Remote; Kansas - Remote; Missouri - Remote; Nebraska - Remote; Oklahoma - Remote; Texas - Remote</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:orbisoperations:4436220009</id>
@@ -229,15 +309,15 @@
     <link href="https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009"/>
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="New Grad"/>
-    <summary>Entry-Level · ML/AI &amp; Research · Remote - US</summary>
+    <summary>Entry-Level · asks 0 yrs · ML/AI &amp; Research · Remote - US · Python, LLMs, Docker</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:otrcapital1:8978284002</id>
-    <title>OTR Solutions: Junior Salesforce Platform Engineer</title>
+    <title>OTR Solutions: Junior Salesforce Platform Engineer 🛂</title>
     <link href="https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002"/>
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="Entry level"/>
-    <summary>Junior · Infra &amp; Cloud · Roswell, GA</summary>
+    <summary>Junior · Infra &amp; Cloud · Roswell, GA · Python, Java, C#, JavaScript, Git · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:robinhood:8477674</id>
@@ -267,17 +347,17 @@
     <id>urn:newgrad-engine:greenhouse:spacex:8696622002</id>
     <title>SpaceX: Optical Engineer (Starshield)</title>
     <link href="https://boards.greenhouse.io/spacex/jobs/8696622002?gh_jid=8696622002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
+    <updated>2026-12-16T08:46:51Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · $20k/yr · Python, C++, MATLAB, Linux</summary>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · $20k/yr · Python, C++, MATLAB, Linux · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8723913002</id>
     <title>SpaceX: Test Engineer (Dragon)</title>
     <link href="https://boards.greenhouse.io/spacex/jobs/8723913002?gh_jid=8723913002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
+    <updated>2026-12-16T09:05:06Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Cape Canaveral, FL · Python, C++</summary>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Cape Canaveral, FL · Python, C++ · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8726512002</id>
@@ -723,88 +803,8 @@
     <id>urn:newgrad-engine:ashby:benchling:6183438d-1ff6-4389-aff9-a0128ff3a407</id>
     <title>Benchling: Software Engineer, Big Data Infrastructure</title>
     <link href="https://jobs.ashbyhq.com/benchling/6183438d-1ff6-4389-aff9-a0128ff3a407"/>
-    <updated>2026-12-14T20:12:22Z</updated>
+    <updated>2026-12-16T09:05:06Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Data &amp; Analytics · San Francisco, CA · $136,435 – $166,754 • Offers Equity · Python, SQL, Kubernetes, Terraform, Kafka · H-1B track record: ~17 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:benchling:baa78673-4c25-4d61-8888-2eac4c63d8c5</id>
-    <title>Benchling: Software Engineer, CDC</title>
-    <link href="https://jobs.ashbyhq.com/benchling/baa78673-4c25-4d61-8888-2eac4c63d8c5"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · San Francisco, CA · $136,435 – $166,754 • Offers Equity · H-1B track record: ~17 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:blissway:5f15b5dd-1eef-4e0e-a912-6993a9c746d2</id>
-    <title>Blissway: Electrical Engineer, Recent Graduate</title>
-    <link href="https://jobs.ashbyhq.com/blissway/5f15b5dd-1eef-4e0e-a912-6993a9c746d2"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Recent Graduate · Class of 2026 · Hardware &amp; Silicon · Denver, Colorado · $125K – $165K • Offers Equity · Python, C++, TypeScript, Computer Vision, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:bridger:5a4a77e4-31a0-40c6-8e3d-9b5c6205943f</id>
-    <title>Bridger: Early Career Product Engineer</title>
-    <link href="https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · asks 0 yrs · Hardware &amp; Silicon · New York City · TypeScript, React, Next.js</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:cerebras:1b4ca166-72a2-4af2-9910-6b3bfd61a676</id>
-    <title>Cerebras: Electrical Engineer New Grad</title>
-    <link href="https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>New Grad · Hardware &amp; Silicon · Sunnyvale, CA · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:cerebras:fb789d52-a72d-4d70-bdd1-44d290980490</id>
-    <title>Cerebras: Power Validation Engineer New Grad</title>
-    <link href="https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>New Grad · Hardware &amp; Silicon · Sunnyvale, CA · Python, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:clera:ed478508-c732-4324-913a-647135cdad35</id>
-    <title>Clera: AI Researcher / Engineer</title>
-    <link href="https://jobs.ashbyhq.com/Clera/ed478508-c732-4324-913a-647135cdad35"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · ML/AI &amp; Research · United States · $1M</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:collinear-ai:06258760-3ac3-4cee-9ffc-f4ef021731aa</id>
-    <title>Collinear AI: MTS - Research (Cybersecurity)</title>
-    <link href="https://jobs.ashbyhq.com/collinear-ai/06258760-3ac3-4cee-9ffc-f4ef021731aa"/>
-    <updated>2026-12-15T18:04:26Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "Recent graduates" · Security · Sunnyvale, California · Python, Java, C++, Rust, TypeScript · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:commure:259988fe-0389-461f-823c-36d81840d465</id>
-    <title>Commure: Software Engineer, Scribe AI</title>
-    <link href="https://jobs.ashbyhq.com/Commure/259988fe-0389-461f-823c-36d81840d465"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Mountain View, CA · $130K – $180K • Offers Equity · Python, TypeScript, JavaScript, Swift, LLMs · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:deepgram:dbf72159-6a8f-4825-ae7c-124cfda76de4</id>
-    <title>Deepgram: People AI Operations Specialist</title>
-    <link href="https://jobs.ashbyhq.com/Deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4"/>
-    <updated>2026-12-15T18:04:26Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · USA - Remote · $110K – $150K • Offers Equity • Offers Bonus • Multiple Ranges · Python, TypeScript, JavaScript, SQL, LLMs · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:deeter-analytics:a93aae94-6025-4977-a5c0-657874c6a230</id>
-    <title>Deeter Analytics: Junior Quantitative Researcher</title>
-    <link href="https://jobs.ashbyhq.com/deeter-analytics/a93aae94-6025-4977-a5c0-657874c6a230"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="Entry level"/>
-    <summary>Junior · Quant · US - Remote · Python, SQL, Pandas</summary>
+    <summary>Posting asks 1+ yr · Data &amp; Analytics · San Francisco, CA · $136,435 – $166,754 • Offers Equity · Python, SQL, Kubernetes, Terraform, Kafka · status: closed · H-1B track record: ~17 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
