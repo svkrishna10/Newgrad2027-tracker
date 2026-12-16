@@ -1,22 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2441628",
-      "oracle:ehzq.fa.us2.oraclecloud.com:116544",
-      "lever:subsense:2d93beb2-7226-4ffc-95e8-c27936a1f10c",
-      "lever:txse:5853e3e9-24d2-4c36-b23f-d527fa911a21",
-      "greenhouse:lyft:8986952002",
-      "greenhouse:spacex:8939697002",
-      "greenhouse:zscaler:5283494007"
-    ],
-    "telegram": [
-      "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2441628",
-      "oracle:ehzq.fa.us2.oraclecloud.com:116544",
-      "lever:subsense:2d93beb2-7226-4ffc-95e8-c27936a1f10c",
-      "lever:txse:5853e3e9-24d2-4c36-b23f-d527fa911a21",
-      "greenhouse:lyft:8986952002",
-      "greenhouse:spacex:8939697002",
-      "greenhouse:zscaler:5283494007"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
