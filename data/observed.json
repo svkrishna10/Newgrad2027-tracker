@@ -758,9 +758,10 @@
       "greenhouse:spacex:8743362002",
       "greenhouse:spacex:8743440002",
       "greenhouse:spacex:8802897002",
-      "greenhouse:spacex:8893406002"
+      "greenhouse:spacex:8893406002",
+      "greenhouse:spacex:8939697002"
      ],
-     "count": 9
+     "count": 10
     },
     "New Grad 2026": {
      "first_posted": "2026-08-14",
@@ -772,9 +773,10 @@
       "greenhouse:spacex:8730567002",
       "greenhouse:spacex:8743440002",
       "greenhouse:spacex:8802897002",
-      "greenhouse:spacex:8893406002"
+      "greenhouse:spacex:8893406002",
+      "greenhouse:spacex:8939697002"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -925,5 +927,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T09:05:06Z"
+ "updated_at": "2026-12-16T19:43:31Z"
 }

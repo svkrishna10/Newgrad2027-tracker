@@ -2182,6 +2182,18 @@
 2.0
 ]
 },
+"greenhouse:akunacapital:8403931": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+2.0
+]
+},
 "greenhouse:alarmcom:8828043002": {
 "classes": [],
 "clearance": null,
@@ -2814,6 +2826,16 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:andurilindustries:5226471007": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:andurilindustries:5226473007": {
 "classes": [],
 "clearance": null,
@@ -3438,6 +3460,19 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:andurilindustries:5287701007": {
+"classes": [],
+"clearance": "Top Secret",
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+5.0,
+3.0
+],
+"yoe_specific": []
+},
 "greenhouse:andurilindustries:5287840007": {
 "classes": [],
 "clearance": null,
@@ -4054,6 +4089,16 @@
 "classes": [],
 "clearance": null,
 "degree": "BS/MS/PhD",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
+"greenhouse:andurilindustries:5328927007": {
+"classes": [],
+"clearance": "Secret",
+"degree": null,
 "ng_text": "",
 "seen": "2026-12-16",
 "v": 1,
@@ -5171,6 +5216,18 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:avepoint:8488404": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+3.0
+]
+},
 "greenhouse:avride:4458584009": {
 "classes": [],
 "clearance": null,
@@ -5928,6 +5985,18 @@
 "v": 1,
 "yoe_general": [
 2.0
+],
+"yoe_specific": []
+},
+"greenhouse:capitaltg:5328544007": {
+"classes": [],
+"clearance": "Public Trust",
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+5.0
 ],
 "yoe_specific": []
 },
@@ -8021,6 +8090,21 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:doordashusa:8494049": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+5.0,
+4.0,
+2.0,
+2.0
+],
+"yoe_specific": []
+},
 "greenhouse:dropbox:8328511": {
 "classes": [],
 "clearance": null,
@@ -8779,6 +8863,16 @@
 3.0,
 3.0
 ],
+"yoe_specific": []
+},
+"greenhouse:formic:4736745006": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
 "yoe_specific": []
 },
 "greenhouse:fourhands:4474216009": {
@@ -11323,6 +11417,18 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:layerhealth:5512248008": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+3.0
+],
+"yoe_specific": []
+},
 "greenhouse:leolabsinc:4525481009": {
 "classes": [],
 "clearance": "Clearance",
@@ -11666,6 +11772,18 @@
 "degree": "MS/PhD",
 "ng_text": "",
 "seen": "2026-12-14",
+"v": 1,
+"yoe_general": [
+1.0
+],
+"yoe_specific": []
+},
+"greenhouse:lyft:8986952002": {
+"classes": [],
+"clearance": null,
+"degree": "MS/PhD",
+"ng_text": "",
+"seen": "2026-12-16",
 "v": 1,
 "yoe_general": [
 1.0
@@ -16856,6 +16974,19 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:spacex:8939697002": {
+"classes": [
+2026,
+2027
+],
+"clearance": null,
+"degree": "BS",
+"ng_text": "NEW GRADUATE",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:spacex:8939698002": {
 "classes": [],
 "clearance": null,
@@ -20279,6 +20410,30 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:vercel:6288853004": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+4.0
+]
+},
+"greenhouse:verifone:8236883003": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+8.0
+],
+"yoe_specific": []
+},
 "greenhouse:verisign:8010830003": {
 "classes": [],
 "clearance": null,
@@ -21096,6 +21251,19 @@
 "v": 1,
 "yoe_general": [
 6.0
+],
+"yoe_specific": []
+},
+"greenhouse:zscaler:5283494007": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+0.0,
+0.0
 ],
 "yoe_specific": []
 },
@@ -22069,6 +22237,19 @@
 "yoe_specific": [
 10.0
 ]
+},
+"oracle:ehzq.fa.us2.oraclecloud.com:116544": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+1.0,
+1.0
+],
+"yoe_specific": []
 },
 "oracle:ejcu.fa.us6.oraclecloud.com:1000501": {
 "classes": [],
@@ -24705,6 +24886,16 @@
 ],
 "yoe_specific": []
 },
+"oracle:fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com:26868": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "oracle:fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com:26953": {
 "classes": [],
 "clearance": null,
@@ -24831,6 +25022,16 @@
 "degree": null,
 "ng_text": "",
 "seen": "2026-12-14",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
+"oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2441628": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "early career professional",
+"seen": "2026-12-16",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -25477,6 +25678,18 @@
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
+},
+"oracle:hctz.fa.us2.oraclecloud.com:2507417": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "entry-level candidates",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+5.0
+]
 },
 "oracle:hctz.fa.us2.oraclecloud.com:2507496": {
 "classes": [],
@@ -27876,6 +28089,18 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"smartrecruiters:SyncreonConsulting:744000167460149": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [
+10.0
+],
+"yoe_specific": []
+},
 "smartrecruiters:TMSLLC:744000166516038": {
 "classes": [],
 "clearance": null,
@@ -28215,6 +28440,19 @@
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
+},
+"workable:alphax:990281C818": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-16",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+5.0,
+5.0
+]
 },
 "workable:alphax:BEA0051A39": {
 "classes": [],
