@@ -5,8 +5,72 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-17T19:16:37Z</updated>
+  <updated>2026-12-17T23:01:46Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:oracle:eczy.fa.us2.oraclecloud.com:47134</id>
+    <title>Acosta Group: Client Data Analyst I</title>
+    <link href="https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/47134"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="Entry level"/>
+    <summary>Analyst I · Data &amp; Analytics · Bentonville, AR, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com:23855</id>
+    <title>EXL: Junior Developer</title>
+    <link href="https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · asks 0 yrs · Software · United States · C#, JavaScript, SQL, .NET, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:ashby:goaly:22f06817-02e4-4e0a-b824-9ac9f6f47265</id>
+    <title>Goaly: AI Infra Engineer -- Early Career</title>
+    <link href="https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · ML/AI &amp; Research · Palo Alto, CA, USA · Python, C++, Rust, PyTorch, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:lever:hermeus:052211c1-9a98-4d94-891a-23b120064cae</id>
+    <title>Hermeus: Cybersecurity Analyst 🇺🇸</title>
+    <link href="https://jobs.lever.co/hermeus/052211c1-9a98-4d94-891a-23b120064cae"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Security · Los Angeles, CA · 115,000–200,000 USD/yr · Python, LLMs, GCP, Azure · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:andurilindustries:5330155007</id>
+    <title>Anduril: Associate Systems Security Engineer, Program Protection</title>
+    <link href="https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate Systems · Security · Costa Mesa, California, United States · Python, C++, Bash, Computer Vision, Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:evio:4765515005</id>
+    <title>Evio: Associate AI Software Engineer</title>
+    <link href="https://job-boards.greenhouse.io/evio/jobs/4765515005"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate AI · ML/AI &amp; Research · Remote, United States · Python, TypeScript, SQL, React, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:NorthwesternMedicine:744000167761005</id>
+    <title>Northwestern Medicine: Software Developer Associate</title>
+    <link href="https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · Software · Chicago, IL, United States (Hybrid) · C#, JavaScript, SQL, React, Angular</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:twitch:8986120002</id>
+    <title>Twitch: Software Engineer I, Creator Monetization</title>
+    <link href="https://job-boards.greenhouse.io/twitch/jobs/8986120002"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 1+ yr · Software · San Francisco, CA · Java, C++, TypeScript, Ruby</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:aurora-operations-inc:434dbfb2-9933-4cbd-a9dc-ef8350dc2544</id>
     <title>Aurora Innovation: Data Scientist</title>
@@ -14,14 +78,6 @@
     <updated>2026-12-17T19:16:37Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Data &amp; Analytics · Pittsburgh, PA · Python, C++, SQL, scikit-learn, Pandas · H-1B track record: ~163 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:efds.fa.em5.oraclecloud.com:75396</id>
-    <title>Ford Motor Company: Electronics Hardware Engineer – Failure Analysis</title>
-    <link href="https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396"/>
-    <updated>2026-12-17T19:16:37Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "recent graduate" · Hardware &amp; Silicon · Long Beach, CA, United States · sponsorship: offers · H-1B track record: ~1.1k approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:breezy:nationsbenefits:6cbdbcb59fbe</id>
@@ -48,20 +104,28 @@
     <summary>Posting: "no experience required" · Hardware &amp; Silicon · Austin, Texas, United States · Python, C++, Bash, Linux, Verilog · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:smartrecruiters:BostonEngineeringCorporation:744000167692629</id>
-    <title>Boston Engineering: Embedded Software Engineer</title>
-    <link href="https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629"/>
-    <updated>2026-12-17T19:16:37Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "Early-career candidates" · Embedded &amp; Firmware · Waltham, MA, United States · $85k–$128k/yr · Python, C++, Linux, Git</summary>
-  </entry>
-  <entry>
     <id>urn:newgrad-engine:greenhouse:clear:8486476</id>
     <title>CLEAR: Data Engineer I</title>
     <link href="https://job-boards.greenhouse.io/clear/jobs/8486476"/>
     <updated>2026-12-17T19:16:37Z</updated>
     <category term="Entry level"/>
     <summary>Engineer I · asks 0 yrs · Data &amp; Analytics · New York, NY, United States · Python, SQL, dbt, Snowflake</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:efds.fa.em5.oraclecloud.com:75396</id>
+    <title>Ford Motor Company: Electronics Hardware Engineer – Failure Analysis</title>
+    <link href="https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "recent graduate" · Hardware &amp; Silicon · Long Beach, CA, United States · sponsorship: offers · H-1B track record: ~1.1k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:BostonEngineeringCorporation:744000167692629</id>
+    <title>Boston Engineering: Embedded Software Engineer</title>
+    <link href="https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "Early-career candidates" · Embedded &amp; Firmware · Waltham, MA, United States · $85k–$128k/yr · Python, C++, Linux, Git</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:doordashusa:8294468</id>
@@ -742,69 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting: "no experience required" · Hardware &amp; Silicon · New York, NY, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:iadugs.fa.ocs.oraclecloud.com:974</id>
-    <title>Legrand: Applications Engineer</title>
-    <link href="https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/974"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "Recent graduate" · Hardware &amp; Silicon · Canonsburg, PA, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:10351</id>
-    <title>Ralliant: Applications Engineer</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10351"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "early-career engineer" · Hardware &amp; Silicon · Beaverton, OR, United States; San Jose, CA, United States · Python, C#</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:jpmc.fa.oraclecloud.com:210817401</id>
-    <title>JPMorganChase: Investment Banking - Strategic Investment Group, Infrastructure - Analyst</title>
-    <link href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210817401"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Data &amp; Analytics · NY, United States · H-1B track record: ~4.7k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:smartrecruiters:Keenfinity:744000167041379</id>
-    <title>Keenfinity: Associate Electrical Engineer</title>
-    <link href="https://jobs.smartrecruiters.com/Keenfinity/744000167041379"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="Entry level"/>
-    <summary>Associate Electrical · Hardware &amp; Silicon · Fairport, NY, United States · $80k–$88k/yr</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:smartrecruiters:Keenfinity:744000167041429</id>
-    <title>Keenfinity: Associate Firmware Engineer</title>
-    <link href="https://jobs.smartrecruiters.com/Keenfinity/744000167041429"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="Entry level"/>
-    <summary>Associate Firmware · asks 1+ yr · Embedded &amp; Firmware · Fairport, NY, United States (Hybrid) · $80k–$88k/yr · C++, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:workable:datavisor-jobs:5F7109B03C</id>
-    <title>DataVisor: Software Engineer, AI Solutions</title>
-    <link href="https://apply.workable.com/datavisor-jobs/j/5F7109B03C/"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Mountain View, California, United States (Hybrid) · Python, Java, TypeScript, LLMs, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10513110</id>
-    <title>Amazon: Software Development Engineer, Amazon Leo, Early Career - 2026 🇺🇸</title>
-    <link href="https://www.amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2026 · Software · Redmond, Washington, USA · Python, Java, C++, C#, Rust · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10513820</id>
-    <title>Amazon: Data Engineer I, Fire TV</title>
-    <link href="https://www.amazon.jobs/en/jobs/10513820/data-engineer-i-fire-tv"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="Entry level"/>
-    <summary>Engineer I · asks 1+ yr · Data &amp; Analytics · Seattle, Washington, USA · Python, SQL, Scala, LLMs, AWS · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
 </feed>
