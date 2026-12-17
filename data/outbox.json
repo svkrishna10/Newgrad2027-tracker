@@ -1,16 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "lever:gauntlet:2e8b0930-3890-444d-8bce-ff30228f9565",
-      "oracle:ejhp.fa.us6.oraclecloud.com:2631559",
-      "greenhouse:doordashusa:8294468",
-      "smartrecruiters:RenesasElectronics:744000167681699"
-    ],
-    "telegram": [
-      "lever:gauntlet:2e8b0930-3890-444d-8bce-ff30228f9565",
-      "oracle:ejhp.fa.us6.oraclecloud.com:2631559",
-      "greenhouse:doordashusa:8294468",
-      "smartrecruiters:RenesasElectronics:744000167681699"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
