@@ -1,20 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "amazon:amazon:10631544",
-      "greenhouse:castelioncorporation:4557418009",
-      "smartrecruiters:MissionCriticalGroup:3743990017495066",
-      "greenhouse:robinhood:8477149",
-      "greenhouse:robinhood:8477132",
-      "greenhouse:robinhood:8469139"
-    ],
-    "telegram": [
-      "amazon:amazon:10631544",
-      "greenhouse:castelioncorporation:4557418009",
-      "smartrecruiters:MissionCriticalGroup:3743990017495066",
-      "greenhouse:robinhood:8477149",
-      "greenhouse:robinhood:8477132",
-      "greenhouse:robinhood:8469139"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
