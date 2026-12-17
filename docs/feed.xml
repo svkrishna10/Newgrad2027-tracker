@@ -5,7 +5,7 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-17T01:20:12Z</updated>
+  <updated>2026-12-17T07:17:09Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
   <entry>
     <id>urn:newgrad-engine:amazon:amazon:10631544</id>
@@ -24,12 +24,12 @@
     <summary>Junior · asks 2+ yrs · Hardware &amp; Silicon · Torrance, CA · Python, C++</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:smartrecruiters:MissionCriticalGroup:3743990017495066</id>
-    <title>Mission Critical Group: Electrical Engineer</title>
-    <link href="https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017495066"/>
+    <id>urn:newgrad-engine:greenhouse:robinhood:8469139</id>
+    <title>Robinhood: Software Engineer</title>
+    <link href="https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&amp;gh_jid=8469139"/>
     <updated>2026-12-17T01:20:12Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bay Saint Louis, Mississippi, United States</summary>
+    <summary>2 openings · Posting asks 1+ yr · Software · Menlo Park, CA · $165.131k–$189.9k/yr · Python, Java, Go, Kotlin, Scala</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:robinhood:8477149</id>
@@ -40,12 +40,12 @@
     <summary>Posting asks 1+ yr · Data &amp; Analytics · Menlo Park, CA · $79.269k–$91.159k/yr · Python, SQL, Tableau</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:greenhouse:robinhood:8469139</id>
-    <title>Robinhood: Software Engineer</title>
-    <link href="https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&amp;gh_jid=8469139"/>
+    <id>urn:newgrad-engine:smartrecruiters:MissionCriticalGroup:3743990017495066</id>
+    <title>Mission Critical Group: Electrical Engineer</title>
+    <link href="https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017495066"/>
     <updated>2026-12-17T01:20:12Z</updated>
     <category term="From posting"/>
-    <summary>2 openings · Posting asks 1+ yr · Software · Menlo Park, CA · $165.131k–$189.9k/yr · Python, Java, Go, Kotlin, Scala</summary>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bay Saint Louis, Mississippi, United States</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:lyft:8986952002</id>
@@ -91,9 +91,9 @@
     <id>urn:newgrad-engine:oracle:ehzq.fa.us2.oraclecloud.com:116544</id>
     <title>Grant Thornton: AI Data Engineer Associate 🛂</title>
     <link href="https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116544"/>
-    <updated>2026-12-16T19:43:31Z</updated>
+    <updated>2026-12-17T07:17:09Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Edison, NJ, United States; Atlanta, GA, United States; Chicago, IL, United States; Baltimore, MD, United States; Minneapolis, MN, United States; New York, NY, United States; Charlotte, NC, United States; Austin, TX, United States; Dallas, TX, United States; Houston, TX, United States; Milwaukee, WI, United States; Boston, MA, United States; Philadelphia, PA, United States; Arlington, VA, United States · Python, SQL, LLMs, Git, Databricks · sponsorship: no-sponsorship · H-1B track record: ~118 approvals (FY2022–2023)</summary>
+    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Edison, NJ, United States; Atlanta, GA, United States; Chicago, IL, United States; Baltimore, MD, United States; Minneapolis, MN, United States; New York, NY, United States; Charlotte, NC, United States; Austin, TX, United States; Dallas, TX, United States; Houston, TX, United States; Milwaukee, WI, United States; Boston, MA, United States; Philadelphia, PA, United States; Arlington, VA, United States · Python, SQL, LLMs, Git, Databricks · sponsorship: no-sponsorship · status: closed · H-1B track record: ~118 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2441628</id>
