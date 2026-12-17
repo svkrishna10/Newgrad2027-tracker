@@ -5,23 +5,71 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-16T19:43:31Z</updated>
+  <updated>2026-12-17T01:20:12Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
   <entry>
-    <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2441628</id>
-    <title>Cummins: Electronic Systems Engineer - Software</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "early career professional" · Infra &amp; Cloud · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+    <id>urn:newgrad-engine:amazon:amazon:10631544</id>
+    <title>Amazon: Security Engineer I, RTA Security Engineering</title>
+    <link href="https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering"/>
+    <updated>2026-12-17T01:20:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · Security · Seattle, Washington, USA · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:oracle:ehzq.fa.us2.oraclecloud.com:116544</id>
-    <title>Grant Thornton: AI Data Engineer Associate 🛂</title>
-    <link href="https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116544"/>
+    <id>urn:newgrad-engine:greenhouse:castelioncorporation:4557418009</id>
+    <title>Castelion: Junior Avionics Test Engineer</title>
+    <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4557418009"/>
+    <updated>2026-12-17T01:20:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · asks 2+ yrs · Hardware &amp; Silicon · Torrance, CA · Python, C++</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:MissionCriticalGroup:3743990017495066</id>
+    <title>Mission Critical Group: Electrical Engineer</title>
+    <link href="https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017495066"/>
+    <updated>2026-12-17T01:20:12Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bay Saint Louis, Mississippi, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:robinhood:8477149</id>
+    <title>Robinhood: Data Scientist Product, Corporate Strategy</title>
+    <link href="https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&amp;gh_jid=8477149"/>
+    <updated>2026-12-17T01:20:12Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Data &amp; Analytics · Menlo Park, CA · $79.269k–$91.159k/yr · Python, SQL, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:robinhood:8469139</id>
+    <title>Robinhood: Software Engineer</title>
+    <link href="https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&amp;gh_jid=8469139"/>
+    <updated>2026-12-17T01:20:12Z</updated>
+    <category term="From posting"/>
+    <summary>2 openings · Posting asks 1+ yr · Software · Menlo Park, CA · $165.131k–$189.9k/yr · Python, Java, Go, Kotlin, Scala</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:lyft:8986952002</id>
+    <title>Lyft: Data Scientist, Algorithms - Integrity &amp; Identity</title>
+    <link href="https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002"/>
     <updated>2026-12-16T19:43:31Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Edison, NJ, United States; Atlanta, GA, United States; Chicago, IL, United States; Baltimore, MD, United States; Minneapolis, MN, United States; New York, NY, United States; Charlotte, NC, United States; Austin, TX, United States; Dallas, TX, United States; Houston, TX, United States; Milwaukee, WI, United States; Boston, MA, United States; Philadelphia, PA, United States; Arlington, VA, United States · Python, SQL, LLMs, Git, Databricks · sponsorship: no-sponsorship · H-1B track record: ~118 approvals (FY2022–2023)</summary>
+    <summary>Posting asks 1+ yr · Data &amp; Analytics · San Francisco, CA · Python · H-1B track record: ~348 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:8939697002</id>
+    <title>SpaceX: New Graduate Engineer, Aerospace Software (Starfall)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002"/>
+    <updated>2026-12-16T19:43:31Z</updated>
+    <category term="New Grad"/>
+    <summary>New Graduate · Class of 2027 · Software · Hawthorne, CA · C++, Bash, Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:zscaler:5283494007</id>
+    <title>Zscaler: Software Development Engineer</title>
+    <link href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"/>
+    <updated>2026-12-16T19:43:31Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · Software · Santa Clara, California, USA · Python, Java, SQL, GCP, Azure · H-1B track record: ~162 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:lever:subsense:2d93beb2-7226-4ffc-95e8-c27936a1f10c</id>
@@ -40,28 +88,20 @@
     <summary>Posting: "recent graduates" · Software · Dallas, TX · Python, Java, C++, Kotlin, Linux</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:greenhouse:lyft:8986952002</id>
-    <title>Lyft: Data Scientist, Algorithms - Integrity &amp; Identity</title>
-    <link href="https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002"/>
+    <id>urn:newgrad-engine:oracle:ehzq.fa.us2.oraclecloud.com:116544</id>
+    <title>Grant Thornton: AI Data Engineer Associate 🛂</title>
+    <link href="https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116544"/>
     <updated>2026-12-16T19:43:31Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Data &amp; Analytics · San Francisco, CA · Python · H-1B track record: ~348 approvals (FY2022–2023)</summary>
+    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Edison, NJ, United States; Atlanta, GA, United States; Chicago, IL, United States; Baltimore, MD, United States; Minneapolis, MN, United States; New York, NY, United States; Charlotte, NC, United States; Austin, TX, United States; Dallas, TX, United States; Houston, TX, United States; Milwaukee, WI, United States; Boston, MA, United States; Philadelphia, PA, United States; Arlington, VA, United States · Python, SQL, LLMs, Git, Databricks · sponsorship: no-sponsorship · H-1B track record: ~118 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8939697002</id>
-    <title>SpaceX: New Graduate Engineer, Aerospace Software (Starfall)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="New Grad"/>
-    <summary>New Graduate · Class of 2026/2027 · Software · Hawthorne, CA · C++, Bash, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:zscaler:5283494007</id>
-    <title>Zscaler: Software Development Engineer</title>
-    <link href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"/>
+    <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2441628</id>
+    <title>Cummins: Electronic Systems Engineer - Software</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628"/>
     <updated>2026-12-16T19:43:31Z</updated>
     <category term="From posting"/>
-    <summary>Posting: "no experience required" · Software · Santa Clara, California, USA · Python, Java, SQL, GCP, Azure · H-1B track record: ~162 approvals (FY2022–2023)</summary>
+    <summary>Posting: "early career professional" · Infra &amp; Cloud · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:shield:278bdf33-85f0-49ab-a448-567e7e362ca2</id>
@@ -419,25 +459,25 @@
     <id>urn:newgrad-engine:greenhouse:spacex:8726512002</id>
     <title>SpaceX: Electrical Engineer, Radiation Effects</title>
     <link href="https://boards.greenhouse.io/spacex/jobs/8726512002?gh_jid=8726512002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
+    <updated>2026-12-17T01:00:12Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · Python, JavaScript, SQL, HTML/CSS</summary>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · Python, JavaScript, SQL, HTML/CSS · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8727656002</id>
     <title>SpaceX: Integration &amp; Test Engineer, AI Satellites (Starmind)</title>
     <link href="https://boards.greenhouse.io/spacex/jobs/8727656002?gh_jid=8727656002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
+    <updated>2026-12-17T01:00:12Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bastrop, TX · Python, MATLAB</summary>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bastrop, TX · Python, MATLAB · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8727884002</id>
     <title>SpaceX: Automation and Controls Engineer, AI Satellites (Starmind)</title>
     <link href="https://boards.greenhouse.io/spacex/jobs/8727884002?gh_jid=8727884002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
+    <updated>2026-12-17T01:00:12Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Bastrop, TX</summary>
+    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Bastrop, TX · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8742411002</id>
@@ -766,45 +806,5 @@
     <updated>2026-12-14T20:12:22Z</updated>
     <category term="New Grad"/>
     <summary>Early Career · Class of 2027 · Embedded &amp; Firmware · Redmond, Washington, USA · Python, Java, C++, C#, Rust · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10601956</id>
-    <title>Amazon: Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2027, Amazon Dedicated Cloud (ADC) 🇺🇸</title>
-    <link href="https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Infra &amp; Cloud · Seattle, Washington, USA · Python, Java, C++, C#, Rust · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:1x:5b2b4c73-13b5-46ca-8467-8024741a4b57</id>
-    <title>1X: AI Residency</title>
-    <link href="https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="Program"/>
-    <summary>AI Residency · ML/AI &amp; Research · San Carlos, CA · $10K per month · Python, PyTorch, TensorFlow, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:42dot:a3788235-4a51-492c-abfd-23b89d6dd411</id>
-    <title>42dot: Machine Learning Engineer, Autonomy</title>
-    <link href="https://jobs.ashbyhq.com/42dot/a3788235-4a51-492c-abfd-23b89d6dd411"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Sunnyvale, United States · Python, C++, PyTorch, Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:ambral:56dfa5cb-f18a-474f-88aa-adea46605c38</id>
-    <title>Ambral: Member of Technical Staff (Evals &amp; Post-Training)</title>
-    <link href="https://jobs.ashbyhq.com/Ambral/56dfa5cb-f18a-474f-88aa-adea46605c38"/>
-    <updated>2026-12-15T18:04:26Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · New York · $165K – $325K • Offers Equity · LLMs · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:ambral:bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90</id>
-    <title>Ambral: Member of Technical Staff (New Grad)</title>
-    <link href="https://jobs.ashbyhq.com/Ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>New Grad · Software · New York · $140K – $175K • Offers Equity</summary>
   </entry>
 </feed>
