@@ -8119,6 +8119,16 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:doordashusa:8294468": {
+"classes": [],
+"clearance": null,
+"degree": "PhD",
+"ng_text": "",
+"seen": "2026-12-17",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:doordashusa:8304878": {
 "classes": [],
 "clearance": null,
@@ -22628,6 +22638,18 @@
 ],
 "yoe_specific": []
 },
+"oracle:ejhp.fa.us6.oraclecloud.com:2631559": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-17",
+"v": 1,
+"yoe_general": [
+2.0
+],
+"yoe_specific": []
+},
 "oracle:ejko.fa.us2.oraclecloud.com:14799": {
 "classes": [],
 "clearance": null,
@@ -28095,6 +28117,16 @@
 2.0,
 2.0
 ],
+"yoe_specific": []
+},
+"smartrecruiters:RenesasElectronics:744000167681699": {
+"classes": [],
+"clearance": null,
+"degree": "MS",
+"ng_text": "",
+"seen": "2026-12-17",
+"v": 1,
+"yoe_general": [],
 "yoe_specific": []
 },
 "smartrecruiters:Resultant:744000164646320": {

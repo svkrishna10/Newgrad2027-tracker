@@ -5,8 +5,40 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-17T07:17:09Z</updated>
+  <updated>2026-12-17T14:26:48Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:lever:gauntlet:2e8b0930-3890-444d-8bce-ff30228f9565</id>
+    <title>Gauntlet Networks: Software Engineer (Early Career)</title>
+    <link href="https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565"/>
+    <updated>2026-12-17T14:26:48Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · asks 0 yrs · Software · New York City / San Francisco / Los Angeles / Remote · Python, Java, C++, Rust, TypeScript</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:ejhp.fa.us6.oraclecloud.com:2631559</id>
+    <title>Sherwin-Williams: Associate Full Stack Application Developer - Industrial Automation</title>
+    <link href="https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559"/>
+    <updated>2026-12-17T14:26:48Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate Full Stack · asks 2+ yrs · Software · Cleveland, OH, United States · Python, Java, C++, Ruby, Git · H-1B track record: ~94 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:doordashusa:8294468</id>
+    <title>DoorDash: Applied Scientist, Experimentation — New Graduate PhD</title>
+    <link href="https://job-boards.greenhouse.io/doordashusa/jobs/8294468"/>
+    <updated>2026-12-17T14:26:48Z</updated>
+    <category term="New Grad"/>
+    <summary>New Graduate · ML/AI &amp; Research · California, CA; San Francisco, CA; Seattle, WA; New York,NY · Python, Java, SQL, Kotlin, Scala · H-1B track record: ~685 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:RenesasElectronics:744000167681699</id>
+    <title>Renesas Electronics: Associate Validation Engineer</title>
+    <link href="https://jobs.smartrecruiters.com/RenesasElectronics/744000167681699"/>
+    <updated>2026-12-17T14:26:48Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate Validation · Hardware &amp; Silicon · San Jose, CALIFORNIA, United States · Python, C++</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:amazon:amazon:10631544</id>
     <title>Amazon: Security Engineer I, RTA Security Engineering</title>
@@ -774,37 +806,5 @@
     <updated>2026-12-14T20:12:22Z</updated>
     <category term="New Grad"/>
     <summary>Early Career · Class of 2027 · Data &amp; Analytics · Seattle, Washington, USA · Python, Java, C++, C#, Rust · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10595839</id>
-    <title>Amazon: Software Development Engineer (Embedded Systems) Early Career - 2027 (US)</title>
-    <link href="https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Embedded &amp; Firmware · Seattle, Washington, USA · Python, Java, C++, C#, Rust · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10597112</id>
-    <title>Amazon: Software Dev Engineer I, Security Platform</title>
-    <link href="https://www.amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="Entry level"/>
-    <summary>Engineer I · Security · San Francisco, California, USA · LLMs, AWS · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10597803</id>
-    <title>Amazon: Software Development Engineer, Amazon Leo, Early Career - 2027 (US) 🇺🇸</title>
-    <link href="https://www.amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Software · Redmond, Washington, USA · Python, Java, C++, C#, Rust · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10598021</id>
-    <title>Amazon: Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US) 🇺🇸</title>
-    <link href="https://www.amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Embedded &amp; Firmware · Redmond, Washington, USA · Python, Java, C++, C#, Rust · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
 </feed>
