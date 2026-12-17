@@ -1,24 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "oracle:eczy.fa.us2.oraclecloud.com:47134",
-      "oracle:fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com:23855",
-      "ashby:goaly:22f06817-02e4-4e0a-b824-9ac9f6f47265",
-      "lever:hermeus:052211c1-9a98-4d94-891a-23b120064cae",
-      "greenhouse:andurilindustries:5330155007",
-      "greenhouse:evio:4765515005",
-      "smartrecruiters:NorthwesternMedicine:744000167761005",
-      "greenhouse:twitch:8986120002"
-    ],
-    "telegram": [
-      "oracle:eczy.fa.us2.oraclecloud.com:47134",
-      "oracle:fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com:23855",
-      "ashby:goaly:22f06817-02e4-4e0a-b824-9ac9f6f47265",
-      "lever:hermeus:052211c1-9a98-4d94-891a-23b120064cae",
-      "greenhouse:andurilindustries:5330155007",
-      "greenhouse:evio:4765515005",
-      "smartrecruiters:NorthwesternMedicine:744000167761005",
-      "greenhouse:twitch:8986120002"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
