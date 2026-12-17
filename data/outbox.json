@@ -1,6 +1,22 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "ashby:aurora-operations-inc:434dbfb2-9933-4cbd-a9dc-ef8350dc2544",
+      "oracle:efds.fa.em5.oraclecloud.com:75396",
+      "breezy:nationsbenefits:6cbdbcb59fbe",
+      "breezy:nationsbenefits:f8f4e710d8d2",
+      "greenhouse:ambiqmicroinc:4449037009",
+      "smartrecruiters:BostonEngineeringCorporation:744000167692629",
+      "greenhouse:clear:8486476"
+    ],
+    "telegram": [
+      "ashby:aurora-operations-inc:434dbfb2-9933-4cbd-a9dc-ef8350dc2544",
+      "oracle:efds.fa.em5.oraclecloud.com:75396",
+      "breezy:nationsbenefits:6cbdbcb59fbe",
+      "breezy:nationsbenefits:f8f4e710d8d2",
+      "greenhouse:ambiqmicroinc:4449037009",
+      "smartrecruiters:BostonEngineeringCorporation:744000167692629",
+      "greenhouse:clear:8486476"
+    ]
   }
 }

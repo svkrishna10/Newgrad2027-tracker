@@ -5,8 +5,72 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-17T14:26:48Z</updated>
+  <updated>2026-12-17T19:16:37Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:ashby:aurora-operations-inc:434dbfb2-9933-4cbd-a9dc-ef8350dc2544</id>
+    <title>Aurora Innovation: Data Scientist</title>
+    <link href="https://jobs.ashbyhq.com/aurora-operations-inc/434dbfb2-9933-4cbd-a9dc-ef8350dc2544"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Data &amp; Analytics · Pittsburgh, PA · Python, C++, SQL, scikit-learn, Pandas · H-1B track record: ~163 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:efds.fa.em5.oraclecloud.com:75396</id>
+    <title>Ford Motor Company: Electronics Hardware Engineer – Failure Analysis</title>
+    <link href="https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "recent graduate" · Hardware &amp; Silicon · Long Beach, CA, United States · sponsorship: offers · H-1B track record: ~1.1k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:breezy:nationsbenefits:6cbdbcb59fbe</id>
+    <title>NationsBenefits: Site Reliability Engineer I</title>
+    <link href="https://nationsbenefits.breezy.hr/p/6cbdbcb59fbe-site-reliability-engineer-i"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · Infra &amp; Cloud · Hyderabad, IN</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:breezy:nationsbenefits:f8f4e710d8d2</id>
+    <title>NationsBenefits: Software Development Engineer I - DevOps</title>
+    <link href="https://nationsbenefits.breezy.hr/p/f8f4e710d8d2-software-development-engineer-i-devops"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · Infra &amp; Cloud · Hyderabad, IN</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:ambiqmicroinc:4449037009</id>
+    <title>Ambiq: Digital Verification Engineer 🛂</title>
+    <link href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · Hardware &amp; Silicon · Austin, Texas, United States · Python, C++, Bash, Linux, Verilog · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:BostonEngineeringCorporation:744000167692629</id>
+    <title>Boston Engineering: Embedded Software Engineer</title>
+    <link href="https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "Early-career candidates" · Embedded &amp; Firmware · Waltham, MA, United States · $85k–$128k/yr · Python, C++, Linux, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:clear:8486476</id>
+    <title>CLEAR: Data Engineer I</title>
+    <link href="https://job-boards.greenhouse.io/clear/jobs/8486476"/>
+    <updated>2026-12-17T19:16:37Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 0 yrs · Data &amp; Analytics · New York, NY, United States · Python, SQL, dbt, Snowflake</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:doordashusa:8294468</id>
+    <title>DoorDash: Applied Scientist, Experimentation — New Graduate PhD</title>
+    <link href="https://job-boards.greenhouse.io/doordashusa/jobs/8294468"/>
+    <updated>2026-12-17T14:26:48Z</updated>
+    <category term="New Grad"/>
+    <summary>New Graduate · ML/AI &amp; Research · California, CA; San Francisco, CA; Seattle, WA; New York,NY · Python, Java, SQL, Kotlin, Scala · H-1B track record: ~685 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:lever:gauntlet:2e8b0930-3890-444d-8bce-ff30228f9565</id>
     <title>Gauntlet Networks: Software Engineer (Early Career)</title>
@@ -22,14 +86,6 @@
     <updated>2026-12-17T14:26:48Z</updated>
     <category term="Entry level"/>
     <summary>Associate Full Stack · asks 2+ yrs · Software · Cleveland, OH, United States · Python, Java, C++, Ruby, Git · H-1B track record: ~94 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:doordashusa:8294468</id>
-    <title>DoorDash: Applied Scientist, Experimentation — New Graduate PhD</title>
-    <link href="https://job-boards.greenhouse.io/doordashusa/jobs/8294468"/>
-    <updated>2026-12-17T14:26:48Z</updated>
-    <category term="New Grad"/>
-    <summary>New Graduate · ML/AI &amp; Research · California, CA; San Francisco, CA; Seattle, WA; New York,NY · Python, Java, SQL, Kotlin, Scala · H-1B track record: ~685 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:smartrecruiters:RenesasElectronics:744000167681699</id>
@@ -750,61 +806,5 @@
     <updated>2026-12-14T20:12:22Z</updated>
     <category term="Entry level"/>
     <summary>Engineer I · asks 1+ yr · Data &amp; Analytics · Seattle, Washington, USA · Python, SQL, Scala, LLMs, AWS · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10529546</id>
-    <title>Amazon: Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2026, Amazon Dedicated Cloud (ADC) 🇺🇸</title>
-    <link href="https://www.amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2026 · Infra &amp; Cloud · Seattle, Washington, USA · Python, Java, C++, C#, Rust · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10558915</id>
-    <title>Amazon: Software Development Engineer I, Annapurna Labs, Early Career - 2027</title>
-    <link href="https://www.amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Software · Cupertino, California, USA · Python, Java, C++, PyTorch, TensorFlow · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10558918</id>
-    <title>Amazon: ASIC Engineer I, Annapurna Labs, Early Career - 2027</title>
-    <link href="https://www.amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Hardware &amp; Silicon · Cupertino, California, USA · Python, Verilog · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10567489</id>
-    <title>Amazon: Software Development Engineer, ROBOTICS, Early Career - 2027</title>
-    <link href="https://www.amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Software · North Reading, Massachusetts, USA · Python, Java, C++, C#, Rust · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10576621</id>
-    <title>Amazon: ASIC Engineer Early Career - 2027, Project Leo 🇺🇸</title>
-    <link href="https://www.amazon.jobs/en/jobs/10576621/asic-engineer-early-career-2027-project-leo"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Hardware &amp; Silicon · Redmond, Washington, USA · C++, Verilog · sponsorship: citizens-only · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10583340</id>
-    <title>Amazon: Software Development Engineer, Early Career - 2027 (US)</title>
-    <link href="https://www.amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Software · Seattle, Washington, USA · Python, Java, C++, C#, Rust · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10593902</id>
-    <title>Amazon: Software Development Engineer (Database) Early Career- 2027 (US)</title>
-    <link href="https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us"/>
-    <updated>2026-12-14T20:12:22Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Data &amp; Analytics · Seattle, Washington, USA · Python, Java, C++, C#, Rust · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
 </feed>
