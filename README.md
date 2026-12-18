@@ -8,11 +8,11 @@
 
 ### 585 open roles (511 listed below) · 585 new this week
 
-5,361 employers tracked · data as of Dec 18, 2026 at 02:21 UTC
+5,361 employers tracked · data as of Dec 18, 2026 at 08:17 UTC
 
 [New Grad: 169](#section-new-grad) · [Program: 10](#section-program) · [Entry level: 94](#section-level) · [Entry level (posting): 145](#section-text) · [Hardware: 167](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 132 · New Grad 2026: 24 · Not stated: 438_
+_Graduating class named by the employer: New Grad 2027: 132 · New Grad 2026: 23 · Not stated: 438_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -201,7 +201,7 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 | Tower Research Capital ✓ | Quantitative Trader/Researcher - 2027 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024142) | New York, Chicago | 2027 in title · Class of 2027 · asks 0 yrs | Jul 05, 2026 |
 | IMC Trading ✓ | Graduate Quantitative Researcher (PhD) 🎓PhD | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) | Chicago, United States | Graduate Quantitative · Class of 2027 | Jul 01, 2026 |
 | Palantir ✓ | Forward Deployed Software Engineer, New Grad - Commercial | [Apply](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) | Chicago, IL | New Grad · Class of 2027 | Jun 29, 2026 |
-| Palantir ✓ | Software Engineer, New Grad - Privacy & Civil Liberties Engineering 🆕 | [Apply](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) | New York, NY | New Grad · Class of 2026/2027 | Jun 25, 2026 |
+| Palantir ✓ | Software Engineer, New Grad - Privacy & Civil Liberties Engineering 🆕 | [Apply](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) | New York, NY | New Grad · Class of 2027 | Jun 25, 2026 |
 | Voloridge | Quantitative Research Fellowship 2027 🎓PhD | [Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224950009) | Jupiter, FL | 2027 in title · Class of 2027 | Jun 16, 2026 |
 | Palantir ✓ | Forward Deployed Software Engineer, New Grad - Intel, US Government 🇺🇸 🔒 | [Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382) | Washington, D.C. | New Grad | Jun 15, 2026 |
 | Nuance Labs | Member of Technical Staff — Model Optimization and Inference (New Grad) 🎓PhD | [Apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009) | Seattle, Washington | New Grad | Jun 11, 2026 |
@@ -704,7 +704,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,245 of 5,725 registered boards returned successfully across 12 ATS platforms (83% of boards attempted, 75% of the full registry) · completed in 1165.2s · 66 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,187 of 5,725 registered boards returned successfully across 12 ATS platforms (81% of boards attempted, 72% of the full registry) · completed in 1174.9s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

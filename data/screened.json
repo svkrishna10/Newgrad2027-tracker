@@ -22119,6 +22119,18 @@
 ],
 "yoe_specific": []
 },
+"oracle:ebcs.fa.em2.oraclecloud.com:46809": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+5.0
+],
+"yoe_specific": []
+},
 "oracle:ebwh.fa.us2.oraclecloud.com:91780": {
 "classes": [],
 "clearance": null,

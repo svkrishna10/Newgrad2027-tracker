@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T02:21:16Z",
-  "fetched_at": "2026-12-18T02:21:16Z",
-  "duration_seconds": 1165.2,
+  "generated_at": "2026-12-18T08:17:13Z",
+  "fetched_at": "2026-12-18T08:17:13Z",
+  "duration_seconds": 1174.9,
   "companies_total": 5725,
   "companies_by_source": {
     "greenhouse": 1263,
@@ -17,31 +17,29 @@
     "breezy": 23,
     "eightfold": 1
   },
-  "quarantined": 418,
-  "rotated_out_this_run": 1396,
-  "fetched_ok": 3245,
-  "fetch_errors": 666,
+  "quarantined": 459,
+  "rotated_out_this_run": 1339,
+  "fetched_ok": 3187,
+  "fetch_errors": 740,
   "errors_by_source": {
-    "workday": 621,
-    "workable": 41,
-    "greenhouse": 2,
-    "ashby": 1,
-    "lever": 1
+    "workday": 678,
+    "workable": 1,
+    "greenhouse": 61
   },
   "turned_away_by_source": {
-    "workday": 621
+    "workday": 678
   },
-  "fetch_success_rate": 0.83,
-  "fetch_success_rate_registry": 0.75,
-  "snapshots_complete": 3179,
-  "snapshots_partial": 66,
+  "fetch_success_rate": 0.812,
+  "fetch_success_rate_registry": 0.727,
+  "snapshots_complete": 3120,
+  "snapshots_partial": 67,
   "partial_by_reason": {
-    "result-cap": 64,
-    "pagination-stalled": 2
+    "result-cap": 66,
+    "pagination-stalled": 1
   },
-  "degraded_fetches": 2,
-  "roles_matched": 587,
-  "dropped_stale_unstated": 6854,
+  "degraded_fetches": 1,
+  "roles_matched": 554,
+  "dropped_stale_unstated": 6804,
   "dropped_other_class": 0,
   "roles_cycle_inferred": 438,
   "roles_by_tier": {
@@ -75,7 +73,7 @@
     "workable": 6
   },
   "roles_by_cycle": {
-    "New Grad 2026": 24,
+    "New Grad 2026": 23,
     "Not stated": 438,
     "New Grad 2027": 132
   },
@@ -89,10 +87,10 @@
     "no-sponsorship": 58
   },
   "posted_date_coverage": 0.991,
-  "enriched_this_run": 160,
-  "enrichment_detail_fetches": 10,
+  "enriched_this_run": 159,
+  "enrichment_detail_fetches": 9,
   "purged_this_run": 0,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "open_total": 585,
   "detection_latency": {
     "median_minutes": 572.4,
@@ -105,15 +103,15 @@
     "median_days": 40.5,
     "sample_size": 36
   },
-  "workday_shard": 1,
+  "workday_shard": 2,
   "workday_shards": 3,
   "screening": {
-    "screen_fetched": 13,
+    "screen_fetched": 2,
     "screen_deferred": 0,
-    "screen_rejected": 2577,
-    "screen_kept": 220,
+    "screen_rejected": 2520,
+    "screen_kept": 207,
     "screen_failed": 0,
-    "final_rejected": 27
+    "final_rejected": 26
   },
-  "rendered_at": "2026-12-18T02:21:16Z"
+  "rendered_at": "2026-12-18T08:17:13Z"
 }
