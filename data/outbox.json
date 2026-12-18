@@ -1,6 +1,10 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "lever:palantir:95e0d2b0-437a-4096-a5c6-0f247f426c90"
+    ],
+    "telegram": [
+      "lever:palantir:95e0d2b0-437a-4096-a5c6-0f247f426c90"
+    ]
   }
 }

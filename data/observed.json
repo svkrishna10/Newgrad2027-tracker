@@ -550,20 +550,22 @@
    "name": "Palantir",
    "cycles": {
     "New Grad 2027": {
-     "first_posted": "2026-06-29",
+     "first_posted": "2026-06-25",
      "role_ids": [
       "lever:palantir:66b495eb-aaf9-4bf9-a759-41854534add7",
+      "lever:palantir:95e0d2b0-437a-4096-a5c6-0f247f426c90",
       "lever:palantir:e500bcf3-19d8-4d3c-b340-4d76e4a55b40"
      ],
-     "count": 2
+     "count": 3
     },
     "New Grad 2026": {
-     "first_posted": "2026-06-29",
+     "first_posted": "2026-06-25",
      "role_ids": [
       "lever:palantir:66b495eb-aaf9-4bf9-a759-41854534add7",
+      "lever:palantir:95e0d2b0-437a-4096-a5c6-0f247f426c90",
       "lever:palantir:e500bcf3-19d8-4d3c-b340-4d76e4a55b40"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -927,5 +929,5 @@
    }
   }
  },
- "updated_at": "2026-12-17T23:01:46Z"
+ "updated_at": "2026-12-18T02:21:16Z"
 }

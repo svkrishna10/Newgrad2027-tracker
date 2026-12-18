@@ -5,23 +5,15 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-17T23:01:46Z</updated>
+  <updated>2026-12-18T02:21:16Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
   <entry>
-    <id>urn:newgrad-engine:oracle:eczy.fa.us2.oraclecloud.com:47134</id>
-    <title>Acosta Group: Client Data Analyst I</title>
-    <link href="https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/47134"/>
-    <updated>2026-12-17T23:01:46Z</updated>
-    <category term="Entry level"/>
-    <summary>Analyst I · Data &amp; Analytics · Bentonville, AR, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com:23855</id>
-    <title>EXL: Junior Developer</title>
-    <link href="https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855"/>
-    <updated>2026-12-17T23:01:46Z</updated>
-    <category term="Entry level"/>
-    <summary>Junior · asks 0 yrs · Software · United States · C#, JavaScript, SQL, .NET, Git</summary>
+    <id>urn:newgrad-engine:lever:palantir:95e0d2b0-437a-4096-a5c6-0f247f426c90</id>
+    <title>Palantir: Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering</title>
+    <link href="https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90"/>
+    <updated>2026-12-18T02:21:16Z</updated>
+    <category term="New Grad"/>
+    <summary>New Grad · Class of 2026/2027 · Software · New York, NY · H-1B track record: ~88 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:goaly:22f06817-02e4-4e0a-b824-9ac9f6f47265</id>
@@ -30,14 +22,6 @@
     <updated>2026-12-17T23:01:46Z</updated>
     <category term="New Grad"/>
     <summary>Early Career · ML/AI &amp; Research · Palo Alto, CA, USA · Python, C++, Rust, PyTorch, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:lever:hermeus:052211c1-9a98-4d94-891a-23b120064cae</id>
-    <title>Hermeus: Cybersecurity Analyst 🇺🇸</title>
-    <link href="https://jobs.lever.co/hermeus/052211c1-9a98-4d94-891a-23b120064cae"/>
-    <updated>2026-12-17T23:01:46Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Security · Los Angeles, CA · 115,000–200,000 USD/yr · Python, LLMs, GCP, Azure · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:andurilindustries:5330155007</id>
@@ -56,20 +40,44 @@
     <summary>Associate AI · ML/AI &amp; Research · Remote, United States · Python, TypeScript, SQL, React, AWS</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:smartrecruiters:NorthwesternMedicine:744000167761005</id>
-    <title>Northwestern Medicine: Software Developer Associate</title>
-    <link href="https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005"/>
-    <updated>2026-12-17T23:01:46Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Software · Chicago, IL, United States (Hybrid) · C#, JavaScript, SQL, React, Angular</summary>
-  </entry>
-  <entry>
     <id>urn:newgrad-engine:greenhouse:twitch:8986120002</id>
     <title>Twitch: Software Engineer I, Creator Monetization</title>
     <link href="https://job-boards.greenhouse.io/twitch/jobs/8986120002"/>
     <updated>2026-12-17T23:01:46Z</updated>
     <category term="Entry level"/>
     <summary>Engineer I · asks 1+ yr · Software · San Francisco, CA · Java, C++, TypeScript, Ruby</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:lever:hermeus:052211c1-9a98-4d94-891a-23b120064cae</id>
+    <title>Hermeus: Cybersecurity Analyst 🇺🇸</title>
+    <link href="https://jobs.lever.co/hermeus/052211c1-9a98-4d94-891a-23b120064cae"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Security · Los Angeles, CA · 115,000–200,000 USD/yr · Python, LLMs, GCP, Azure · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:eczy.fa.us2.oraclecloud.com:47134</id>
+    <title>Acosta Group: Client Data Analyst I</title>
+    <link href="https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/47134"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="Entry level"/>
+    <summary>Analyst I · Data &amp; Analytics · Bentonville, AR, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com:23855</id>
+    <title>EXL: Junior Developer</title>
+    <link href="https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · asks 0 yrs · Software · United States · C#, JavaScript, SQL, .NET, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:NorthwesternMedicine:744000167761005</id>
+    <title>Northwestern Medicine: Software Developer Associate</title>
+    <link href="https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005"/>
+    <updated>2026-12-17T23:01:46Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · Software · Chicago, IL, United States (Hybrid) · C#, JavaScript, SQL, React, Angular</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:aurora-operations-inc:434dbfb2-9933-4cbd-a9dc-ef8350dc2544</id>
@@ -107,9 +115,9 @@
     <id>urn:newgrad-engine:greenhouse:clear:8486476</id>
     <title>CLEAR: Data Engineer I</title>
     <link href="https://job-boards.greenhouse.io/clear/jobs/8486476"/>
-    <updated>2026-12-17T19:16:37Z</updated>
+    <updated>2026-12-18T02:21:16Z</updated>
     <category term="Entry level"/>
-    <summary>Engineer I · asks 0 yrs · Data &amp; Analytics · New York, NY, United States · Python, SQL, dbt, Snowflake</summary>
+    <summary>Engineer I · asks 0 yrs · Data &amp; Analytics · New York, NY, United States · Python, SQL, dbt, Snowflake · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:oracle:efds.fa.em5.oraclecloud.com:75396</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting: "no experience required" · Hardware &amp; Silicon · Troy, NY, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:96296</id>
-    <title>WSP: Data Center Electrical Engineer,  Assistant Consultant</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96296"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Hardware &amp; Silicon · New York, NY, United States</summary>
   </entry>
 </feed>

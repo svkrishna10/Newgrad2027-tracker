@@ -361,7 +361,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 4.0
@@ -1983,7 +1983,7 @@
 "clearance": "TS/SCI",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 4.0
@@ -4729,6 +4729,16 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:anthropic:5513121008": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:anthropic:5513899008": {
 "classes": [],
 "clearance": null,
@@ -6830,6 +6840,18 @@
 "yoe_specific": [
 0.0
 ]
+},
+"greenhouse:clockworksystems:6299524004": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+2.0
+],
+"yoe_specific": []
 },
 "greenhouse:coinbase:8164730": {
 "classes": [],
@@ -9231,7 +9253,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 3.0,
@@ -9283,7 +9305,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 3.0,
@@ -9376,7 +9398,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 3.0,
@@ -9853,6 +9875,16 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:gradial:4559412009": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:grahamcapitalmanagement:4739765005": {
 "classes": [],
 "clearance": null,
@@ -10244,7 +10276,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 3.0
@@ -14638,6 +14670,18 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:robinhood:8329091": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+5.0
+],
+"yoe_specific": []
+},
 "greenhouse:robinhood:8348044": {
 "classes": [],
 "clearance": null,
@@ -15107,7 +15151,7 @@
 "clearance": null,
 "degree": "BS/MS/PhD",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 4.0
@@ -15616,7 +15660,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 8.0
@@ -18842,6 +18886,19 @@
 1.0
 ]
 },
+"greenhouse:spacex:8986955002": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+1.0,
+3.0
+],
+"yoe_specific": []
+},
 "greenhouse:spacex:8987261002": {
 "classes": [],
 "clearance": null,
@@ -18861,6 +18918,30 @@
 "degree": "BS",
 "ng_text": "",
 "seen": "2026-12-17",
+"v": 1,
+"yoe_general": [
+2.0
+],
+"yoe_specific": []
+},
+"greenhouse:spacex:8989861002": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+2.0
+],
+"yoe_specific": []
+},
+"greenhouse:spacex:8991867002": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 2.0
@@ -20551,7 +20632,7 @@
 "clearance": null,
 "degree": "MS/PhD",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 5.0
@@ -21759,6 +21840,19 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:woolpert:4541376009": {
+"classes": [],
+"clearance": null,
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+3.0,
+5.0
+],
+"yoe_specific": []
+},
 "greenhouse:worldquant:4732667006": {
 "classes": [],
 "clearance": null,
@@ -21952,6 +22046,19 @@
 "seen": "2026-12-14",
 "v": 1,
 "yoe_general": [],
+"yoe_specific": []
+},
+"greenhouse:zscaler:5326564007": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+5.0,
+2.0
+],
 "yoe_specific": []
 },
 "oracle:cva.fa.us1.oraclecloud.com:10836": {
@@ -26090,7 +26197,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-17",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 3.0
@@ -26765,6 +26872,18 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"oracle:iazuqy.fa.ocs.oraclecloud.com:10020": {
+"classes": [],
+"clearance": null,
+"degree": "BS/MS/PhD",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+3.0
+]
+},
 "oracle:iazuqy.fa.ocs.oraclecloud.com:11433": {
 "classes": [],
 "clearance": null,
@@ -26789,6 +26908,18 @@
 "v": 1,
 "yoe_general": [
 3.0
+],
+"yoe_specific": []
+},
+"oracle:iazuqy.fa.ocs.oraclecloud.com:6662": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-18",
+"v": 1,
+"yoe_general": [
+5.0
 ],
 "yoe_specific": []
 },
@@ -27132,6 +27263,19 @@
 "degree": "BS/MS",
 "ng_text": "",
 "seen": "2026-12-14",
+"v": 1,
+"yoe_general": [
+4.0,
+2.0
+],
+"yoe_specific": []
+},
+"smartrecruiters:AbbVie:3743990017525706": {
+"classes": [],
+"clearance": null,
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-18",
 "v": 1,
 "yoe_general": [
 4.0,
