@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T15:11:11Z",
- "data_as_of": "2026-12-18T15:11:11Z",
- "rendered_at": "2026-12-18T15:11:11Z",
+ "generated_at": "2026-12-18T23:49:30Z",
+ "data_as_of": "2026-12-18T23:49:30Z",
+ "rendered_at": "2026-12-18T23:49:30Z",
  "cycle": "New Grad 2027",
  "source": "https://github.com/svkrishna10/Newgrad2027-tracker",
  "companies": [
@@ -880,25 +880,6 @@
    }
   },
   {
-   "company": "HPR (Hyannis Port Research)",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-02",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-02",
-   "days_until": -16,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "New Grad 2027",
-    "observed_on": "2026-12-02"
-   }
-  },
-  {
    "company": "Oracle",
    "last_cycle_posted": "",
    "posted_on": "2026-12-04",
@@ -1105,6 +1086,25 @@
     "type": "engine-observed",
     "cycle": "New Grad 2027",
     "observed_on": "2025-09-30"
+   }
+  },
+  {
+   "company": "HPR (Hyannis Port Research)",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-02",
+   "days_until": -16,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-02"
    }
   }
  ],

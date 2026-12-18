@@ -907,12 +907,13 @@
     "New Grad 2027": {
      "first_posted": "2026-09-11",
      "role_ids": [
+      "oracle:emit.fa.ca3.oraclecloud.com:101519",
       "oracle:emit.fa.ca3.oraclecloud.com:95113",
       "oracle:emit.fa.ca3.oraclecloud.com:95121",
       "oracle:emit.fa.ca3.oraclecloud.com:95124",
       "oracle:emit.fa.ca3.oraclecloud.com:95125"
      ],
-     "count": 4
+     "count": 5
     }
    }
   },
@@ -929,5 +930,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T15:11:11Z"
+ "updated_at": "2026-12-18T23:49:30Z"
 }
