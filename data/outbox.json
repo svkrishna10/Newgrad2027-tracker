@@ -1,34 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "ashby:aurora-operations-inc:c21e036b-8e48-4882-8951-92c19122d39f",
-      "ashby:benchling:d82e6d15-38c5-401c-b5fb-62eee2567005",
-      "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com:22619",
-      "oracle:edel.fa.us2.oraclecloud.com:23619",
-      "lever:steerbridge:1dc234b6-6fc2-4f2f-b713-23eef905d67a",
-      "oracle:emit.fa.ca3.oraclecloud.com:101519",
-      "greenhouse:anthropic:5446014008",
-      "greenhouse:bertramcapitalmanagement:8993248002",
-      "greenhouse:coreweave:4736351006",
-      "greenhouse:roblox:8469704",
-      "greenhouse:roblox:8448356",
-      "greenhouse:rocketlab:8238645003",
-      "greenhouse:twitch:8993679002"
-    ],
-    "telegram": [
-      "ashby:aurora-operations-inc:c21e036b-8e48-4882-8951-92c19122d39f",
-      "ashby:benchling:d82e6d15-38c5-401c-b5fb-62eee2567005",
-      "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com:22619",
-      "oracle:edel.fa.us2.oraclecloud.com:23619",
-      "lever:steerbridge:1dc234b6-6fc2-4f2f-b713-23eef905d67a",
-      "oracle:emit.fa.ca3.oraclecloud.com:101519",
-      "greenhouse:anthropic:5446014008",
-      "greenhouse:bertramcapitalmanagement:8993248002",
-      "greenhouse:coreweave:4736351006",
-      "greenhouse:roblox:8469704",
-      "greenhouse:roblox:8448356",
-      "greenhouse:rocketlab:8238645003",
-      "greenhouse:twitch:8993679002"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
