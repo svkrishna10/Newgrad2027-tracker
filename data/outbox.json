@@ -1,6 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006243",
+      "oracle:eofe.fa.us2.oraclecloud.com:84367",
+      "lever:protective:cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0",
+      "smartrecruiters:AECOM2:744000167898869"
+    ],
+    "telegram": [
+      "oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006243",
+      "oracle:eofe.fa.us2.oraclecloud.com:84367",
+      "lever:protective:cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0",
+      "smartrecruiters:AECOM2:744000167898869"
+    ]
   }
 }

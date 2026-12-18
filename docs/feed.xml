@@ -5,8 +5,40 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-18T08:17:13Z</updated>
+  <updated>2026-12-18T15:11:11Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006243</id>
+    <title>Berkshire Hathaway Energy: Software Engineer 1/2/3</title>
+    <link href="https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006243"/>
+    <updated>2026-12-18T15:11:11Z</updated>
+    <category term="Entry level"/>
+    <summary>1/2 · asks 5+ yrs · Software · Des Moines, IA, United States; Las Vegas, NV, United States; Portland, OR, United States; Reno, NV, United States; Davenport, IA, United States · SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:eofe.fa.us2.oraclecloud.com:84367</id>
+    <title>BNY: Associate, Full-Stack Engineer</title>
+    <link href="https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367"/>
+    <updated>2026-12-18T15:11:11Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · Software · Jersey City, NJ, United States · Java, C#, JavaScript, Node.js, Angular</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:lever:protective:cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0</id>
+    <title>Protective Life: Associate Data Engineer (Fabric, Power BI, SQL) – P&amp;C Specialty Insurance</title>
+    <link href="https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0"/>
+    <updated>2026-12-18T15:11:11Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate Data · asks 1.5+ yrs · Data &amp; Analytics · New York Metropolitan Area · 70,000–110,000 USD/yr · SQL, Python, Azure, Snowflake</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:AECOM2:744000167898869</id>
+    <title>AECOM: Entry-Level Electrical Engineering</title>
+    <link href="https://jobs.smartrecruiters.com/AECOM2/744000167898869"/>
+    <updated>2026-12-18T15:11:11Z</updated>
+    <category term="New Grad"/>
+    <summary>Entry-Level · Hardware &amp; Silicon · Chelmsford, MA, United States (Hybrid)</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:lever:palantir:95e0d2b0-437a-4096-a5c6-0f247f426c90</id>
     <title>Palantir: Software Engineer, New Grad - Privacy &amp; Civil Liberties Engineering</title>
@@ -774,37 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · ML/AI &amp; Research · Mountain View, CA, U.S.A ; San Francisco, CA, U.S.A ; New York City, NY, U.S.A · Python, C++, PyTorch, TensorFlow, Computer Vision · H-1B track record: ~284 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:wilsonelser:5406594008</id>
-    <title>Wilson Elser: Data Analyst</title>
-    <link href="https://job-boards.greenhouse.io/wilsonelser/jobs/5406594008"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Data &amp; Analytics · New York, New York · Python, SQL, AWS, Azure, Tableau</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:93957</id>
-    <title>WSP: Early Professional, Electrical Engineering 🛂</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93957"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Hardware &amp; Silicon · Tyler, TX, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:94498</id>
-    <title>WSP: Early Professional, Electrical Engineering 🛂</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94498"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Hardware &amp; Silicon · Fort Worth, TX, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:95348</id>
-    <title>WSP: Data Center Electrical Engineer, Assistant Consultant</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95348"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Hardware &amp; Silicon · Troy, NY, United States</summary>
   </entry>
 </feed>
