@@ -1,6 +1,10 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "ashby:horizon-intelligence-labs:234a35a4-3657-4368-bc11-9641f0aa2ae7"
+    ],
+    "telegram": [
+      "ashby:horizon-intelligence-labs:234a35a4-3657-4368-bc11-9641f0aa2ae7"
+    ]
   }
 }

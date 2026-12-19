@@ -5,8 +5,16 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-19T14:50:13Z</updated>
+  <updated>2026-12-19T19:00:58Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:ashby:horizon-intelligence-labs:234a35a4-3657-4368-bc11-9641f0aa2ae7</id>
+    <title>Horizon Intelligence Labs: AI Software Engineer</title>
+    <link href="https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7"/>
+    <updated>2026-12-19T19:00:58Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Cambridge, MA · Python, TypeScript, LLMs, GCP, Git</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:lever:redwoodcu:69c327df-2541-4395-b14a-2f66d3236bf4</id>
     <title>Redwood Credit Union: DevOps Engineer I</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · Python, C++, MATLAB, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8749210002</id>
-    <title>SpaceX: Software Engineer, HITL - Top Secret Clearance</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8749210002?gh_jid=8749210002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · Hawthorne, CA · $20k/yr · Python, Java, C++, JavaScript, React</summary>
   </entry>
 </feed>
