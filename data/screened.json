@@ -8047,6 +8047,30 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:dlhcorporation:5318997007": {
+"classes": [],
+"clearance": "Public Trust",
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-19",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+2.0
+]
+},
+"greenhouse:dlhcorporation:5319006007": {
+"classes": [],
+"clearance": "Public Trust",
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-19",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+2.0
+]
+},
 "greenhouse:dlrgroup:5423759008": {
 "classes": [],
 "clearance": null,
@@ -30625,6 +30649,16 @@
 "yoe_general": [
 1.0
 ],
+"yoe_specific": []
+},
+"workable:dbhh:3B10392559": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-19",
+"v": 1,
+"yoe_general": [],
 "yoe_specific": []
 }
 }

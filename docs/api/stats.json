@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T02:51:16Z",
- "fetched_at": "2026-12-19T02:51:16Z",
- "duration_seconds": 1177.9,
+ "generated_at": "2026-12-19T08:43:12Z",
+ "fetched_at": "2026-12-19T08:43:12Z",
+ "duration_seconds": 1038.8,
  "companies_total": 5734,
  "companies_by_source": {
   "greenhouse": 1263,
@@ -17,28 +17,29 @@
   "breezy": 23,
   "eightfold": 1
  },
- "quarantined": 460,
- "rotated_out_this_run": 1341,
- "fetched_ok": 3125,
- "fetch_errors": 808,
+ "quarantined": 457,
+ "rotated_out_this_run": 1302,
+ "fetched_ok": 3190,
+ "fetch_errors": 785,
  "errors_by_source": {
-  "workday": 680,
-  "workable": 67,
-  "greenhouse": 61
+  "workday": 719,
+  "ashby": 4,
+  "workable": 3,
+  "greenhouse": 59
  },
  "turned_away_by_source": {
-  "workday": 680
+  "workday": 718
  },
- "fetch_success_rate": 0.795,
- "fetch_success_rate_registry": 0.711,
- "snapshots_complete": 3067,
- "snapshots_partial": 58,
+ "fetch_success_rate": 0.803,
+ "fetch_success_rate_registry": 0.72,
+ "snapshots_complete": 3124,
+ "snapshots_partial": 66,
  "partial_by_reason": {
-  "result-cap": 58
+  "result-cap": 66
  },
  "degraded_fetches": 0,
- "roles_matched": 578,
- "dropped_stale_unstated": 6676,
+ "roles_matched": 572,
+ "dropped_stale_unstated": 6803,
  "dropped_other_class": 0,
  "roles_cycle_inferred": 450,
  "roles_by_tier": {
@@ -86,10 +87,10 @@
   "no-sponsorship": 59
  },
  "posted_date_coverage": 0.992,
- "enriched_this_run": 164,
- "enrichment_detail_fetches": 12,
+ "enriched_this_run": 162,
+ "enrichment_detail_fetches": 11,
  "purged_this_run": 0,
- "new_this_run": 2,
+ "new_this_run": 0,
  "open_total": 596,
  "detection_latency": {
   "median_minutes": 259.5,
@@ -102,15 +103,15 @@
   "median_days": 35,
   "sample_size": 43
  },
- "workday_shard": 2,
+ "workday_shard": 0,
  "workday_shards": 3,
  "screening": {
-  "screen_fetched": 8,
+  "screen_fetched": 4,
   "screen_deferred": 0,
-  "screen_rejected": 2480,
-  "screen_kept": 216,
+  "screen_rejected": 2525,
+  "screen_kept": 210,
   "screen_failed": 0,
   "final_rejected": 26
  },
- "rendered_at": "2026-12-19T02:51:16Z"
+ "rendered_at": "2026-12-19T08:43:12Z"
 }
