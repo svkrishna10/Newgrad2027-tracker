@@ -8,7 +8,7 @@
 
 ### 596 open roles (518 listed below) · 596 new this week
 
-5,380 employers tracked · data as of Dec 19, 2026 at 19:00 UTC
+5,380 employers tracked · data as of Dec 19, 2026 at 22:13 UTC
 
 [New Grad: 169](#section-new-grad) · [Program: 11](#section-program) · [Entry level: 100](#section-level) · [Entry level (posting): 150](#section-text) · [Hardware: 166](#section-hardware)
 
@@ -295,7 +295,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | Resultant | Junior Data Engineer - Databricks | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320) | Indianapol​is, IN, United States (Hybrid) | Junior · asks 2+ yrs | Dec 01, 2026 |
 | Axon | Technical Software Support Engineer I | [Apply](https://job-boards.greenhouse.io/axon/jobs/7822062003) | Scottsdale, Arizona, United States | Engineer I | Nov 30, 2026 |
 | Wurl 🆁 | Software Engineer I | [Apply](https://job-boards.greenhouse.io/wurljobs/jobs/4731759006) | Remote - United States | Engineer I | Nov 24, 2026 |
-| Nations​Benefits | Software Development Engineer I - DevOps 🆕 | [Apply](https://nationsbenefits.breezy.hr/p/f8f4e710d8d2-software-development-engineer-i-devops) | Hyderabad, IN | Engineer I | Nov 23, 2026 |
+| Nations​Benefits | Software Development Engineer I - DevOps | [Apply](https://nationsbenefits.breezy.hr/p/f8f4e710d8d2-software-development-engineer-i-devops) | Hyderabad, IN | Engineer I | Nov 23, 2026 |
 | Inductive Automation | Software Solutions Engineer I (Hybrid - Folsom, CA) | [Apply](https://jobs.ashbyhq.com/inductive-automation-llc/1942308d-84ac-4feb-83f0-5d16a1f2c0bf) | Folsom, CA | Engineer I | Nov 23, 2026 |
 | WebAI | Jr Software Developer | [Apply](https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df) | Austin, TX | Jr · asks 0 yrs | Nov 23, 2026 |
 | Accenture ✓ | Splunk Jr. Developer 🇺🇸 🔒 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4707033006?gh_jid=4707033006) | Herndon, VA | Jr. · asks 2+ yrs | Nov 23, 2026 |
@@ -312,7 +312,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | Relativity Space | Software Engineer I (Factory Platform) | [Apply](https://boards.greenhouse.io/relativity/jobs/8949325002?gh_jid=8949325002) | Long Beach, California, United States | Engineer I · asks 1+ yr | Nov 17, 2026 |
 | Twitch | Software Engineer I, Commerce | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002) | Seattle, WA | Engineer I | Nov 17, 2026 |
 | GM financial | Associate Cybersecur​ity Analyst | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261312) | Arlington, TX, United States | Associate Cybersecur​ity · asks 0 yrs | Nov 17, 2026 |
-| Nations​Benefits | Site Reliability Engineer I 🆕 | [Apply](https://nationsbenefits.breezy.hr/p/6cbdbcb59fbe-site-reliability-engineer-i) | Hyderabad, IN | Engineer I | Nov 16, 2026 |
+| Nations​Benefits | Site Reliability Engineer I | [Apply](https://nationsbenefits.breezy.hr/p/6cbdbcb59fbe-site-reliability-engineer-i) | Hyderabad, IN | Engineer I | Nov 16, 2026 |
 | CrossCountry Consulting ✓ | Jr. Forward Deployed Software Engineer - (VA) | [Apply](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe) | McLean, VA | Jr. · asks 0 yrs | Nov 16, 2026 |
 | SBT Global | Junior Full Stack Developer - Bilingual in Korean | [Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990016892096) | Plano, TX, United States | Junior | Nov 16, 2026 |
 | Skyryse | Junior Software Engineer | [Apply](https://job-boards.greenhouse.io/skyryse/jobs/8384242) | El Segundo, CA | Junior | Nov 12, 2026 |
@@ -363,8 +363,8 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | BNY | Associate, Full-Stack Engineer 🆕 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) | Jersey City, NJ, United States | Posting: "no experience required" | Dec 18, 2026 |
 | Hermeus | Cybersecur​ity Analyst 🇺🇸 🔒 🆕 | [Apply](https://jobs.lever.co/hermeus/052211c1-9a98-4d94-891a-23b120064cae) | Los Angeles, CA | Posting asks 1+ yr | Dec 17, 2026 |
 | Northwestern Medicine | Software Developer Associate 🆕 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) | Chicago, IL, United States (Hybrid) | Posting: "no experience required" | Dec 17, 2026 |
-| Aurora Innovation ✓ | Data Scientist 🆕 | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/434dbfb2-9933-4cbd-a9dc-ef8350dc2544) | Pittsburgh, PA | Posting asks 1+ yr | Dec 17, 2026 |
-| Boston Engineering | Embedded Software Engineer 🔒 🆕 | [Apply](https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629) | Waltham, MA, United States | Posting: "Early-career candidates" | Dec 17, 2026 |
+| Aurora Innovation ✓ | Data Scientist | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/434dbfb2-9933-4cbd-a9dc-ef8350dc2544) | Pittsburgh, PA | Posting asks 1+ yr | Dec 17, 2026 |
+| Boston Engineering | Embedded Software Engineer 🔒 | [Apply](https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629) | Waltham, MA, United States | Posting: "Early-career candidates" | Dec 17, 2026 |
 | Horizon Intelligence Labs | AI Software Engineer 🆕 | [Apply](https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7) | Cambridge, MA | Posting asks 1+ yr | Dec 16, 2026 |
 | Lyft ✓ | Data Scientist, Algorithms - Integrity & Identity | [Apply](https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002) | San Francisco, CA | Posting asks 1+ yr | Dec 16, 2026 |
 | Cummins ✓ | Electronic Systems Engineer - Software | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628) | Columbus, IN, United States | Posting: "early career profession​al" | Dec 16, 2026 |
@@ -498,8 +498,8 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | Rocket Lab | Test Engineer I 🇺🇸 🆕 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) | Middle River, MD | Engineer I | Dec 18, 2026 |
 | WSP | Early Career Electrical Engineer- Summer 2027 🆕 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101519) | Lawrencevi​lle, NJ, United States | Early Career · Class of 2027 · asks 0 yrs | Dec 18, 2026 |
 | AECOM | Entry-Level Electrical Engineering 🆕 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167898869) | Chelmsford, MA, United States (Hybrid) | Entry-Level | Dec 18, 2026 |
-| Ambiq | Digital Verification Engineer 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009) | Austin, Texas, United States | Posting: "no experience required" | Dec 17, 2026 |
-| Ford Motor Company ✓ | Electronics Hardware Engineer – Failure Analysis 🎓PhD 🆕 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396) | Long Beach, CA, United States | Posting: "recent graduate" | Dec 17, 2026 |
+| Ambiq | Digital Verification Engineer 🛂 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009) | Austin, Texas, United States | Posting: "no experience required" | Dec 17, 2026 |
+| Ford Motor Company ✓ | Electronics Hardware Engineer – Failure Analysis 🎓PhD | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396) | Long Beach, CA, United States | Posting: "recent graduate" | Dec 17, 2026 |
 | Castelion | Junior Avionics Test Engineer 🔒 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4557418009) | Torrance, CA | Junior · asks 2+ yrs | Dec 16, 2026 |
 | Mission Critical Group | Electrical Engineer | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017495066) | Bay Saint Louis +2 more | Posting asks 1+ yr | Dec 16, 2026 |
 | Subsense | Electrical Engineer, Hardware | [Apply](https://jobs.lever.co/subsense/2d93beb2-7226-4ffc-95e8-c27936a1f10c) | 319 N Bernardo Ave +2 more | Posting: "no experience required" | Dec 16, 2026 |
@@ -713,7 +713,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,202 of 5,746 registered boards returned successfully across 12 ATS platforms (81% of boards attempted, 72% of the full registry) · completed in 1114.0s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,157 of 5,746 registered boards returned successfully across 12 ATS platforms (79% of boards attempted, 71% of the full registry) · completed in 911.6s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

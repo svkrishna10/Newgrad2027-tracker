@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T19:00:58Z",
- "fetched_at": "2026-12-19T19:00:58Z",
- "duration_seconds": 1114.0,
+ "generated_at": "2026-12-19T22:13:15Z",
+ "fetched_at": "2026-12-19T22:13:15Z",
+ "duration_seconds": 911.6,
  "companies_total": 5746,
  "companies_by_source": {
   "greenhouse": 1264,
@@ -17,29 +17,28 @@
   "breezy": 23,
   "eightfold": 1
  },
- "quarantined": 459,
- "rotated_out_this_run": 1343,
- "fetched_ok": 3202,
- "fetch_errors": 742,
+ "quarantined": 463,
+ "rotated_out_this_run": 1304,
+ "fetched_ok": 3157,
+ "fetch_errors": 822,
  "errors_by_source": {
-  "workday": 682,
-  "ashby": 3,
-  "workable": 2,
-  "greenhouse": 55
+  "workday": 721,
+  "workable": 1,
+  "greenhouse": 100
  },
  "turned_away_by_source": {
-  "workday": 682
+  "workday": 721
  },
- "fetch_success_rate": 0.812,
- "fetch_success_rate_registry": 0.727,
- "snapshots_complete": 3134,
+ "fetch_success_rate": 0.793,
+ "fetch_success_rate_registry": 0.711,
+ "snapshots_complete": 3089,
  "snapshots_partial": 68,
  "partial_by_reason": {
   "result-cap": 68
  },
  "degraded_fetches": 0,
- "roles_matched": 576,
- "dropped_stale_unstated": 6761,
+ "roles_matched": 561,
+ "dropped_stale_unstated": 6712,
  "dropped_other_class": 0,
  "roles_cycle_inferred": 450,
  "roles_by_tier": {
@@ -87,10 +86,10 @@
   "no-sponsorship": 59
  },
  "posted_date_coverage": 0.992,
- "enriched_this_run": 163,
- "enrichment_detail_fetches": 11,
+ "enriched_this_run": 162,
+ "enrichment_detail_fetches": 10,
  "purged_this_run": 0,
- "new_this_run": 1,
+ "new_this_run": 0,
  "open_total": 596,
  "detection_latency": {
   "median_minutes": 259.5,
@@ -103,15 +102,15 @@
   "median_days": 35.0,
   "sample_size": 44
  },
- "workday_shard": 2,
+ "workday_shard": 0,
  "workday_shards": 3,
  "screening": {
-  "screen_fetched": 3,
+  "screen_fetched": 1,
   "screen_deferred": 0,
-  "screen_rejected": 2537,
-  "screen_kept": 221,
+  "screen_rejected": 2492,
+  "screen_kept": 218,
   "screen_failed": 0,
-  "final_rejected": 26
+  "final_rejected": 25
  },
- "rendered_at": "2026-12-19T19:00:59Z"
+ "rendered_at": "2026-12-19T22:13:15Z"
 }
