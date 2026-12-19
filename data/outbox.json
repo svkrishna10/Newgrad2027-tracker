@@ -1,6 +1,12 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "lever:redwoodcu:69c327df-2541-4395-b14a-2f66d3236bf4",
+      "oracle:fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com:3004547"
+    ],
+    "telegram": [
+      "lever:redwoodcu:69c327df-2541-4395-b14a-2f66d3236bf4",
+      "oracle:fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com:3004547"
+    ]
   }
 }

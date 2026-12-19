@@ -5,8 +5,24 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-18T23:49:30Z</updated>
+  <updated>2026-12-19T02:51:16Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:lever:redwoodcu:69c327df-2541-4395-b14a-2f66d3236bf4</id>
+    <title>Redwood Credit Union: DevOps Engineer I</title>
+    <link href="https://jobs.lever.co/redwoodcu/69c327df-2541-4395-b14a-2f66d3236bf4"/>
+    <updated>2026-12-19T02:51:16Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 3+ yrs · Infra &amp; Cloud · Napa, California · $100.604k–$118.351k/yr · Python, Azure, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com:3004547</id>
+    <title>TriNet: Associate Front-End Developer</title>
+    <link href="https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547"/>
+    <updated>2026-12-19T02:51:16Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate Front-End · asks 1+ yr · Software · Atlanta, GA, United States; Remote Location, United States · TypeScript, JavaScript, HTML/CSS, Git</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:aurora-operations-inc:c21e036b-8e48-4882-8951-92c19122d39f</id>
     <title>Aurora Innovation: Systems Test Engineer I</title>
@@ -22,30 +38,6 @@
     <updated>2026-12-18T23:49:30Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Data &amp; Analytics · San Francisco, CA · $136K – $166K • Offers Equity · H-1B track record: ~17 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:edel.fa.us2.oraclecloud.com:23619</id>
-    <title>Fortinet: Early Careers: Software Engineer – Cloud Platform (FortiSIEM) 🛂</title>
-    <link href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619"/>
-    <updated>2026-12-18T23:49:30Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Careers · asks 0 yrs · Infra &amp; Cloud · Santa Clara, CA, United States · Python, AWS, GCP, Azure, Kubernetes · sponsorship: no-sponsorship · H-1B track record: ~245 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:lever:steerbridge:1dc234b6-6fc2-4f2f-b713-23eef905d67a</id>
-    <title>SteerBridge: Junior Software Engineer 🇺🇸</title>
-    <link href="https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a"/>
-    <updated>2026-12-18T23:49:30Z</updated>
-    <category term="Entry level"/>
-    <summary>Junior · asks 0 yrs · Software · Vienna, VA · 75,000–110,000 USD/yr · TypeScript, JavaScript, React, Node.js, Express · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:101519</id>
-    <title>WSP: Early Career Electrical Engineer- Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101519"/>
-    <updated>2026-12-18T23:49:30Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · asks 0 yrs · Hardware &amp; Silicon · Lawrenceville, NJ, United States</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:anthropic:5446014008</id>
@@ -72,20 +64,20 @@
     <summary>Associate AI · asks 1+ yr · ML/AI &amp; Research · Sunnyvale, CA · Python, JavaScript, SQL, LLMs</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:greenhouse:roblox:8469704</id>
-    <title>Roblox: Software Engineer, Account Authentication</title>
-    <link href="https://careers.roblox.com/jobs/8469704?gh_jid=8469704"/>
-    <updated>2026-12-18T23:49:30Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · San Mateo, CA, United States · C++, C#, Rust, JavaScript · H-1B track record: ~186 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:newgrad-engine:greenhouse:roblox:8448356</id>
     <title>Roblox: Software Engineer, Continuous Integration</title>
     <link href="https://careers.roblox.com/jobs/8448356?gh_jid=8448356"/>
     <updated>2026-12-18T23:49:30Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Software · San Mateo, CA, United States · Python, Rust, Kubernetes, Terraform, Git · H-1B track record: ~186 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:roblox:8469704</id>
+    <title>Roblox: Software Engineer, Account Authentication</title>
+    <link href="https://careers.roblox.com/jobs/8469704?gh_jid=8469704"/>
+    <updated>2026-12-18T23:49:30Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Software · San Mateo, CA, United States · C++, C#, Rust, JavaScript · H-1B track record: ~186 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:rocketlab:8238645003</id>
@@ -102,6 +94,30 @@
     <updated>2026-12-18T23:49:30Z</updated>
     <category term="Entry level"/>
     <summary>Engineer I · asks 1+ yr · Software · San Francisco, CA · Python, Java, React, GraphQL, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:lever:steerbridge:1dc234b6-6fc2-4f2f-b713-23eef905d67a</id>
+    <title>SteerBridge: Junior Software Engineer 🇺🇸</title>
+    <link href="https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a"/>
+    <updated>2026-12-18T23:49:30Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · asks 0 yrs · Software · Vienna, VA · 75,000–110,000 USD/yr · TypeScript, JavaScript, React, Node.js, Express · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:edel.fa.us2.oraclecloud.com:23619</id>
+    <title>Fortinet: Early Careers: Software Engineer – Cloud Platform (FortiSIEM) 🛂</title>
+    <link href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619"/>
+    <updated>2026-12-18T23:49:30Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Careers · asks 0 yrs · Infra &amp; Cloud · Santa Clara, CA, United States · Python, AWS, GCP, Azure, Kubernetes · sponsorship: no-sponsorship · H-1B track record: ~245 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:101519</id>
+    <title>WSP: Early Career Electrical Engineer- Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101519"/>
+    <updated>2026-12-18T23:49:30Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Class of 2027 · asks 0 yrs · Hardware &amp; Silicon · Lawrenceville, NJ, United States</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:lever:protective:cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0</id>
@@ -355,9 +371,9 @@
     <id>urn:newgrad-engine:greenhouse:zscaler:5283494007</id>
     <title>Zscaler: Software Development Engineer</title>
     <link href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"/>
-    <updated>2026-12-16T19:43:31Z</updated>
+    <updated>2026-12-19T02:51:16Z</updated>
     <category term="From posting"/>
-    <summary>Posting: "no experience required" · Software · Santa Clara, California, USA · Python, Java, SQL, GCP, Azure · H-1B track record: ~162 approvals (FY2022–2023)</summary>
+    <summary>Posting: "no experience required" · Software · Santa Clara, California, USA · Python, Java, SQL, GCP, Azure · status: closed · H-1B track record: ~162 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:lever:subsense:2d93beb2-7226-4ffc-95e8-c27936a1f10c</id>
@@ -683,9 +699,9 @@
     <id>urn:newgrad-engine:greenhouse:olsson:5446806008</id>
     <title>Olsson: Associate Electrical Engineer-Federal Engineering &amp; Design</title>
     <link href="https://job-boards.greenhouse.io/olsson/jobs/5446806008"/>
-    <updated>2026-12-15T18:10:06Z</updated>
+    <updated>2026-12-19T02:51:16Z</updated>
     <category term="Entry level"/>
-    <summary>Associate Electrical · asks 1+ yr · Hardware &amp; Silicon · Arizona - Remote; Arkansas - Remote; Florida - Remote; Georgia - Remote; Iowa - Remote; Kansas - Remote; Missouri - Remote; Nebraska - Remote; Oklahoma - Remote; Texas - Remote</summary>
+    <summary>Associate Electrical · asks 1+ yr · Hardware &amp; Silicon · Arizona - Remote; Arkansas - Remote; Florida - Remote; Georgia - Remote; Iowa - Remote; Kansas - Remote; Missouri - Remote; Nebraska - Remote; Oklahoma - Remote; Texas - Remote · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:orbisoperations:4436220009</id>
@@ -771,9 +787,9 @@
     <id>urn:newgrad-engine:greenhouse:spacex:8742411002</id>
     <title>SpaceX: AMS Verification Engineer (RFIC Engineering)</title>
     <link href="https://boards.greenhouse.io/spacex/jobs/8742411002?gh_jid=8742411002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
+    <updated>2026-12-19T02:51:16Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Irvine, CA · Python, Verilog</summary>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Irvine, CA · Python, Verilog · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8748856002</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Software · Hawthorne, CA · $20k/yr · Python, Java, C++, JavaScript, React</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8780717002</id>
-    <title>SpaceX: Operations Engineer, Starbase Infrastructure</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8780717002?gh_jid=8780717002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Infra &amp; Cloud · Starbase, TX · SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8784692002</id>
-    <title>SpaceX: Test Engineer (Avionics Test Lab)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8784692002?gh_jid=8784692002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · Python, C++, C#, JavaScript, MATLAB</summary>
   </entry>
 </feed>
