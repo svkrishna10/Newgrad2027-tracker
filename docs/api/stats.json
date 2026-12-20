@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T22:13:15Z",
- "fetched_at": "2026-12-19T22:13:15Z",
- "duration_seconds": 911.6,
+ "generated_at": "2026-12-20T00:59:24Z",
+ "fetched_at": "2026-12-20T00:59:24Z",
+ "duration_seconds": 1160.4,
  "companies_total": 5746,
  "companies_by_source": {
   "greenhouse": 1264,
@@ -18,37 +18,37 @@
   "eightfold": 1
  },
  "quarantined": 463,
- "rotated_out_this_run": 1304,
- "fetched_ok": 3157,
- "fetch_errors": 822,
+ "rotated_out_this_run": 1403,
+ "fetched_ok": 3172,
+ "fetch_errors": 708,
  "errors_by_source": {
-  "workday": 721,
+  "workday": 621,
   "workable": 1,
-  "greenhouse": 100
+  "greenhouse": 86
  },
  "turned_away_by_source": {
-  "workday": 721
+  "workday": 620
  },
- "fetch_success_rate": 0.793,
- "fetch_success_rate_registry": 0.711,
- "snapshots_complete": 3089,
+ "fetch_success_rate": 0.818,
+ "fetch_success_rate_registry": 0.73,
+ "snapshots_complete": 3104,
  "snapshots_partial": 68,
  "partial_by_reason": {
   "result-cap": 68
  },
  "degraded_fetches": 0,
- "roles_matched": 561,
- "dropped_stale_unstated": 6712,
+ "roles_matched": 570,
+ "dropped_stale_unstated": 6738,
  "dropped_other_class": 0,
- "roles_cycle_inferred": 450,
+ "roles_cycle_inferred": 449,
  "roles_by_tier": {
   "new_grad": 223,
   "level": 136,
   "program": 13,
-  "text": 224
+  "text": 223
  },
  "roles_by_category": {
-  "Software": 194,
+  "Software": 193,
   "Data & Analytics": 44,
   "Infra & Cloud": 27,
   "Hardware & Silicon": 166,
@@ -64,7 +64,7 @@
   "amazon": 15,
   "ashby": 80,
   "breezy": 7,
-  "greenhouse": 332,
+  "greenhouse": 331,
   "lever": 45,
   "oracle": 74,
   "rippling": 5,
@@ -73,15 +73,15 @@
  },
  "roles_by_cycle": {
   "New Grad 2026": 23,
-  "Not stated": 450,
+  "Not stated": 449,
   "New Grad 2027": 131
  },
  "roles_by_region": {
-  "US": 596
+  "US": 595
  },
  "sponsorship_counts": {
   "citizens-only": 74,
-  "unknown": 455,
+  "unknown": 454,
   "offers": 8,
   "no-sponsorship": 59
  },
@@ -90,7 +90,7 @@
  "enrichment_detail_fetches": 10,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 596,
+ "open_total": 595,
  "detection_latency": {
   "median_minutes": 259.5,
   "p95_minutes": 3167.1,
@@ -102,15 +102,15 @@
   "median_days": 35.0,
   "sample_size": 44
  },
- "workday_shard": 0,
+ "workday_shard": 1,
  "workday_shards": 3,
  "screening": {
   "screen_fetched": 1,
   "screen_deferred": 0,
-  "screen_rejected": 2492,
+  "screen_rejected": 2497,
   "screen_kept": 218,
   "screen_failed": 0,
   "final_rejected": 25
  },
- "rendered_at": "2026-12-19T22:13:15Z"
+ "rendered_at": "2026-12-20T00:59:24Z"
 }
