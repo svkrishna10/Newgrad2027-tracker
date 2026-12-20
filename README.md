@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 595 open roles (517 listed below) · 595 new this week
+### 594 open roles (516 listed below) · 594 new this week
 
-5,380 employers tracked · data as of Dec 20, 2026 at 00:59 UTC
+5,380 employers tracked · data as of Dec 20, 2026 at 06:19 UTC
 
-[New Grad: 169](#section-new-grad) · [Program: 11](#section-program) · [Entry level: 100](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 166](#section-hardware)
+[New Grad: 168](#section-new-grad) · [Program: 11](#section-program) · [Entry level: 100](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 166](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 131 · New Grad 2026: 23 · Not stated: 449_
+_Graduating class named by the employer: New Grad 2027: 131 · New Grad 2026: 23 · Not stated: 448_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -60,7 +60,7 @@ Only about **1 in 50** entry-level tech postings says "new grad" in the title. T
 
 <a id="section-new-grad"></a>
 
-## 🎓 New Grad & Early Career  (154)
+## 🎓 New Grad & Early Career  (153)
 
 _The employer's own title says new grad, new college grad (NCG), university/college grad, early career, entry level, or names a graduating class. The strongest evidence there is._
 
@@ -189,7 +189,6 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 | Muon Space | Software Engineer, Entry-Level | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5204498007) | San Jose, CA | Entry-Level | Aug 05, 2026 |
 | Old Mission | Quantitative Researcher (Ph.D.) - 2027 Graduate Program - (August Start) 🎓PhD | [Apply](https://jobs.ashbyhq.com/old-mission-capital/e307627e-98e6-47ac-924e-b0dbef1984c8) | Chicago, IL | 2027 Graduate · Class of 2027 | Jul 30, 2026 |
 | Bot Auto | Algorithm Engineer, Deep Learning & Vision (New Grad) | [Apply](https://job-boards.greenhouse.io/botauto/jobs/5371947008) | Houston, TX | New Grad | Jul 27, 2026 |
-| NewsBreak | Applied AI Engineer, Advertising Agents (New Grad) | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4700278006) | Mountain View, California, United States | New Grad · asks 0 yrs | Jul 27, 2026 |
 | Charles River Associates (CRA) | (2027 Bachelor's/Master's graduates) Cyber & Forensic Technology Consulting Analyst/Associate | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945) | Boston +14 more | 2027 in title · Class of 2027 | Jul 14, 2026 |
 | Five Rings | Campus Full Time 2027 - Quantitative Trader | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5255334008) | New York | Campus Full Time · Class of 2027 | Jul 14, 2026 |
 | Five Rings | Campus Full Time 2027 - Software Developer | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349839008) | New York | Campus Full Time · Class of 2027 | Jul 14, 2026 |
@@ -200,7 +199,7 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 | Tower Research Capital ✓ | Quantitative Trader/Researcher - 2027 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024142) | New York, Chicago | 2027 in title · Class of 2027 · asks 0 yrs | Jul 05, 2026 |
 | IMC Trading ✓ | Graduate Quantitative Researcher (PhD) 🎓PhD | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4912325101) | Chicago, United States | Graduate Quantitative · Class of 2027 | Jul 01, 2026 |
 | Palantir ✓ | Forward Deployed Software Engineer, New Grad - Commercial | [Apply](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40) | Chicago, IL | New Grad · Class of 2027 | Jun 29, 2026 |
-| Palantir ✓ | Software Engineer, New Grad - Privacy & Civil Liberties Engineering 🆕 | [Apply](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) | New York, NY | New Grad · Class of 2027 | Jun 25, 2026 |
+| Palantir ✓ | Software Engineer, New Grad - Privacy & Civil Liberties Engineering | [Apply](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) | New York, NY | New Grad · Class of 2027 | Jun 25, 2026 |
 | Voloridge | Quantitative Research Fellowship 2027 🎓PhD | [Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4224950009) | Jupiter, FL | 2027 in title · Class of 2027 | Jun 16, 2026 |
 | Palantir ✓ | Forward Deployed Software Engineer, New Grad - Intel, US Government 🇺🇸 🔒 | [Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382) | Washington, D.C. | New Grad | Jun 15, 2026 |
 | Nuance Labs | Member of Technical Staff — Model Optimization and Inference (New Grad) 🎓PhD | [Apply](https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009) | Seattle, Washington | New Grad | Jun 11, 2026 |
@@ -654,6 +653,7 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 
 | Company | Role | Closed |
 |---|---|---|
+| NewsBreak | Applied AI Engineer, Advertising Agents (New Grad) | 2026-12-20 |
 | Renesas Electronics | Associate Validation Engineer | 2026-12-19 |
 | Cerebras | Electrical Engineer New Grad | 2026-12-19 |
 | Cerebras | Power Validation Engineer New Grad | 2026-12-19 |
@@ -693,7 +693,6 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | Benchling | Software Engineer, Big Data Infrastructure | 2026-12-16 |
 | National Software Management | Entry Level Data Analyst / Business Analyst | 2026-12-16 |
 | TRM Labs | University Grad – Product Engineer (2026-2027) - Los Angeles or San Francisco | 2026-12-15 |
-| JND | [Entry Level] Software Tester (2605-3) | 2026-12-15 |
 
 </details>
 
@@ -712,7 +711,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,172 of 5,746 registered boards returned successfully across 12 ATS platforms (81% of boards attempted, 73% of the full registry) · completed in 1160.4s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,181 of 5,746 registered boards returned successfully across 12 ATS platforms (79% of boards attempted, 72% of the full registry) · completed in 1118.5s · 60 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
