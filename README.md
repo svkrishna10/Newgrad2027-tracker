@@ -8,7 +8,7 @@
 
 ### 594 open roles (516 listed below) · 594 new this week
 
-5,381 employers tracked · data as of Dec 20, 2026 at 20:51 UTC
+5,381 employers tracked · data as of Dec 21, 2026 at 00:05 UTC
 
 [New Grad: 168](#section-new-grad) · [Program: 11](#section-program) · [Entry level: 100](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 166](#section-hardware)
 
@@ -228,7 +228,7 @@ _Structured programs for recent graduates: graduate schemes, rotational and deve
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
-| Anthropic | Associate Applied AI, Rotational Program 🆕 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | Rotational Program · asks 0 yrs | Dec 18, 2026 |
+| Anthropic | Associate Applied AI, Rotational Program | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | Rotational Program · asks 0 yrs | Dec 18, 2026 |
 | Space Kinetic | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) 🇺🇸 🔒 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) | El Segundo, California | Engineering Development Program · Class of 2027 | Dec 11, 2026 |
 | Space Kinetic | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) | El Segundo, California | Engineering Development Program · Class of 2027 | Dec 11, 2026 |
 | ION Group | Software Developer, 2027 Leadership Development Program, Houston ⚠️ | [Apply](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41) | Houston, TX | Leadership Development Program · Class of 2027 · asks 3+ yrs | Dec 08, 2026 |
@@ -249,9 +249,9 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
 | TriNet 🆁 | Associate Front-End Developer 🆕 | [Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) | Atlanta +4 more | Associate Front-End · asks 1+ yr | Dec 18, 2026 |
-| CoreWeave | Associate AI Operations Engineer 🆕 | [Apply](https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006) | Sunnyvale, CA | Associate AI · asks 1+ yr | Dec 18, 2026 |
-| Twitch | Software Engineer I, Product Engineering - Discovery & Recommenda​tions 🆕 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | San Francisco, CA | Engineer I · asks 1+ yr | Dec 18, 2026 |
-| SteerBridge | Junior Software Engineer 🇺🇸 🔒 🆕 | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a) | Vienna, VA | Junior · asks 0 yrs | Dec 18, 2026 |
+| CoreWeave | Associate AI Operations Engineer | [Apply](https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006) | Sunnyvale, CA | Associate AI · asks 1+ yr | Dec 18, 2026 |
+| Twitch | Software Engineer I, Product Engineering - Discovery & Recommenda​tions | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | San Francisco, CA | Engineer I · asks 1+ yr | Dec 18, 2026 |
+| SteerBridge | Junior Software Engineer 🇺🇸 🔒 | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a) | Vienna, VA | Junior · asks 0 yrs | Dec 18, 2026 |
 | Berkshire Hathaway Energy | Software Engineer 1/2/3 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006243) | Des Moines +14 more | 1/2 · asks 5+ yrs | Dec 18, 2026 |
 | Anduril | Associate Systems Security Engineer, Program Protection 🔒 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007) | Costa Mesa, California, United States | Associate Systems | Dec 17, 2026 |
 | Evio 🆁 | Associate AI Software Engineer | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) | Remote, United States | Associate AI | Dec 17, 2026 |
@@ -355,10 +355,10 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
-| Benchling ✓ | Software Engineer, Data Platform 🆕 | [Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | San Francisco, CA | Posting asks 1+ yr | Dec 18, 2026 |
-| Bertram Capital Management | Cybersecur​ity Analyst 🆕 | [Apply](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8993248002) | Broomfield, CO or Foster City, CA | Posting: "no experience required" | Dec 18, 2026 |
-| Roblox ✓ | Software Engineer, Continuous Integration 🆕 | [Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) | San Mateo, CA, United States | Posting asks 1+ yr | Dec 18, 2026 |
-| Roblox ✓ | Software Engineer, Account Authentica​tion 🆕 | [Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) | San Mateo, CA, United States | Posting asks 1+ yr | Dec 18, 2026 |
+| Benchling ✓ | Software Engineer, Data Platform | [Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | San Francisco, CA | Posting asks 1+ yr | Dec 18, 2026 |
+| Bertram Capital Management | Cybersecur​ity Analyst | [Apply](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8993248002) | Broomfield, CO or Foster City, CA | Posting: "no experience required" | Dec 18, 2026 |
+| Roblox ✓ | Software Engineer, Continuous Integration | [Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) | San Mateo, CA, United States | Posting asks 1+ yr | Dec 18, 2026 |
+| Roblox ✓ | Software Engineer, Account Authentica​tion | [Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) | San Mateo, CA, United States | Posting asks 1+ yr | Dec 18, 2026 |
 | BNY | Associate, Full-Stack Engineer | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) | Jersey City, NJ, United States | Posting: "no experience required" | Dec 18, 2026 |
 | Hermeus | Cybersecur​ity Analyst 🇺🇸 🔒 | [Apply](https://jobs.lever.co/hermeus/052211c1-9a98-4d94-891a-23b120064cae) | Los Angeles, CA | Posting asks 1+ yr | Dec 17, 2026 |
 | Northwestern Medicine | Software Developer Associate | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) | Chicago, IL, United States (Hybrid) | Posting: "no experience required" | Dec 17, 2026 |
@@ -492,9 +492,9 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
-| Aurora Innovation ✓ | Systems Test Engineer I 🆕 | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f) | Pittsburgh, PA | Engineer I · asks 1+ yr | Dec 18, 2026 |
-| Rocket Lab | Test Engineer I 🇺🇸 🆕 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) | Middle River, MD | Engineer I | Dec 18, 2026 |
-| WSP | Early Career Electrical Engineer- Summer 2027 🆕 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101519) | Lawrencevi​lle, NJ, United States | Early Career · Class of 2027 · asks 0 yrs | Dec 18, 2026 |
+| Aurora Innovation ✓ | Systems Test Engineer I | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f) | Pittsburgh, PA | Engineer I · asks 1+ yr | Dec 18, 2026 |
+| Rocket Lab | Test Engineer I 🇺🇸 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) | Middle River, MD | Engineer I | Dec 18, 2026 |
+| WSP | Early Career Electrical Engineer- Summer 2027 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101519) | Lawrencevi​lle, NJ, United States | Early Career · Class of 2027 · asks 0 yrs | Dec 18, 2026 |
 | AECOM | Entry-Level Electrical Engineering | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167898869) | Chelmsford, MA, United States (Hybrid) | Entry-Level | Dec 18, 2026 |
 | Ambiq | Digital Verification Engineer 🛂 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009) | Austin, Texas, United States | Posting: "no experience required" | Dec 17, 2026 |
 | Ford Motor Company ✓ | Electronics Hardware Engineer – Failure Analysis 🎓PhD | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396) | Long Beach, CA, United States | Posting: "recent graduate" | Dec 17, 2026 |
@@ -711,7 +711,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,145 of 5,747 registered boards returned successfully across 12 ATS platforms (79% of boards attempted, 71% of the full registry) · completed in 1134.7s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,124 of 5,747 registered boards returned successfully across 12 ATS platforms (78% of boards attempted, 70% of the full registry) · completed in 1057.9s · 60 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

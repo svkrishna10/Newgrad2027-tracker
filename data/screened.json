@@ -361,7 +361,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 4.0
@@ -1995,7 +1995,7 @@
 "clearance": "TS/SCI",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 4.0
@@ -9382,7 +9382,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 3.0,
@@ -9434,7 +9434,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 3.0,
@@ -9527,7 +9527,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 3.0,
@@ -10405,7 +10405,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 3.0
@@ -15326,7 +15326,7 @@
 "clearance": null,
 "degree": "BS/MS/PhD",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 4.0
@@ -15845,7 +15845,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 8.0
@@ -20829,7 +20829,7 @@
 "clearance": null,
 "degree": "MS/PhD",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 5.0
@@ -26147,7 +26147,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 3.0
@@ -26549,7 +26549,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-20",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [
 3.0
@@ -28377,6 +28377,18 @@
 "degree": null,
 "ng_text": "",
 "seen": "2026-12-18",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+5.0
+]
+},
+"smartrecruiters:HarvardUniversity:3743990017553026": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-21",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": [
