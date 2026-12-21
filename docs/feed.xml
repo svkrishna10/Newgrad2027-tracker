@@ -5,8 +5,56 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-21T13:08:30Z</updated>
+  <updated>2026-12-21T21:56:11Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:ashby:tutor-intelligence:ce897be6-e6e5-417f-990f-1021f2e534e1</id>
+    <title>Tutor Intelligence: Electrical Engineer, Robotics (Early Career)</title>
+    <link href="https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Hardware &amp; Silicon · Watertown, MA · $115K – $135K • Plus equity.</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:101401</id>
+    <title>WSP: Electrical Engineering (Power Generation) - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "graduation date" · Class of 2027 · Hardware &amp; Silicon · Oradell, NJ, United States · $24.76–$32.22/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:AveryDennison:744000168306736</id>
+    <title>Avery Dennison: Test Engineer I</title>
+    <link href="https://jobs.smartrecruiters.com/AveryDennison/744000168306736"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 2+ yrs · Hardware &amp; Silicon · Little Rock, AR, United States (Hybrid) · SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:mw-tech-grad:8636830002</id>
+    <title>Marshall Wace: Quant Research - Quant Associate Programme - 2027</title>
+    <link href="https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="New Grad"/>
+    <summary>2027 in title · Class of 2027 · Quant · New York · Python, C++</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:8994230002</id>
+    <title>SpaceX: Power Electronics Research Engineer, Satellites (Starlink)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/8994230002?gh_jid=8994230002"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Redmond, WA</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:voyagertechnologiesinc:4555390009</id>
+    <title>Voyager Technologies: Electrical Integration and Test Engineer I</title>
+    <link href="https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4555390009"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 2+ yrs · Hardware &amp; Silicon · Pittsburgh, PA · Python</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:lever:ion:50fd812c-dded-459b-925a-d10c7eeb0a98</id>
     <title>ION Group: Software Developer, 2027 Leadership Development Program, Uniondale</title>
@@ -758,53 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Software · San Jose, California · Python, Java, AWS, GCP, Airflow · H-1B track record: ~283 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8696622002</id>
-    <title>SpaceX: Optical Engineer (Starshield)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8696622002?gh_jid=8696622002"/>
-    <updated>2026-12-16T08:46:51Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · $20k/yr · Python, C++, MATLAB, Linux · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8723913002</id>
-    <title>SpaceX: Test Engineer (Dragon)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8723913002?gh_jid=8723913002"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Cape Canaveral, FL · Python, C++ · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8726512002</id>
-    <title>SpaceX: Electrical Engineer, Radiation Effects</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8726512002?gh_jid=8726512002"/>
-    <updated>2026-12-17T01:00:12Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · Python, JavaScript, SQL, HTML/CSS · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8727656002</id>
-    <title>SpaceX: Integration &amp; Test Engineer, AI Satellites (Starmind)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8727656002?gh_jid=8727656002"/>
-    <updated>2026-12-17T01:00:12Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bastrop, TX · Python, MATLAB · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8727884002</id>
-    <title>SpaceX: Automation and Controls Engineer, AI Satellites (Starmind)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8727884002?gh_jid=8727884002"/>
-    <updated>2026-12-17T01:00:12Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Bastrop, TX · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8742411002</id>
-    <title>SpaceX: AMS Verification Engineer (RFIC Engineering)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8742411002?gh_jid=8742411002"/>
-    <updated>2026-12-19T02:51:16Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Irvine, CA · Python, Verilog · status: closed</summary>
   </entry>
 </feed>

@@ -473,9 +473,10 @@
     "New Grad 2027": {
      "first_posted": "2026-08-26",
      "role_ids": [
+      "greenhouse:mw-tech-grad:8636830002",
       "greenhouse:mw-tech-grad:8646947002"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -485,9 +486,10 @@
     "New Grad 2026": {
      "first_posted": "2026-09-17",
      "role_ids": [
-      "ashby:meow:56e3b840-11a0-4e98-baca-44e8e26b5218"
+      "ashby:meow:56e3b840-11a0-4e98-baca-44e8e26b5218",
+      "ashby:meow:9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -908,13 +910,14 @@
     "New Grad 2027": {
      "first_posted": "2026-09-11",
      "role_ids": [
+      "oracle:emit.fa.ca3.oraclecloud.com:101401",
       "oracle:emit.fa.ca3.oraclecloud.com:101519",
       "oracle:emit.fa.ca3.oraclecloud.com:95113",
       "oracle:emit.fa.ca3.oraclecloud.com:95121",
       "oracle:emit.fa.ca3.oraclecloud.com:95124",
       "oracle:emit.fa.ca3.oraclecloud.com:95125"
      ],
-     "count": 5
+     "count": 6
     }
    }
   },
@@ -931,5 +934,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T13:08:30Z"
+ "updated_at": "2026-12-21T21:56:11Z"
 }
