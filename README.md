@@ -8,7 +8,7 @@
 
 ### 594 open roles (516 listed below) · 594 new this week
 
-5,381 employers tracked · data as of Dec 21, 2026 at 00:05 UTC
+5,381 employers tracked · data as of Dec 21, 2026 at 05:21 UTC
 
 [New Grad: 168](#section-new-grad) · [Program: 11](#section-program) · [Entry level: 100](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 166](#section-hardware)
 
@@ -248,7 +248,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
-| TriNet 🆁 | Associate Front-End Developer 🆕 | [Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) | Atlanta +4 more | Associate Front-End · asks 1+ yr | Dec 18, 2026 |
+| TriNet 🆁 | Associate Front-End Developer | [Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) | Atlanta +4 more | Associate Front-End · asks 1+ yr | Dec 18, 2026 |
 | CoreWeave | Associate AI Operations Engineer | [Apply](https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006) | Sunnyvale, CA | Associate AI · asks 1+ yr | Dec 18, 2026 |
 | Twitch | Software Engineer I, Product Engineering - Discovery & Recommenda​tions | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | San Francisco, CA | Engineer I · asks 1+ yr | Dec 18, 2026 |
 | SteerBridge | Junior Software Engineer 🇺🇸 🔒 | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a) | Vienna, VA | Junior · asks 0 yrs | Dec 18, 2026 |
@@ -304,7 +304,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | CWILL | TrackingMore R&D Trainee - Full-Stack Engineer (Backend) - Bilingual Mandarin | [Apply](https://apply.workable.com/cwill-us/j/D6136D8314/) | cary +2 more | Trainee · Class of 2026 | Nov 23, 2026 |
 | Accenture ✓ | ServiceNow Jr. Developer (O&M) 🇺🇸 🔒 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4707684006?gh_jid=4707684006) | Herndon, VA | Jr. · asks 2+ yrs | Nov 20, 2026 |
 | Vertex Service Partners | Junior AI Engineer | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) | Charlotte, NC 28211 | Junior · asks 0 yrs | Nov 20, 2026 |
-| Redwood Credit Union | DevOps Engineer I 🆕 | [Apply](https://jobs.lever.co/redwoodcu/69c327df-2541-4395-b14a-2f66d3236bf4) | Napa, California | Engineer I · asks 3+ yrs | Nov 19, 2026 |
+| Redwood Credit Union | DevOps Engineer I | [Apply](https://jobs.lever.co/redwoodcu/69c327df-2541-4395-b14a-2f66d3236bf4) | Napa, California | Engineer I · asks 3+ yrs | Nov 19, 2026 |
 | Integra FEC | Junior Data Scientist 🛂 | [Apply](https://job-boards.greenhouse.io/integra/jobs/5487065008) | Austin, Texas | Junior | Nov 18, 2026 |
 | CWILL | AI Agent R&D Trainee - Full-Stack Engineer - Bilingual Mandarin | [Apply](https://apply.workable.com/cwill-us/j/1BC6285A3C/) | cary +2 more | Trainee · Class of 2026 | Nov 18, 2026 |
 | Navaide | Power Platform Developer, Junior | [Apply](https://navaide.breezy.hr/p/a45b6e022f0e-power-platform-developer-junior) | San Diego, CA | Junior | Nov 17, 2026 |
@@ -711,7 +711,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,124 of 5,747 registered boards returned successfully across 12 ATS platforms (78% of boards attempted, 70% of the full registry) · completed in 1057.9s · 60 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,254 of 5,747 registered boards returned successfully across 12 ATS platforms (83% of boards attempted, 74% of the full registry) · completed in 1161.1s · 69 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
