@@ -429,9 +429,10 @@
     "New Grad 2027": {
      "first_posted": "2026-12-08",
      "role_ids": [
-      "lever:ion:3ce4e48e-ad33-4492-8109-25b34f34ee41"
+      "lever:ion:3ce4e48e-ad33-4492-8109-25b34f34ee41",
+      "lever:ion:50fd812c-dded-459b-925a-d10c7eeb0a98"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -930,5 +931,5 @@
    }
   }
  },
- "updated_at": "2026-12-21T05:21:05Z"
+ "updated_at": "2026-12-21T13:08:30Z"
 }

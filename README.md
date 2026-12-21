@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 594 open roles (516 listed below) · 594 new this week
+### 595 open roles (517 listed below) · 595 new this week
 
-5,381 employers tracked · data as of Dec 21, 2026 at 05:21 UTC
+5,381 employers tracked · data as of Dec 21, 2026 at 13:08 UTC
 
-[New Grad: 168](#section-new-grad) · [Program: 11](#section-program) · [Entry level: 100](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 166](#section-hardware)
+[New Grad: 168](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 100](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 166](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 131 · New Grad 2026: 23 · Not stated: 448_
+_Graduating class named by the employer: New Grad 2027: 132 · New Grad 2026: 23 · Not stated: 448_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -222,12 +222,13 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 
 <a id="section-program"></a>
 
-## 🔁 Graduate Programs, Rotations & Residencies  (11)
+## 🔁 Graduate Programs, Rotations & Residencies  (12)
 
 _Structured programs for recent graduates: graduate schemes, rotational and development programs, AI residencies, and roles posted on a company's dedicated university-hiring site._
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
+| ION Group | Software Developer, 2027 Leadership Development Program, Uniondale 🆕 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) | Uniondale, New York | Leadership Development Program · Class of 2027 | Dec 21, 2026 |
 | Anthropic | Associate Applied AI, Rotational Program | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | Rotational Program · asks 0 yrs | Dec 18, 2026 |
 | Space Kinetic | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) 🇺🇸 🔒 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) | El Segundo, California | Engineering Development Program · Class of 2027 | Dec 11, 2026 |
 | Space Kinetic | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) | El Segundo, California | Engineering Development Program · Class of 2027 | Dec 11, 2026 |
@@ -711,7 +712,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,254 of 5,747 registered boards returned successfully across 12 ATS platforms (83% of boards attempted, 74% of the full registry) · completed in 1161.1s · 69 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,203 of 5,747 registered boards returned successfully across 12 ATS platforms (81% of boards attempted, 72% of the full registry) · completed in 1129.1s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

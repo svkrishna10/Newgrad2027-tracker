@@ -5,8 +5,16 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-21T05:21:05Z</updated>
+  <updated>2026-12-21T13:08:30Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:lever:ion:50fd812c-dded-459b-925a-d10c7eeb0a98</id>
+    <title>ION Group: Software Developer, 2027 Leadership Development Program, Uniondale</title>
+    <link href="https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98"/>
+    <updated>2026-12-21T13:08:30Z</updated>
+    <category term="Program"/>
+    <summary>Leadership Development Program · Class of 2027 · Software · Uniondale, New York · 80,000–90,000 USD/yr</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:horizon-intelligence-labs:234a35a4-3657-4368-bc11-9641f0aa2ae7</id>
     <title>Horizon Intelligence Labs: AI Software Engineer</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-19T02:51:16Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Irvine, CA · Python, Verilog · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8748856002</id>
-    <title>SpaceX: Optical Engineer (Starfall)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8748856002?gh_jid=8748856002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · Python, C++, MATLAB, Linux</summary>
   </entry>
 </feed>

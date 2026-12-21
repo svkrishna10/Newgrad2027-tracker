@@ -1,6 +1,10 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "lever:ion:50fd812c-dded-459b-925a-d10c7eeb0a98"
+    ],
+    "telegram": [
+      "lever:ion:50fd812c-dded-459b-925a-d10c7eeb0a98"
+    ]
   }
 }
