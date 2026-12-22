@@ -15,9 +15,10 @@
       "amazon:amazon:10595839",
       "amazon:amazon:10597803",
       "amazon:amazon:10598021",
-      "amazon:amazon:10601956"
+      "amazon:amazon:10601956",
+      "amazon:amazon:10636036"
      ],
-     "count": 10
+     "count": 11
     },
     "New Grad 2026": {
      "first_posted": "2026-08-25",
@@ -672,13 +673,14 @@
       "ashby:shield:2aa92f37-7e2f-4c12-9f2c-1316e1a743a7",
       "ashby:shield:7e0ae8a3-4872-431c-a04a-2f2b8988b527",
       "ashby:shield:955d48ad-9380-4621-91f4-51f3f093ac10",
+      "ashby:shield:976ac0eb-06e7-498d-aa19-065ae4b6225d",
       "ashby:shield:a97fe80e-3ff6-427c-8789-2a7480326bc3",
       "ashby:shield:bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
       "ashby:shield:c0735824-2b3c-46a2-a888-99e7376a9606",
       "ashby:shield:e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7",
       "ashby:shield:e7cb113f-9656-452c-a214-40241dfc04b0"
      ],
-     "count": 10
+     "count": 11
     },
     "New Grad 2026": {
      "first_posted": "2026-11-05",
@@ -689,13 +691,14 @@
       "ashby:shield:2aa92f37-7e2f-4c12-9f2c-1316e1a743a7",
       "ashby:shield:7e0ae8a3-4872-431c-a04a-2f2b8988b527",
       "ashby:shield:955d48ad-9380-4621-91f4-51f3f093ac10",
+      "ashby:shield:976ac0eb-06e7-498d-aa19-065ae4b6225d",
       "ashby:shield:a97fe80e-3ff6-427c-8789-2a7480326bc3",
       "ashby:shield:bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
       "ashby:shield:c0735824-2b3c-46a2-a888-99e7376a9606",
       "ashby:shield:e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7",
       "ashby:shield:e7cb113f-9656-452c-a214-40241dfc04b0"
      ],
-     "count": 11
+     "count": 12
     }
    }
   },
@@ -841,9 +844,11 @@
      "first_posted": "2026-12-21",
      "role_ids": [
       "greenhouse:tapestryenergy:8994298002",
-      "greenhouse:tapestryenergy:8994308002"
+      "greenhouse:tapestryenergy:8994308002",
+      "greenhouse:tapestryenergy:8994309002",
+      "greenhouse:tapestryenergy:8994312002"
      ],
-     "count": 2
+     "count": 4
     }
    }
   },
@@ -947,5 +952,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T17:48:08Z"
+ "updated_at": "2026-12-22T22:40:44Z"
 }
