@@ -5,8 +5,72 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-22T10:18:12Z</updated>
+  <updated>2026-12-22T17:48:08Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:ashby:clera:f00face0-0366-4970-b76f-25a04ffd0728</id>
+    <title>Clera: AI Researcher / Engineer</title>
+    <link href="https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · ML/AI &amp; Research · Remote (United States) · $1M</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:ecyq.fa.em2.oraclecloud.com:8319</id>
+    <title>DNV: Junior Software Developer</title>
+    <link href="https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8319"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · Software · Corvallis, OR, United States · C#, TypeScript, JavaScript, React, Angular</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:workable:trexquant:AADE688F5F</id>
+    <title>Trexquant: C++ Software Engineer (USA)</title>
+    <link href="https://apply.workable.com/trexquant/j/AADE688F5F/"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Software · Stamford, Connecticut, United States; New York, New York, United States (Hybrid) · C++, Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:workable:trexquant:974C6CE712</id>
+    <title>Trexquant: Quantitative Researcher - Early Career (USA)</title>
+    <link href="https://apply.workable.com/trexquant/j/974C6CE712/"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Quant · New York, New York, United States; Stamford, Connecticut, United States · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:workable:utilisave-llc-1:9ED27658CC</id>
+    <title>UtiliSave: Forensic Regulatory Data Analyst 🛂</title>
+    <link href="https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Data &amp; Analytics · New York, New York, United States; United States (Remote) · $40k/yr · Python · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:tapestryenergy:8994308002</id>
+    <title>Tapestry: 2027 AI PhD Resident, Grid Planning &amp; Expansion</title>
+    <link href="https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="New Grad"/>
+    <summary>2027 in title · Class of 2027 · ML/AI &amp; Research · Mountain View, CA (HQ) · Python, PyTorch · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:tapestryenergy:8994298002</id>
+    <title>Tapestry: 2027 PhD Resident, Geospatial Machine Learning</title>
+    <link href="https://job-boards.greenhouse.io/tapestryenergy/jobs/8994298002"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="New Grad"/>
+    <summary>2027 in title · Class of 2027 · ML/AI &amp; Research · Mountain View, CA (HQ) · Python, C++, CUDA · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:umrfventures:4559317009</id>
+    <title>UMRF Ventures Website: Associate AI Solutions Developer</title>
+    <link href="https://job-boards.greenhouse.io/umrfventures/jobs/4559317009"/>
+    <updated>2026-12-22T17:48:08Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate AI · ML/AI &amp; Research · Memphis, TN · Python, JavaScript, LLMs, Azure, Git</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:tastytrade:6303681004</id>
     <title>tastytrade: Junior Software Engineer</title>
@@ -742,69 +806,5 @@
     <updated>2026-12-16T19:43:31Z</updated>
     <category term="New Grad"/>
     <summary>Entry-Level · asks 1+ yr · Hardware &amp; Silicon · Playa Vista, California, United States · Python, MATLAB · sponsorship: citizens-only · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:k2spacecorporation:5431646008</id>
-    <title>K2 Space: Optical Engineer 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/k2spacecorporation/jobs/5431646008"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Los Angeles, CA · Python, MATLAB · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:lilasciences:4455701009</id>
-    <title>Lila Sciences: ML Research Engineer, Performance Optimization</title>
-    <link href="https://job-boards.greenhouse.io/lilasciences/jobs/4455701009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Cambridge, MA USA; San Francisco, CA USA · LLMs, CUDA, Docker, Airflow</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:machindustries:4385531009</id>
-    <title>Mach Industries: Flight Software Engineer 🛂</title>
-    <link href="https://job-boards.greenhouse.io/machindustries/jobs/4385531009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "new grad" · Embedded &amp; Firmware · Huntington Beach, California, United States · C++, Rust, MATLAB, Computer Vision · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:machindustries:4387970009</id>
-    <title>Mach Industries: Flight Test Engineer 🛂</title>
-    <link href="https://job-boards.greenhouse.io/machindustries/jobs/4387970009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "This is an entry-level" · Hardware &amp; Silicon · Huntington Beach, California, United States · Python, MATLAB · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:machindustries:4393392009</id>
-    <title>Mach Industries: Electrical Engineer 🛂</title>
-    <link href="https://job-boards.greenhouse.io/machindustries/jobs/4393392009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Huntington Beach, California, United States · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:machindustries:4394986009</id>
-    <title>Mach Industries: RF Engineer 🛂</title>
-    <link href="https://job-boards.greenhouse.io/machindustries/jobs/4394986009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Huntington Beach, California, United States · MATLAB · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:metron:5222417007</id>
-    <title>Metron: Software Development Engineer in Test (SDET) 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/metron/jobs/5222417007"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · QA &amp; Test · Reston, VA · Python, Java, Rust, TypeScript, JavaScript · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:nuancelabs:4283935009</id>
-    <title>Nuance Labs: Member of Technical Staff — Model Optimization and Inference (New Grad)</title>
-    <link href="https://job-boards.greenhouse.io/nuancelabs/jobs/4283935009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="New Grad"/>
-    <summary>New Grad · Software · Seattle, Washington · Python, PyTorch, LLMs, CUDA · sponsorship: offers</summary>
   </entry>
 </feed>

@@ -1,6 +1,24 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "ashby:clera:f00face0-0366-4970-b76f-25a04ffd0728",
+      "oracle:ecyq.fa.em2.oraclecloud.com:8319",
+      "workable:trexquant:AADE688F5F",
+      "workable:trexquant:974C6CE712",
+      "workable:utilisave-llc-1:9ED27658CC",
+      "greenhouse:tapestryenergy:8994308002",
+      "greenhouse:tapestryenergy:8994298002",
+      "greenhouse:umrfventures:4559317009"
+    ],
+    "telegram": [
+      "ashby:clera:f00face0-0366-4970-b76f-25a04ffd0728",
+      "oracle:ecyq.fa.em2.oraclecloud.com:8319",
+      "workable:trexquant:AADE688F5F",
+      "workable:trexquant:974C6CE712",
+      "workable:utilisave-llc-1:9ED27658CC",
+      "greenhouse:tapestryenergy:8994308002",
+      "greenhouse:tapestryenergy:8994298002",
+      "greenhouse:umrfventures:4559317009"
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T10:18:12Z",
- "data_as_of": "2026-12-22T10:18:12Z",
- "rendered_at": "2026-12-22T10:18:12Z",
+ "generated_at": "2026-12-22T17:48:08Z",
+ "data_as_of": "2026-12-22T17:48:08Z",
+ "rendered_at": "2026-12-22T17:48:08Z",
  "cycle": "New Grad 2027",
  "source": "https://github.com/svkrishna10/Newgrad2027-tracker",
  "companies": [
@@ -918,6 +918,25 @@
    }
   },
   {
+   "company": "Tapestry",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-21",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-21",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-21"
+   }
+  },
+  {
    "company": "Astera Labs",
    "last_cycle_posted": "2026-06-16",
    "posted_on": "",
@@ -1108,5 +1127,5 @@
    }
   }
  ],
- "count": 58
+ "count": 59
 }

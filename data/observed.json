@@ -834,6 +834,19 @@
     }
    }
   },
+  "tapestry": {
+   "name": "Tapestry",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-12-21",
+     "role_ids": [
+      "greenhouse:tapestryenergy:8994298002",
+      "greenhouse:tapestryenergy:8994308002"
+     ],
+     "count": 2
+    }
+   }
+  },
   "tower research capital": {
    "name": "Tower Research Capital",
    "cycles": {
@@ -934,5 +947,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T10:18:12Z"
+ "updated_at": "2026-12-22T17:48:08Z"
 }
