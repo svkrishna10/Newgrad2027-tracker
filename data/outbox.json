@@ -1,6 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "ashby:january:bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+      "greenhouse:everlaw:4705236006",
+      "greenhouse:katalyst:6303873004",
+      "greenhouse:spacex:8996123002"
+    ],
+    "telegram": [
+      "ashby:january:bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+      "greenhouse:everlaw:4705236006",
+      "greenhouse:katalyst:6303873004",
+      "greenhouse:spacex:8996123002"
+    ]
   }
 }

@@ -5,8 +5,56 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-21T21:56:11Z</updated>
+  <updated>2026-12-22T03:11:07Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:ashby:january:bcd14f2d-c954-48ef-9df8-411a4b794e9f</id>
+    <title>January: Software Engineer</title>
+    <link href="https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f"/>
+    <updated>2026-12-22T03:11:07Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Software · New York City · $151K – $170K • Offers Equity · Python, Java</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:everlaw:4705236006</id>
+    <title>Everlaw: Software Engineer I</title>
+    <link href="https://job-boards.greenhouse.io/everlaw/jobs/4705236006"/>
+    <updated>2026-12-22T03:11:07Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · Software · Oakland, California, United States · $140k/yr · Python, Java, C++, JavaScript, Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:katalyst:6303873004</id>
+    <title>Katalyst Space Technologies: Avionics Test Engineer I</title>
+    <link href="https://job-boards.greenhouse.io/katalyst/jobs/6303873004"/>
+    <updated>2026-12-22T03:11:07Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 0 yrs · Hardware &amp; Silicon · Broomfield, Colorado, United States · $75k–$100k/yr · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:8996123002</id>
+    <title>SpaceX: Development Test Engineer (Starshield)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002"/>
+    <updated>2026-12-22T03:11:07Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:ashby:meow:4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c</id>
+    <title>Meow: Software Engineer 🛂</title>
+    <link href="https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Software · New York City · Python, TypeScript, React, AWS, PostgreSQL · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:ashby:meow:9e4b85dc-904e-4051-a2e0-83c1ede1fd8f</id>
+    <title>Meow: Software Engineer - December 2026 Graduates 🛂</title>
+    <link href="https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="New Grad"/>
+    <summary>2026 Graduates · Class of 2026 · Software · New York City · Python, TypeScript, React, PostgreSQL · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:tutor-intelligence:ce897be6-e6e5-417f-990f-1021f2e534e1</id>
     <title>Tutor Intelligence: Electrical Engineer, Robotics (Early Career)</title>
@@ -14,22 +62,6 @@
     <updated>2026-12-21T21:56:11Z</updated>
     <category term="New Grad"/>
     <summary>Early Career · Hardware &amp; Silicon · Watertown, MA · $115K – $135K • Plus equity.</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:101401</id>
-    <title>WSP: Electrical Engineering (Power Generation) - Summer 2027</title>
-    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401"/>
-    <updated>2026-12-21T21:56:11Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "graduation date" · Class of 2027 · Hardware &amp; Silicon · Oradell, NJ, United States · $24.76–$32.22/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:smartrecruiters:AveryDennison:744000168306736</id>
-    <title>Avery Dennison: Test Engineer I</title>
-    <link href="https://jobs.smartrecruiters.com/AveryDennison/744000168306736"/>
-    <updated>2026-12-21T21:56:11Z</updated>
-    <category term="Entry level"/>
-    <summary>Engineer I · asks 2+ yrs · Hardware &amp; Silicon · Little Rock, AR, United States (Hybrid) · SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:mw-tech-grad:8636830002</id>
@@ -54,6 +86,22 @@
     <updated>2026-12-21T21:56:11Z</updated>
     <category term="Entry level"/>
     <summary>Engineer I · asks 2+ yrs · Hardware &amp; Silicon · Pittsburgh, PA · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:emit.fa.ca3.oraclecloud.com:101401</id>
+    <title>WSP: Electrical Engineering (Power Generation) - Summer 2027</title>
+    <link href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "graduation date" · Class of 2027 · Hardware &amp; Silicon · Oradell, NJ, United States · $24.76–$32.22/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:AveryDennison:744000168306736</id>
+    <title>Avery Dennison: Test Engineer I</title>
+    <link href="https://jobs.smartrecruiters.com/AveryDennison/744000168306736"/>
+    <updated>2026-12-21T21:56:11Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 2+ yrs · Hardware &amp; Silicon · Little Rock, AR, United States (Hybrid) · SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:lever:ion:50fd812c-dded-459b-925a-d10c7eeb0a98</id>
@@ -758,53 +806,5 @@
     <updated>2026-12-16T19:43:31Z</updated>
     <category term="Entry level"/>
     <summary>Associate Electrical · Hardware &amp; Silicon · Arizona - Remote; Arkansas - Remote; Iowa - Remote; Missouri - Remote; Nebraska - Remote; Oklahoma - Remote; Texas - Remote · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:olsson:5446806008</id>
-    <title>Olsson: Associate Electrical Engineer-Federal Engineering &amp; Design</title>
-    <link href="https://job-boards.greenhouse.io/olsson/jobs/5446806008"/>
-    <updated>2026-12-19T02:51:16Z</updated>
-    <category term="Entry level"/>
-    <summary>Associate Electrical · asks 1+ yr · Hardware &amp; Silicon · Arizona - Remote; Arkansas - Remote; Florida - Remote; Georgia - Remote; Iowa - Remote; Kansas - Remote; Missouri - Remote; Nebraska - Remote; Oklahoma - Remote; Texas - Remote · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:orbisoperations:4436220009</id>
-    <title>Orbis Operations: Research Engineer, AI (Entry-Level)</title>
-    <link href="https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="New Grad"/>
-    <summary>Entry-Level · asks 0 yrs · ML/AI &amp; Research · Remote - US · Python, LLMs, Docker</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:otrcapital1:8978284002</id>
-    <title>OTR Solutions: Junior Salesforce Platform Engineer 🛂</title>
-    <link href="https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="Entry level"/>
-    <summary>Junior · Infra &amp; Cloud · Roswell, GA · Python, Java, C#, JavaScript, Git · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:robinhood:8477674</id>
-    <title>Robinhood: Android Engineer, Crypto Core Trading</title>
-    <link href="https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&amp;gh_jid=8477674"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Quant · Menlo Park, CA · Java, Kotlin</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:roblox:8168881</id>
-    <title>Roblox: Software Engineer, Data Access</title>
-    <link href="https://careers.roblox.com/jobs/8168881?gh_jid=8168881"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Data &amp; Analytics · San Mateo, CA, United States · Python, C++, C# · H-1B track record: ~186 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:roku:8223823</id>
-    <title>Roku: Software Engineer</title>
-    <link href="https://www.weareroku.com/jobs/8223823?gh_jid=8223823"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · San Jose, California · Python, Java, AWS, GCP, Airflow · H-1B track record: ~283 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
