@@ -5,8 +5,16 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-22T03:11:07Z</updated>
+  <updated>2026-12-22T10:18:12Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:tastytrade:6303681004</id>
+    <title>tastytrade: Junior Software Engineer</title>
+    <link href="https://job-boards.greenhouse.io/tastytrade/jobs/6303681004"/>
+    <updated>2026-12-22T10:18:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · asks 1+ yr · Software · Chicago, IL · Java, JavaScript, Ruby</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:january:bcd14f2d-c954-48ef-9df8-411a4b794e9f</id>
     <title>January: Software Engineer</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="New Grad"/>
     <summary>New Grad · Software · Seattle, Washington · Python, PyTorch, LLMs, CUDA · sponsorship: offers</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:olsson:5446793008</id>
-    <title>Olsson: Associate Electrical Engineer-Federal Engineering &amp; Design</title>
-    <link href="https://job-boards.greenhouse.io/olsson/jobs/5446793008"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="Entry level"/>
-    <summary>Associate Electrical · Hardware &amp; Silicon · Arizona - Remote; Arkansas - Remote; Iowa - Remote; Missouri - Remote; Nebraska - Remote; Oklahoma - Remote; Texas - Remote · status: closed</summary>
   </entry>
 </feed>

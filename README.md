@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 598 open roles (517 listed below) · 126 new this week
+### 598 open roles (517 listed below) · 127 new this week
 
-5,384 employers tracked · data as of Dec 22, 2026 at 03:11 UTC
+5,384 employers tracked · data as of Dec 22, 2026 at 10:18 UTC
 
-[New Grad: 165](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 101](#section-level) · [Entry level (posting): 147](#section-text) · [Hardware: 173](#section-hardware)
+[New Grad: 165](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 102](#section-level) · [Entry level (posting): 147](#section-text) · [Hardware: 172](#section-hardware)
 
 _Graduating class named by the employer: New Grad 2027: 133 · New Grad 2026: 23 · Not stated: 450_
 
@@ -240,12 +240,13 @@ _Structured programs for recent graduates: graduate schemes, rotational and deve
 
 <a id="section-level"></a>
 
-## 🟢 Entry Level: Level I · Associate · Junior  (99)
+## 🟢 Entry Level: Level I · Associate · Junior  (100)
 
 _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, Junior Developer) and the posting doesn't ask for 3+ years. Open to new grads in practice, though not exclusively for them._
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
+| tastytrade | Junior Software Engineer 🆕 | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) | Chicago, IL | Junior · asks 1+ yr | Dec 21, 2026 |
 | TriNet 🆁 | Associate Front-End Developer | [Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) | Atlanta +4 more | Associate Front-End · asks 1+ yr | Dec 18, 2026 |
 | CoreWeave | Associate AI Operations Engineer | [Apply](https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006) | Sunnyvale, CA | Associate AI · asks 1+ yr | Dec 18, 2026 |
 | Twitch | Software Engineer I, Product Engineering - Discovery & Recommenda​tions | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | San Francisco, CA | Engineer I · asks 1+ yr | Dec 18, 2026 |
@@ -483,7 +484,7 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 
 <a id="section-hardware"></a>
 
-## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (129)
+## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (128)
 
 _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence level above, kept together for EE/CE grads._
 
@@ -533,7 +534,6 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | Northwood Space | DSP Engineer (Platform) 🇺🇸 | [Apply](https://jobs.ashbyhq.com/northwoodspace/135405b4-f27a-42ef-8206-89caef240496) | Torrance, CA | Posting: "no experience required" | Nov 24, 2026 |
 | Rocket Lab | RF Design Engineer I 🇺🇸 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7992145003) | Long Beach, CA | Engineer I | Nov 24, 2026 |
 | Ultima Genomics | Product Engineer I | [Apply](https://job-boards.greenhouse.io/ultimagenomics/jobs/6268248004) | Fremont, California, United States | Engineer I · asks 1+ yr | Nov 23, 2026 |
-| Rhoda AI | Associate Electrical Hardware Engineer | [Apply](https://jobs.ashbyhq.com/rhoda-ai/70677a34-7232-45c1-bdcc-e12801ccfef3) | Sunnyvale, CA | Associate Electrical | Nov 21, 2026 |
 | Astera Labs ✓ | Post-Si Electrical Validation Engineer NCG | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4753762005) | San Jose, CA | NCG · asks 0 yrs | Nov 20, 2026 |
 | Sopra Steria | FPGA Verification Engineer (Entry Level) 🇺🇸 | [Apply](https://jobs.smartrecruiters.com/SopraSteria1/744000162563965) | Platteville, WI, United States (Hybrid) | Entry Level | Nov 19, 2026 |
 | Varda Space | Spacecraft Systems Integration & Test Engineer 🇺🇸 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8208956003?gh_jid=8208956003) | El Segundo, California, United States | Posting asks 1+ yr | Nov 18, 2026 |
@@ -655,6 +655,7 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 
 | Company | Role | Closed |
 |---|---|---|
+| Rhoda AI | Associate Electrical Hardware Engineer | 2026-12-22 |
 | Clera | AI Researcher / Engineer | 2026-12-22 |
 | Ellipsis Labs | Software Engineer - 2027 New Grads | 2026-12-22 |
 | Madhive | Software Engineer, Financial Systems | 2026-12-22 |
@@ -694,7 +695,6 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | Twilio | Software Engineer (L3) | 2026-12-17 |
 | Benchling | Software Engineer, CDC | 2026-12-16 |
 | Commure | Software Engineer, Scribe AI | 2026-12-16 |
-| Astera Labs | Product Applications Engineer (NCG 2026) | 2026-12-16 |
 
 </details>
 
@@ -713,7 +713,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,125 of 5,751 registered boards returned successfully across 12 ATS platforms (80% of boards attempted, 71% of the full registry) · completed in 1189.1s · 61 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,205 of 5,751 registered boards returned successfully across 12 ATS platforms (81% of boards attempted, 72% of the full registry) · completed in 1159.0s · 69 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
