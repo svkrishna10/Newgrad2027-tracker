@@ -1,12 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "greenhouse:databricks:8975456002",
-      "greenhouse:mthreerecruitingportal:4728037006"
-    ],
-    "telegram": [
-      "greenhouse:databricks:8975456002",
-      "greenhouse:mthreerecruitingportal:4728037006"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
