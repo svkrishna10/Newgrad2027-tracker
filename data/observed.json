@@ -149,6 +149,18 @@
     }
    }
   },
+  "capstone investment advisors": {
+   "name": "Capstone Investment Advisors",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "greenhouse:capstoneinvestmentadvisors:8998891002"
+     ],
+     "count": 1
+    }
+   }
+  },
   "charles river associates cra": {
    "name": "Charles River Associates (CRA)",
    "cycles": {
@@ -952,5 +964,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T10:03:25Z"
+ "updated_at": "2026-12-23T17:28:36Z"
 }

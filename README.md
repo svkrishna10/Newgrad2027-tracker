@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 605 open roles (523 listed below) · 76 new this week
+### 606 open roles (524 listed below) · 78 new this week
 
-5,393 employers tracked · data as of Dec 23, 2026 at 10:03 UTC
+5,400 employers tracked · data as of Dec 23, 2026 at 17:28 UTC
 
-[New Grad: 170](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 103](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 171](#section-hardware)
+[New Grad: 172](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 103](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 170](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 137 · New Grad 2026: 23 · Not stated: 453_
+_Graduating class named by the employer: New Grad 2027: 138 · New Grad 2026: 23 · Not stated: 453_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -31,7 +31,7 @@ Only about **1 in 50** entry-level tech postings says "new grad" in the title. T
 | 📄 **Reads the posting, not just the title** | A level-less title is listed only if its posting asks for at most 1 year(s) of experience or explicitly welcomes recent graduates. A *New Grad* title whose posting asks for 3+ years gets a ⚠️ instead of being hidden. |
 | 🧾 **Shows its evidence** | Every row's *Why it's here* column quotes the phrase that put it on the list, the graduating class when the employer named one, and the experience the posting asks for. |
 | 🛂 **Visa & clearance intel** | 🇺🇸 / 🛂 flags read from every posting, ✓ for employers with a real H-1B record (USCIS data), and 🔒 when a security clearance is required. |
-| ⚙️ **An engine, not a spreadsheet** | 5,761 job-board endpoints (5,393 employers) across 12 ATS platforms, polled automatically through GitHub Actions. Full source and tests in this repo. |
+| ⚙️ **An engine, not a spreadsheet** | 5,769 job-board endpoints (5,400 employers) across 12 ATS platforms, polled automatically through GitHub Actions. Full source and tests in this repo. |
 
 ## Scope
 
@@ -60,12 +60,14 @@ Only about **1 in 50** entry-level tech postings says "new grad" in the title. T
 
 <a id="section-new-grad"></a>
 
-## 🎓 New Grad & Early Career  (153)
+## 🎓 New Grad & Early Career  (155)
 
 _The employer's own title says new grad, new college grad (NCG), university/college grad, early career, entry level, or names a graduating class. The strongest evidence there is._
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
+| Datalab USA | Production Programmer - Entry Level SQL Developer 122326 🛂 🆕 | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28) | Germantown, MD | Entry Level | Dec 23, 2026 |
+| Capstone Investment Advisors | 2027 - Software Engineer, Digital Transforma​tion 🆕 | [Apply](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002) | New York, New York | 2027 in title · Class of 2027 · asks 2+ yrs | Dec 23, 2026 |
 | Amazon ✓ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) 🆕 | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) | Seattle, Washington, USA | Early Career · Class of 2027 | Dec 22, 2026 |
 | Shield AI | Engineer I, Software Test and Automation - New Grad - 6218 🆕 | [Apply](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | San Diego, CA, US | New Grad · Class of 2027 | Dec 22, 2026 |
 | Tapestry ✓ | 2027 AI PhD Resident, Research Scientist 🎓PhD 🆕 | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994309002) | Mountain View, CA (HQ) | 2027 in title · Class of 2027 | Dec 22, 2026 |
@@ -228,7 +230,7 @@ _Structured programs for recent graduates: graduate schemes, rotational and deve
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
-| ION Group | Software Developer, 2027 Leadership Development Program, Uniondale 🆕 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) | Uniondale, New York | Leadership Development Program · Class of 2027 | Dec 21, 2026 |
+| ION Group | Software Developer, 2027 Leadership Development Program, Uniondale | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) | Uniondale, New York | Leadership Development Program · Class of 2027 | Dec 21, 2026 |
 | Anthropic | Associate Applied AI, Rotational Program | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA | Rotational Program · asks 0 yrs | Dec 18, 2026 |
 | Space Kinetic | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) 🇺🇸 🔒 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) | El Segundo, California | Engineering Development Program · Class of 2027 | Dec 11, 2026 |
 | Space Kinetic | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) | El Segundo, California | Engineering Development Program · Class of 2027 | Dec 11, 2026 |
@@ -489,7 +491,7 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 
 <a id="section-hardware"></a>
 
-## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (128)
+## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (127)
 
 _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence level above, kept together for EE/CE grads._
 
@@ -515,7 +517,6 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | Inversion Space | RF Engineer I (Entry-Level) 🇺🇸 🔒 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4764905005) | Playa Vista, California, United States | Entry-Level · asks 1+ yr | Dec 15, 2026 |
 | SpaceX | Hardware Test Engineer (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002) | Redmond, WA | Posting asks 1+ yr | Dec 15, 2026 |
 | SpaceX | Antenna Engineer, Satellites (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8977587002?gh_jid=8977587002) | Redmond, WA | Posting asks 1+ yr | Dec 15, 2026 |
-| VAST | Test Engineer I, Structures Test | [Apply](https://boards.greenhouse.io/vast/jobs/4736423006?gh_jid=4736423006) | Long Beach, California, United States | Engineer I · asks 1+ yr | Dec 14, 2026 |
 | Keenfinity | Associate Electrical Engineer | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167041379) | Fairport, NY, United States | Associate Electrical | Dec 14, 2026 |
 | Northwood Space | Electrical Test Engineer 🇺🇸 | [Apply](https://jobs.ashbyhq.com/northwoodspace/e153b809-8535-4d9d-b48c-c25acdeadae7) | Torrance, CA | Posting: "no experience required" | Dec 14, 2026 |
 | SpaceX | DSP Engineer (Starshield) 🔒 | [Apply](https://boards.greenhouse.io/spacex/jobs/8972562002?gh_jid=8972562002) | Hawthorne, CA | Posting asks 1+ yr | Dec 11, 2026 |
@@ -651,7 +652,7 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | 🎯 Ellipsis Labs | Mar 26 | dropped Mar 26 · closed | 🗓️ dropped |
 | 🎯 HPR (Hyannis Port Research) | Dec 02 | dropped Dec 02 · closed | 🗓️ dropped |
 
-_59 companies on the [full radar](https://svkrishna10.github.io/Newgrad2027-tracker/#radar)._
+_60 companies on the [full radar](https://svkrishna10.github.io/Newgrad2027-tracker/#radar)._
 
 <details>
 <summary><strong>Recently closed</strong>: 40 roles that left the employer's board in the last 14 days</summary>
@@ -660,6 +661,7 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 
 | Company | Role | Closed |
 |---|---|---|
+| VAST | Test Engineer I, Structures Test | 2026-12-23 |
 | Mercury | Software Engineer - AI Experiences | 2026-12-23 |
 | Syska Hennessy Group | Electrical Engineer I | 2026-12-23 |
 | Arista Networks | Full Stack Application Developer | 2026-12-23 |
@@ -699,7 +701,6 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | Northwood Space | Lifecycle Electrical Engineer (Prism) - New Grad | 2026-12-17 |
 | DHI Group | Associate Software Engineer | 2026-12-17 |
 | True Anomaly | Software Engineer I, Full Stack (New Grad) | 2026-12-17 |
-| Belvedere Trading | Quantitative Trader - Entry Level 2027 | 2026-12-17 |
 
 </details>
 
@@ -718,7 +719,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,161 of 5,761 registered boards returned successfully across 12 ATS platforms (78% of boards attempted, 71% of the full registry) · completed in 1032.9s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,239 of 5,769 registered boards returned successfully across 12 ATS platforms (83% of boards attempted, 74% of the full registry) · completed in 1162.8s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

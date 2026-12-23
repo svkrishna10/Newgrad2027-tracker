@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T10:03:25Z",
- "data_as_of": "2026-12-23T10:03:25Z",
- "rendered_at": "2026-12-23T10:03:25Z",
+ "generated_at": "2026-12-23T17:28:36Z",
+ "data_as_of": "2026-12-23T17:28:36Z",
+ "rendered_at": "2026-12-23T17:28:36Z",
  "cycle": "New Grad 2027",
  "source": "https://github.com/svkrishna10/Newgrad2027-tracker",
  "companies": [
@@ -937,6 +937,25 @@
    }
   },
   {
+   "company": "Capstone Investment Advisors",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-23"
+   }
+  },
+  {
    "company": "Astera Labs",
    "last_cycle_posted": "2026-06-16",
    "posted_on": "",
@@ -1127,5 +1146,5 @@
    }
   }
  ],
- "count": 59
+ "count": 60
 }
