@@ -186,6 +186,18 @@
     }
    }
   },
+  "databricks": {
+   "name": "Databricks",
+   "cycles": {
+    "New Grad 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "greenhouse:databricks:8975456002"
+     ],
+     "count": 1
+    }
+   }
+  },
   "dmc engineering": {
    "name": "DMC Engineering",
    "cycles": {
@@ -964,5 +976,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T17:28:36Z"
+ "updated_at": "2026-12-23T22:24:21Z"
 }

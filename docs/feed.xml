@@ -5,15 +5,23 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-23T17:28:36Z</updated>
+  <updated>2026-12-23T22:24:21Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
   <entry>
-    <id>urn:newgrad-engine:lever:datalabusa:48aee321-77e5-41f2-b847-06274c190c28</id>
-    <title>Datalab USA: Production Programmer - Entry Level SQL Developer 122326 🛂</title>
-    <link href="https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28"/>
-    <updated>2026-12-23T17:28:36Z</updated>
+    <id>urn:newgrad-engine:greenhouse:databricks:8975456002</id>
+    <title>Databricks: AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)</title>
+    <link href="https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"/>
+    <updated>2026-12-23T22:24:21Z</updated>
     <category term="New Grad"/>
-    <summary>Entry Level · Software · Germantown, MD · 65,000–75,000 USD/yr · SQL · sponsorship: no-sponsorship</summary>
+    <summary>PhD New Grad · Class of 2027 · ML/AI &amp; Research · New York City, New York; San Francisco, California · Python, LLMs, Databricks · H-1B track record: ~308 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:mthreerecruitingportal:4728037006</id>
+    <title>mthree: Junior Developer 🛂</title>
+    <link href="https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4728037006"/>
+    <updated>2026-12-23T22:24:21Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · Software · Jersey City, New Jersey, United States · Java, SQL · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:capstoneinvestmentadvisors:8998891002</id>
@@ -22,6 +30,14 @@
     <updated>2026-12-23T17:28:36Z</updated>
     <category term="New Grad"/>
     <summary>2027 in title · Class of 2027 · asks 2+ yrs · Software · New York, New York · Python, Java, C++</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:lever:datalabusa:48aee321-77e5-41f2-b847-06274c190c28</id>
+    <title>Datalab USA: Production Programmer - Entry Level SQL Developer 122326 🛂</title>
+    <link href="https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28"/>
+    <updated>2026-12-23T17:28:36Z</updated>
+    <category term="New Grad"/>
+    <summary>Entry Level · Software · Germantown, MD · 65,000–75,000 USD/yr · SQL · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8975377002</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting: "no experience required" · Security · Houston, TX · Python, C++, Rust, TypeScript, JavaScript</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:castelioncorporation:4385845009</id>
-    <title>Castelion: Ground Software Engineer</title>
-    <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4385845009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · Torrance, CA · Python, React, Vue, Kubernetes, Docker</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:castelioncorporation:4386829009</id>
-    <title>Castelion: Embedded Software Engineer (All Levels)</title>
-    <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4386829009"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "early-career engineers" · Embedded &amp; Firmware · Torrance, CA · Python, C++, Rust, Bash, Linux</summary>
   </entry>
 </feed>

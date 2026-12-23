@@ -2074,6 +2074,18 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:accenturefederalservices:4738163006": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+4.0
+],
+"yoe_specific": []
+},
 "greenhouse:addepar1:8879308002": {
 "classes": [],
 "clearance": null,
@@ -4989,6 +5001,18 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:antora:6303963004": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+3.0
+],
+"yoe_specific": []
+},
 "greenhouse:appian:8035372": {
 "classes": [],
 "clearance": null,
@@ -6411,6 +6435,21 @@
 "v": 1,
 "yoe_general": [
 5.0
+],
+"yoe_specific": []
+},
+"greenhouse:bpcs:8511816": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+2.0,
+2.0,
+2.0,
+1.0
 ],
 "yoe_specific": []
 },
@@ -7992,6 +8031,18 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:databricks:8975456002": {
+"classes": [
+2027
+],
+"clearance": null,
+"degree": "MS/PhD",
+"ng_text": "new graduate",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:datadog:8139662": {
 "classes": [],
 "clearance": null,
@@ -9398,6 +9449,18 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:faradayfuture:8242560003": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+4.0
+],
+"yoe_specific": []
+},
 "greenhouse:farmersmutualhailinsurancecompany:4559854009": {
 "classes": [],
 "clearance": null,
@@ -9406,6 +9469,18 @@
 "seen": "2026-12-18",
 "v": 1,
 "yoe_general": [],
+"yoe_specific": []
+},
+"greenhouse:farmersmutualhailinsurancecompany:4567491009": {
+"classes": [],
+"clearance": null,
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+3.0
+],
 "yoe_specific": []
 },
 "greenhouse:fashionnova:8490153": {
@@ -13542,6 +13617,16 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:mrbeastyoutube:6289421004": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "greenhouse:mthreerecruitingportal:4713119006": {
 "classes": [],
 "clearance": null,
@@ -13567,7 +13652,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-23",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -16075,6 +16160,18 @@
 ]
 },
 "greenhouse:rotheramarketsllc:4551918009": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+3.0
+],
+"yoe_specific": []
+},
+"greenhouse:rotheramarketsllc:4567488009": {
 "classes": [],
 "clearance": null,
 "degree": "BS",
@@ -20277,6 +20374,19 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:stokespacetechnologies:6306240004": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+5.0,
+10.0
+],
+"yoe_specific": []
+},
 "greenhouse:stratacareers:8010397003": {
 "classes": [],
 "clearance": null,
@@ -20782,6 +20892,32 @@
 "degree": "MS",
 "ng_text": "",
 "seen": "2026-12-22",
+"v": 1,
+"yoe_general": [
+2.0,
+1.0
+],
+"yoe_specific": []
+},
+"greenhouse:systemstechnologyresearch:4738542006": {
+"classes": [],
+"clearance": "Top Secret",
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+2.0,
+1.0
+],
+"yoe_specific": []
+},
+"greenhouse:systemstechnologyresearch:4738549006": {
+"classes": [],
+"clearance": "Top Secret",
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-23",
 "v": 1,
 "yoe_general": [
 2.0,
@@ -23359,6 +23495,18 @@
 "v": 1,
 "yoe_general": [
 5.0
+],
+"yoe_specific": []
+},
+"oracle:ebcs.fa.em2.oraclecloud.com:46969": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [
+7.0
 ],
 "yoe_specific": []
 },
@@ -27178,6 +27326,16 @@
 "yoe_general": [
 3.0
 ],
+"yoe_specific": []
+},
+"oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2429210": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-23",
+"v": 1,
+"yoe_general": [],
 "yoe_specific": []
 },
 "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2437008": {
