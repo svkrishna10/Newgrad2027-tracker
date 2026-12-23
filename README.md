@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 607 open roles (525 listed below) · 85 new this week
+### 605 open roles (523 listed below) · 76 new this week
 
-5,393 employers tracked · data as of Dec 23, 2026 at 03:08 UTC
+5,393 employers tracked · data as of Dec 23, 2026 at 10:03 UTC
 
-[New Grad: 170](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 103](#section-level) · [Entry level (posting): 150](#section-text) · [Hardware: 172](#section-hardware)
+[New Grad: 170](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 103](#section-level) · [Entry level (posting): 149](#section-text) · [Hardware: 171](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 138 · New Grad 2026: 23 · Not stated: 454_
+_Graduating class named by the employer: New Grad 2027: 137 · New Grad 2026: 23 · Not stated: 453_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -353,12 +353,13 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 
 <a id="section-text"></a>
 
-## 📄 Entry Level by Posting: the posting asks for little or no experience  (129)
+## 📄 Entry Level by Posting: the posting asks for little or no experience  (127)
 
 _The title says nothing about level, but the posting itself asks for at most 1 year of experience (or explicitly welcomes recent graduates). Read once from the posting text and cited in the last column._
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
+| SpaceX | Machine Learning Engineer, Ads 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002) | Palo Alto, CA | Posting asks 1+ yr | Dec 22, 2026 |
 | Clera 🆁 | AI Researcher / Engineer 🆕 | [Apply](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Remote (United States) | Posting: "no experience required" | Dec 22, 2026 |
 | January | Software Engineer 🆕 | [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | New York City | Posting asks 1+ yr | Dec 22, 2026 |
 | Meow | Software Engineer 🛂 🆕 | [Apply](https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c) | New York City | Posting asks 1+ yr | Dec 21, 2026 |
@@ -403,11 +404,9 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | SpaceX | GNC Software Engineer (Starship) | [Apply](https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002) | Starbase, TX | Posting asks 1+ yr | Dec 01, 2026 |
 | Skydio ✓ | Autonomy Software Engineer | [Apply](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854) | San Mateo, California, United States | Posting asks 1+ yr | Nov 30, 2026 |
 | SpaceX | Software Engineer, Ads Product | [Apply](https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002) | Palo Alto, CA | Posting asks 1+ yr | Nov 30, 2026 |
-| SpaceX | Software Engineer, Kernels/CUDA (C++) | [Apply](https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002) | Seattle, WA | Posting asks 1+ yr | Nov 30, 2026 |
 | Spry Methods | DevSecOps Engineer 🇺🇸 🔒 | [Apply](https://jobs.lever.co/sprymethods/4eec01e9-d3b6-4515-ad1e-ca943b6f966b) | Quantico, VA | Posting asks 1+ yr | Nov 30, 2026 |
 | TENEX.AI | Cybersecur​ity Analyst | [Apply](https://jobs.ashbyhq.com/tenex/fe1d3543-ed81-4d64-bf14-e5bbadf5cb00) | Kansas City, MO SOC | Posting asks 1+ yr | Nov 27, 2026 |
 | Lila Sciences | ML Scientist, Retrieval & RAG for Scientific Literature 🎓PhD | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) | Cambridge, MA USA; San Francisco, CA USA | Posting: "Recent graduates" | Nov 25, 2026 |
-| Arista Networks ✓ | Full Stack Application Developer 🛂 | [Apply](https://jobs.smartrecruiters.com/AristaNetworks/744000163713504) | Cary, NC, United States (Hybrid) | Posting asks 1+ yr | Nov 25, 2026 |
 | Roblox ✓ | Software Engineer, Data Tooling | [Apply](https://careers.roblox.com/jobs/8395051?gh_jid=8395051) | San Mateo, CA, United States | Posting asks 1+ yr | Nov 23, 2026 |
 | Harvard University ✓ 🆁 | Software Developer 🛂 | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017041556) | Boston, MA, United States (Remote) | Posting asks 1+ yr | Nov 23, 2026 |
 | Oracle | Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastruc​ture (OCI) - Nashville, TN | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) | Nashville, TN, United States | Posting: "New College Grad" · Class of 2026 | Nov 20, 2026 |
@@ -445,7 +444,6 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | Galaxy | Site Reliability Engineer | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6237795004) | Afton, Texas | Posting asks 1+ yr | Oct 28, 2026 |
 | Addepar ✓ | AI Engineer - AI Platform | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8906234002) | New York, NY | Posting asks 1+ yr | Oct 27, 2026 |
 | Makai Labs | AI Engineer | [Apply](https://jobs.ashbyhq.com/makai-labs/a350e730-8d80-4528-9d41-497acbd01223) | New York | Posting: "recent graduate" | Oct 23, 2026 |
-| Mercury 🆁 | Software Engineer - AI Experiences | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6233238004) | San Francisco +6 more | Posting asks 1+ yr | Oct 23, 2026 |
 | Sitreps 🆁 | Forward Deployed Software Engineer 🇺🇸 🔒 | [Apply](https://job-boards.greenhouse.io/sitrepsllc/jobs/4465108009) | Remote in the US | Posting: "no experience required" | Oct 23, 2026 |
 | Lyft ✓ | Data Scientist, Algorithms - Pricing - Rider Engagement | [Apply](https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002) | San Francisco, CA | Posting asks 1+ yr | Oct 22, 2026 |
 | Accenture ✓ | DevOps Engineer 🇺🇸 🔒 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4722580006?gh_jid=4722580006) | Chantilly, VA | Posting asks 1+ yr | Oct 21, 2026 |
@@ -662,6 +660,9 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 
 | Company | Role | Closed |
 |---|---|---|
+| Mercury | Software Engineer - AI Experiences | 2026-12-23 |
+| Syska Hennessy Group | Electrical Engineer I | 2026-12-23 |
+| Arista Networks | Full Stack Application Developer | 2026-12-23 |
 | Fortinet | Early Careers: Embedded Software Developer | 2026-12-23 |
 | Ambral | Member of Technical Staff (New Grad) | 2026-12-22 |
 | SpaceX | Power Electronics Research Engineer, Satellites (Starlink) | 2026-12-22 |
@@ -699,9 +700,6 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | DHI Group | Associate Software Engineer | 2026-12-17 |
 | True Anomaly | Software Engineer I, Full Stack (New Grad) | 2026-12-17 |
 | Belvedere Trading | Quantitative Trader - Entry Level 2027 | 2026-12-17 |
-| Lightcast | Economic Research Analyst / Junior Data Scientist - 1089 | 2026-12-17 |
-| Fortinet | Software Engineer | 2026-12-17 |
-| Grant Thornton | AI Data Engineer Associate | 2026-12-17 |
 
 </details>
 
@@ -720,7 +718,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,195 of 5,761 registered boards returned successfully across 12 ATS platforms (80% of boards attempted, 72% of the full registry) · completed in 1180.4s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,161 of 5,761 registered boards returned successfully across 12 ATS platforms (78% of boards attempted, 71% of the full registry) · completed in 1032.9s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
