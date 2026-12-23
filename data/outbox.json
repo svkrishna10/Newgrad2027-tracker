@@ -1,12 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "lever:datalabusa:48aee321-77e5-41f2-b847-06274c190c28",
-      "greenhouse:capstoneinvestmentadvisors:8998891002"
-    ],
-    "telegram": [
-      "lever:datalabusa:48aee321-77e5-41f2-b847-06274c190c28",
-      "greenhouse:capstoneinvestmentadvisors:8998891002"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
