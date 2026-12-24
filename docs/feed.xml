@@ -5,8 +5,16 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-24T17:05:57Z</updated>
+  <updated>2026-12-24T22:11:00Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:amazon:amazon:10637561</id>
+    <title>Amazon: Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)</title>
+    <link href="https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us"/>
+    <updated>2026-12-24T22:11:00Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Class of 2027 · ML/AI &amp; Research · Seattle, Washington, USA · Python, Java, C++, C#, Rust · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:databricks:8975456002</id>
     <title>Databricks: AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-15T18:10:06Z</updated>
     <category term="From posting"/>
     <summary>Posting: "no experience required" · ML/AI &amp; Research · Foster City, CA · $140k–$160k/yr · LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:botauto:5433415008</id>
-    <title>Bot Auto: Software Engineer, Security Engineering</title>
-    <link href="https://job-boards.greenhouse.io/botauto/jobs/5433415008"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Security · Houston, TX · Python, C++, Rust, TypeScript, JavaScript</summary>
   </entry>
 </feed>

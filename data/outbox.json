@@ -1,6 +1,10 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "amazon:amazon:10637561"
+    ],
+    "telegram": [
+      "amazon:amazon:10637561"
+    ]
   }
 }
