@@ -14956,6 +14956,18 @@
 "yoe_general": [],
 "yoe_specific": []
 },
+"greenhouse:qualtrics:8510143": {
+"classes": [],
+"clearance": null,
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-24",
+"v": 1,
+"yoe_general": [
+5.0
+],
+"yoe_specific": []
+},
 "greenhouse:quantiq:4280650009": {
 "classes": [],
 "clearance": null,
@@ -21038,6 +21050,16 @@
 "degree": null,
 "ng_text": "",
 "seen": "2026-12-22",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
+"greenhouse:tailscale:4766957005": {
+"classes": [],
+"clearance": null,
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-24",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []

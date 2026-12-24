@@ -8,7 +8,7 @@
 
 ### 597 open roles (517 listed below) · 69 new this week
 
-5,400 employers tracked · data as of Dec 24, 2026 at 02:46 UTC
+5,400 employers tracked · data as of Dec 24, 2026 at 09:33 UTC
 
 [New Grad: 171](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 99](#section-level) · [Entry level (posting): 146](#section-text) · [Hardware: 169](#section-hardware)
 
@@ -346,7 +346,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | GRVTY | Junior Software Engineer 🇺🇸 🔒 | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4401839009) | Aurora +5 more | Junior · asks 2+ yrs | Sep 10, 2026 |
 | Garner Health | Associate Software Engineer 🛂 | [Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004) | New York City, New York | Associate Software · Class of 2027 | Sep 04, 2026 |
 | Accenture ✓ | Associate Software Engineer-Hire-to-Train Program (Pega) 🇺🇸 🔒 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4711147006?gh_jid=4711147006) | Washington, DC | Associate Software | Sep 03, 2026 |
-| Everlaw | Software Engineer I 🆕 | [Apply](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | Engineer I | Aug 31, 2026 |
+| Everlaw | Software Engineer I | [Apply](https://job-boards.greenhouse.io/everlaw/jobs/4705236006) | Oakland, California, United States | Engineer I | Aug 31, 2026 |
 | City of Philadelphia ✓ | Junior Cloud Engineer | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000146469759) | Philadelph​ia, PA, United States | Junior | Aug 31, 2026 |
 
 <a id="section-text"></a>
@@ -359,7 +359,7 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 |---|---|---|---|---|---|
 | SpaceX | Machine Learning Engineer, Ads 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002) | Palo Alto, CA | Posting asks 1+ yr | Dec 22, 2026 |
 | Clera 🆁 | AI Researcher / Engineer 🆕 | [Apply](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Remote (United States) | Posting: "no experience required" | Dec 22, 2026 |
-| January | Software Engineer 🆕 | [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | New York City | Posting asks 1+ yr | Dec 22, 2026 |
+| January | Software Engineer | [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | New York City | Posting asks 1+ yr | Dec 22, 2026 |
 | Meow | Software Engineer 🛂 | [Apply](https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c) | New York City | Posting asks 1+ yr | Dec 21, 2026 |
 | Benchling ✓ | Software Engineer, Data Platform | [Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | San Francisco, CA | Posting asks 1+ yr | Dec 18, 2026 |
 | Bertram Capital Management | Cybersecur​ity Analyst | [Apply](https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8993248002) | Broomfield, CO or Foster City, CA | Posting: "no experience required" | Dec 18, 2026 |
@@ -492,8 +492,8 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 |---|---|---|---|---|---|
 | Amazon ✓ | Electrical Engineer, Amazon Leo Optical Inter-Satellite Link 🇺🇸 🆕 | [Apply](https://www.amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link) | Redmond, Washington, USA | Posting: "This is an entry-level" | Dec 22, 2026 |
 | SpaceX | ASIC Validation Engineer (Silicon Engineering) 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8997366002?gh_jid=8997366002) | Redmond, WA | Posting asks 1+ yr | Dec 22, 2026 |
-| Katalyst Space Technologies | Avionics Test Engineer I 🆕 | [Apply](https://job-boards.greenhouse.io/katalyst/jobs/6303873004) | Broomfield, Colorado, United States | Engineer I · asks 0 yrs | Dec 21, 2026 |
-| SpaceX | Development Test Engineer (Starshield) 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002) | Hawthorne, CA | Posting asks 1+ yr | Dec 21, 2026 |
+| Katalyst Space Technologies | Avionics Test Engineer I | [Apply](https://job-boards.greenhouse.io/katalyst/jobs/6303873004) | Broomfield, Colorado, United States | Engineer I · asks 0 yrs | Dec 21, 2026 |
+| SpaceX | Development Test Engineer (Starshield) | [Apply](https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002) | Hawthorne, CA | Posting asks 1+ yr | Dec 21, 2026 |
 | Voyager Technologies | Electrical Integration and Test Engineer I | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4555390009) | Pittsburgh, PA | Engineer I · asks 2+ yrs | Dec 21, 2026 |
 | WSP | Electrical Engineering (Power Generation) - Summer 2027 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401) | Oradell, NJ, United States | Posting: "graduation date" · Class of 2027 | Dec 21, 2026 |
 | Avery Dennison ✓ | Test Engineer I | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000168306736) | Little Rock, AR, United States (Hybrid) | Engineer I · asks 2+ yrs | Dec 21, 2026 |
@@ -712,7 +712,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,209 of 5,769 registered boards returned successfully across 12 ATS platforms (80% of boards attempted, 72% of the full registry) · completed in 1188.7s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,217 of 5,769 registered boards returned successfully across 12 ATS platforms (82% of boards attempted, 73% of the full registry) · completed in 1205.1s · 65 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
