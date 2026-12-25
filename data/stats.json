@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-25T09:44:07Z",
-  "fetched_at": "2026-12-25T09:44:07Z",
-  "duration_seconds": 1183.0,
-  "companies_total": 5774,
+  "generated_at": "2026-12-25T17:07:05Z",
+  "fetched_at": "2026-12-25T17:07:05Z",
+  "duration_seconds": 1207.1,
+  "companies_total": 5797,
   "companies_by_source": {
-    "greenhouse": 1269,
+    "greenhouse": 1270,
     "lever": 466,
-    "ashby": 990,
+    "ashby": 991,
     "recruitee": 10,
-    "workday": 2033,
-    "smartrecruiters": 328,
-    "rippling": 212,
+    "workday": 2047,
+    "smartrecruiters": 329,
+    "rippling": 218,
     "workable": 276,
     "oracle": 165,
     "amazon": 1,
     "breezy": 23,
     "eightfold": 1
   },
-  "quarantined": 456,
-  "rotated_out_this_run": 1347,
-  "fetched_ok": 3207,
-  "fetch_errors": 764,
+  "quarantined": 469,
+  "rotated_out_this_run": 1315,
+  "fetched_ok": 3166,
+  "fetch_errors": 847,
   "errors_by_source": {
-    "workday": 683,
-    "greenhouse": 64,
-    "ashby": 7,
-    "workable": 8,
-    "oracle": 2
+    "workday": 729,
+    "greenhouse": 109,
+    "lever": 1,
+    "ashby": 1,
+    "workable": 7
   },
   "turned_away_by_source": {
-    "workday": 683
+    "workday": 729
   },
-  "fetch_success_rate": 0.808,
-  "fetch_success_rate_registry": 0.724,
-  "snapshots_complete": 3142,
+  "fetch_success_rate": 0.789,
+  "fetch_success_rate_registry": 0.706,
+  "snapshots_complete": 3101,
   "snapshots_partial": 65,
   "partial_by_reason": {
     "result-cap": 65
   },
   "degraded_fetches": 0,
-  "roles_matched": 564,
-  "dropped_stale_unstated": 6783,
+  "roles_matched": 567,
+  "dropped_stale_unstated": 6694,
   "dropped_other_class": 0,
   "roles_cycle_inferred": 440,
   "roles_by_tier": {
@@ -94,9 +94,9 @@
   "new_this_run": 0,
   "open_total": 594,
   "detection_latency": {
-    "median_minutes": 237.2,
+    "median_minutes": 231.4,
     "p95_minutes": 1536.7,
-    "sample_size": 35,
+    "sample_size": 32,
     "window_days": 7,
     "basis": "roles published in the window with an exact source timestamp"
   },
@@ -104,15 +104,15 @@
     "median_days": 34.5,
     "sample_size": 70
   },
-  "workday_shard": 2,
+  "workday_shard": 0,
   "workday_shards": 3,
   "screening": {
-    "screen_fetched": 1,
+    "screen_fetched": 3,
     "screen_deferred": 0,
-    "screen_rejected": 2495,
-    "screen_kept": 210,
+    "screen_rejected": 2496,
+    "screen_kept": 207,
     "screen_failed": 0,
     "final_rejected": 25
   },
-  "rendered_at": "2026-12-25T09:44:08Z"
+  "rendered_at": "2026-12-25T17:07:05Z"
 }
