@@ -8,7 +8,7 @@
 
 ### 594 open roles (513 listed below) · 47 new this week
 
-5,427 employers tracked · data as of Dec 25, 2026 at 17:07 UTC
+5,427 employers tracked · data as of Dec 25, 2026 at 22:13 UTC
 
 [New Grad: 172](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 97](#section-level) · [Entry level (posting): 144](#section-text) · [Hardware: 169](#section-hardware)
 
@@ -68,8 +68,8 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 |---|---|---|---|---|---|
 | Amazon ✓ | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) 🆕 | [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | Seattle, Washington, USA | Early Career · Class of 2027 | Dec 24, 2026 |
 | Databricks ✓ | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🆕 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | New York City +3 more | PhD New Grad · Class of 2027 | Dec 23, 2026 |
-| Capstone Investment Advisors | 2027 - Software Engineer, Digital Transforma​tion 🆕 | [Apply](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002) | New York, New York | 2027 in title · Class of 2027 · asks 2+ yrs | Dec 23, 2026 |
-| Datalab USA | Production Programmer - Entry Level SQL Developer 122326 🛂 🆕 | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28) | Germantown, MD | Entry Level | Dec 23, 2026 |
+| Capstone Investment Advisors | 2027 - Software Engineer, Digital Transforma​tion | [Apply](https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002) | New York, New York | 2027 in title · Class of 2027 · asks 2+ yrs | Dec 23, 2026 |
+| Datalab USA | Production Programmer - Entry Level SQL Developer 122326 🛂 | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28) | Germantown, MD | Entry Level | Dec 23, 2026 |
 | Amazon ✓ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) | Seattle, Washington, USA | Early Career · Class of 2027 | Dec 22, 2026 |
 | Shield AI | Engineer I, Software Test and Automation - New Grad - 6218 | [Apply](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | San Diego, CA, US | New Grad · Class of 2027 | Dec 22, 2026 |
 | Tapestry ✓ | 2027 AI PhD Resident, Research Scientist 🎓PhD | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994309002) | Mountain View, CA (HQ) | 2027 in title · Class of 2027 | Dec 22, 2026 |
@@ -708,7 +708,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,166 of 5,797 registered boards returned successfully across 12 ATS platforms (78% of boards attempted, 70% of the full registry) · completed in 1207.1s · 65 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,134 of 5,797 registered boards returned successfully across 12 ATS platforms (73% of boards attempted, 71% of the full registry) · completed in 1153.4s · 65 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

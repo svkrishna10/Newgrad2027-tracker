@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T17:07:05Z",
- "fetched_at": "2026-12-25T17:07:05Z",
- "duration_seconds": 1207.1,
+ "generated_at": "2026-12-25T22:13:19Z",
+ "fetched_at": "2026-12-25T22:13:19Z",
+ "duration_seconds": 1153.4,
  "companies_total": 5797,
  "companies_by_source": {
   "greenhouse": 1270,
@@ -17,29 +17,32 @@
   "breezy": 23,
   "eightfold": 1
  },
- "quarantined": 469,
- "rotated_out_this_run": 1315,
- "fetched_ok": 3166,
- "fetch_errors": 847,
+ "quarantined": 111,
+ "rotated_out_this_run": 1415,
+ "fetched_ok": 3134,
+ "fetch_errors": 1137,
  "errors_by_source": {
-  "workday": 729,
-  "greenhouse": 109,
-  "lever": 1,
-  "ashby": 1,
-  "workable": 7
+  "greenhouse": 214,
+  "recruitee": 2,
+  "workday": 629,
+  "rippling": 8,
+  "ashby": 88,
+  "lever": 50,
+  "workable": 144,
+  "oracle": 2
  },
  "turned_away_by_source": {
-  "workday": 729
+  "workday": 629
  },
- "fetch_success_rate": 0.789,
- "fetch_success_rate_registry": 0.706,
- "snapshots_complete": 3101,
+ "fetch_success_rate": 0.734,
+ "fetch_success_rate_registry": 0.715,
+ "snapshots_complete": 3069,
  "snapshots_partial": 65,
  "partial_by_reason": {
   "result-cap": 65
  },
  "degraded_fetches": 0,
- "roles_matched": 567,
+ "roles_matched": 552,
  "dropped_stale_unstated": 6694,
  "dropped_other_class": 0,
  "roles_cycle_inferred": 440,
@@ -88,15 +91,15 @@
   "no-sponsorship": 60
  },
  "posted_date_coverage": 0.993,
- "enriched_this_run": 159,
- "enrichment_detail_fetches": 11,
+ "enriched_this_run": 158,
+ "enrichment_detail_fetches": 10,
  "purged_this_run": 0,
  "new_this_run": 0,
  "open_total": 594,
  "detection_latency": {
-  "median_minutes": 231.4,
+  "median_minutes": 198.7,
   "p95_minutes": 1536.7,
-  "sample_size": 32,
+  "sample_size": 25,
   "window_days": 7,
   "basis": "roles published in the window with an exact source timestamp"
  },
@@ -104,15 +107,15 @@
   "median_days": 34.5,
   "sample_size": 70
  },
- "workday_shard": 0,
+ "workday_shard": 1,
  "workday_shards": 3,
  "screening": {
-  "screen_fetched": 3,
+  "screen_fetched": 1,
   "screen_deferred": 0,
-  "screen_rejected": 2496,
-  "screen_kept": 207,
+  "screen_rejected": 2424,
+  "screen_kept": 208,
   "screen_failed": 0,
-  "final_rejected": 25
+  "final_rejected": 24
  },
- "rendered_at": "2026-12-25T17:07:05Z"
+ "rendered_at": "2026-12-25T22:13:19Z"
 }
