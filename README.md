@@ -8,7 +8,7 @@
 
 ### 595 open roles (514 listed below) · 36 new this week
 
-5,461 employers tracked · data as of Dec 26, 2026 at 19:58 UTC
+5,461 employers tracked · data as of Dec 26, 2026 at 23:47 UTC
 
 [New Grad: 175](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 97](#section-level) · [Entry level (posting): 143](#section-text) · [Hardware: 168](#section-hardware)
 
@@ -66,7 +66,7 @@ _The employer's own title says new grad, new college grad (NCG), university/coll
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
-| Amazon ✓ | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) 🆕 | [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | Seattle, Washington, USA | Early Career · Class of 2027 | Dec 24, 2026 |
+| Amazon ✓ | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | Seattle, Washington, USA | Early Career · Class of 2027 | Dec 24, 2026 |
 | PlanetiQ | Entry-Level Full-Stack Software Engineer 🆕 | [Apply](https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer) | Golden, CO | Entry-Level | Dec 23, 2026 |
 | PlanetiQ | Entry-Level Embedded Software Engineer 🆕 | [Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer) | Golden, CO | Entry-Level | Dec 23, 2026 |
 | Databricks ✓ | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | New York City +3 more | PhD New Grad · Class of 2027 | Dec 23, 2026 |
@@ -709,7 +709,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,185 of 5,843 registered boards returned successfully across 12 ATS platforms (80% of boards attempted, 71% of the full registry) · completed in 1131.5s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,124 of 5,843 registered boards returned successfully across 12 ATS platforms (77% of boards attempted, 69% of the full registry) · completed in 1035.5s · 59 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
