@@ -5,15 +5,15 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-26T15:56:49Z</updated>
+  <updated>2026-12-26T19:58:49Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
   <entry>
-    <id>urn:newgrad-engine:breezy:planetiq:b6db8f4ee7dd</id>
-    <title>PlanetiQ: Entry-Level Embedded Software Engineer</title>
-    <link href="https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer"/>
-    <updated>2026-12-26T15:56:49Z</updated>
+    <id>urn:newgrad-engine:greenhouse:imanage:4551677009</id>
+    <title>iManage: Applied AI Engineer (2026 or 2027 Grad)</title>
+    <link href="https://job-boards.greenhouse.io/imanage/jobs/4551677009"/>
+    <updated>2026-12-26T19:58:49Z</updated>
     <category term="New Grad"/>
-    <summary>Entry-Level · Embedded &amp; Firmware · Golden, CO · $80,000 – $140,000 / year</summary>
+    <summary>2027 Grad · Class of 2026/2027 · asks 0 yrs · ML/AI &amp; Research · Chicago, United States · Python, PyTorch, LLMs, Git · H-1B track record: ~17 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:breezy:planetiq:5df2cc644ea5</id>
@@ -22,6 +22,14 @@
     <updated>2026-12-26T15:56:49Z</updated>
     <category term="New Grad"/>
     <summary>Entry-Level · Software · Golden, CO · $70,000 – $130,000 / year</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:breezy:planetiq:b6db8f4ee7dd</id>
+    <title>PlanetiQ: Entry-Level Embedded Software Engineer</title>
+    <link href="https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer"/>
+    <updated>2026-12-26T15:56:49Z</updated>
+    <category term="New Grad"/>
+    <summary>Entry-Level · Embedded &amp; Firmware · Golden, CO · $80,000 – $140,000 / year</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:amazon:amazon:10637561</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-15T21:31:35Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Software · San Diego, CA · C++, TypeScript, React, GraphQL, Linux · sponsorship: citizens-only · H-1B track record: ~3.2k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:accenturefederalservices:4711282006</id>
-    <title>Accenture: Appian Developer 🇺🇸</title>
-    <link href="https://boards.greenhouse.io/accenturefederalservices/jobs/4711282006?gh_jid=4711282006"/>
-    <updated>2026-12-15T18:10:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · Washington, DC · SQL · sponsorship: citizens-only · H-1B track record: ~3.2k approvals (FY2022–2023)</summary>
   </entry>
 </feed>

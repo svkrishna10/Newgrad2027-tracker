@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T15:56:49Z",
- "data_as_of": "2026-12-26T15:56:49Z",
- "rendered_at": "2026-12-26T15:56:49Z",
+ "generated_at": "2026-12-26T19:58:49Z",
+ "data_as_of": "2026-12-26T19:58:49Z",
+ "rendered_at": "2026-12-26T19:58:49Z",
  "cycle": "New Grad 2027",
  "source": "https://github.com/svkrishna10/Newgrad2027-tracker",
  "companies": [
@@ -918,6 +918,25 @@
    }
   },
   {
+   "company": "iManage",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-15",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-15",
+   "days_until": -11,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/imanage/jobs/4551677009",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-15"
+   }
+  },
+  {
    "company": "Tapestry",
    "last_cycle_posted": "",
    "posted_on": "2026-12-21",
@@ -1165,5 +1184,5 @@
    }
   }
  ],
- "count": 61
+ "count": 62
 }
