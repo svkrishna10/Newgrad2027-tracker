@@ -1,12 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "breezy:planetiq:b6db8f4ee7dd",
-      "breezy:planetiq:5df2cc644ea5"
-    ],
-    "telegram": [
-      "breezy:planetiq:b6db8f4ee7dd",
-      "breezy:planetiq:5df2cc644ea5"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
