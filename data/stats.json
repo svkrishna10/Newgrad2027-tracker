@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T10:19:32Z",
-  "fetched_at": "2026-12-27T10:19:32Z",
-  "duration_seconds": 1194.8,
-  "companies_total": 5843,
+  "generated_at": "2026-12-27T17:12:08Z",
+  "fetched_at": "2026-12-27T17:12:08Z",
+  "duration_seconds": 1180.4,
+  "companies_total": 5851,
   "companies_by_source": {
-    "greenhouse": 1275,
+    "greenhouse": 1276,
     "lever": 466,
     "ashby": 992,
-    "recruitee": 10,
-    "workday": 2075,
+    "recruitee": 11,
+    "workday": 2081,
     "smartrecruiters": 329,
     "rippling": 222,
     "workable": 276,
@@ -17,28 +17,27 @@
     "breezy": 25,
     "eightfold": 1
   },
-  "quarantined": 479,
-  "rotated_out_this_run": 1381,
-  "fetched_ok": 3236,
-  "fetch_errors": 747,
+  "quarantined": 481,
+  "rotated_out_this_run": 1337,
+  "fetched_ok": 3232,
+  "fetch_errors": 801,
   "errors_by_source": {
-    "workday": 692,
-    "ashby": 2,
-    "greenhouse": 53
+    "workday": 742,
+    "greenhouse": 59
   },
   "turned_away_by_source": {
-    "workday": 692
+    "workday": 742
   },
-  "fetch_success_rate": 0.812,
-  "fetch_success_rate_registry": 0.725,
-  "snapshots_complete": 3169,
+  "fetch_success_rate": 0.801,
+  "fetch_success_rate_registry": 0.716,
+  "snapshots_complete": 3165,
   "snapshots_partial": 67,
   "partial_by_reason": {
     "result-cap": 67
   },
   "degraded_fetches": 0,
-  "roles_matched": 548,
-  "dropped_stale_unstated": 6839,
+  "roles_matched": 564,
+  "dropped_stale_unstated": 6859,
   "dropped_other_class": 0,
   "roles_cycle_inferred": 440,
   "roles_by_tier": {
@@ -102,15 +101,15 @@
     "median_days": 35,
     "sample_size": 71
   },
-  "workday_shard": 2,
+  "workday_shard": 0,
   "workday_shards": 3,
   "screening": {
-    "screen_fetched": 1,
+    "screen_fetched": 4,
     "screen_deferred": 0,
-    "screen_rejected": 2468,
-    "screen_kept": 195,
+    "screen_rejected": 2474,
+    "screen_kept": 209,
     "screen_failed": 0,
     "final_rejected": 25
   },
-  "rendered_at": "2026-12-27T10:19:33Z"
+  "rendered_at": "2026-12-27T17:12:09Z"
 }
