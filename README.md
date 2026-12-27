@@ -8,7 +8,7 @@
 
 ### 595 open roles (514 listed below) · 37 new this week
 
-5,468 employers tracked · data as of Dec 27, 2026 at 17:12 UTC
+5,468 employers tracked · data as of Dec 27, 2026 at 21:40 UTC
 
 [New Grad: 175](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 97](#section-level) · [Entry level (posting): 143](#section-text) · [Hardware: 168](#section-hardware)
 
@@ -709,7 +709,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,232 of 5,851 registered boards returned successfully across 12 ATS platforms (80% of boards attempted, 71% of the full registry) · completed in 1180.4s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,223 of 5,851 registered boards returned successfully across 12 ATS platforms (81% of boards attempted, 73% of the full registry) · completed in 1193.8s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
