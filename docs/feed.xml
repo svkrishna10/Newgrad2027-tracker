@@ -5,8 +5,16 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-26T23:47:10Z</updated>
+  <updated>2026-12-27T03:05:25Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:smartrecruiters:Dominos:744000169020283</id>
+    <title>Domino's: Research Scientist</title>
+    <link href="https://jobs.smartrecruiters.com/Dominos/744000169020283"/>
+    <updated>2026-12-27T03:05:25Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Ann Arbor, MI, United States</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:imanage:4551677009</id>
     <title>iManage: Applied AI Engineer (2026 or 2027 Grad)</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-16T09:05:06Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Redmond, WA · Python, C++, C#, MATLAB</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:accenturefederalservices:4714235006</id>
-    <title>Accenture: Software Engineer 🇺🇸</title>
-    <link href="https://boards.greenhouse.io/accenturefederalservices/jobs/4714235006?gh_jid=4714235006"/>
-    <updated>2026-12-15T21:31:35Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Software · San Diego, CA · C++, TypeScript, React, GraphQL, Linux · sponsorship: citizens-only · H-1B track record: ~3.2k approvals (FY2022–2023)</summary>
   </entry>
 </feed>

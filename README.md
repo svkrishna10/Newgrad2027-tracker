@@ -6,9 +6,9 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 595 open roles (514 listed below) · 36 new this week
+### 595 open roles (514 listed below) · 37 new this week
 
-5,461 employers tracked · data as of Dec 26, 2026 at 23:47 UTC
+5,461 employers tracked · data as of Dec 27, 2026 at 03:05 UTC
 
 [New Grad: 175](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 97](#section-level) · [Entry level (posting): 143](#section-text) · [Hardware: 168](#section-hardware)
 
@@ -358,6 +358,7 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
+| Domino's | Research Scientist 🆕 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000169020283) | Ann Arbor, MI, United States | Posting asks 1+ yr | Dec 27, 2026 |
 | SpaceX | Machine Learning Engineer, Ads | [Apply](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002) | Palo Alto, CA | Posting asks 1+ yr | Dec 22, 2026 |
 | Clera 🆁 | AI Researcher / Engineer | [Apply](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Remote (United States) | Posting: "no experience required" | Dec 22, 2026 |
 | January | Software Engineer | [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | New York City | Posting asks 1+ yr | Dec 22, 2026 |
@@ -478,7 +479,6 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | Handshake | Forward Deployed Engineer, Enterprise AI | [Apply](https://jobs.ashbyhq.com/handshake/c91b7ebf-2c69-4d91-809d-a30ea0b9dc18) | San Francisco, CA | Posting asks 1+ yr | Sep 02, 2026 |
 | Mach Industries | Flight Software Engineer 🛂 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4385531009) | Huntington Beach +2 more | Posting: "new grad" | Sep 01, 2026 |
 | Zoox ✓ | Embedded Software Engineer | [Apply](https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40) | Foster City, CA | Posting asks 1+ yr | Aug 31, 2026 |
-| HP IQ | Software Engineer, Tooling and Development Infrastruc​ture | [Apply](https://job-boards.greenhouse.io/hpiq/jobs/6173700004) | San Francisco, CA | Posting asks 1+ yr | Aug 28, 2026 |
 
 <a id="section-hardware"></a>
 
@@ -709,7 +709,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,124 of 5,843 registered boards returned successfully across 12 ATS platforms (77% of boards attempted, 69% of the full registry) · completed in 1035.5s · 59 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,176 of 5,843 registered boards returned successfully across 12 ATS platforms (81% of boards attempted, 72% of the full registry) · completed in 1168.5s · 67 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
