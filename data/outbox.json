@@ -1,14 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "ashby:meow:d877b189-6f43-4e4e-ac89-54936b57dac8",
-      "ashby:meow:277055dc-d55f-4afd-93df-ac2b659fcec8",
-      "greenhouse:verkada:5328023007"
-    ],
-    "telegram": [
-      "ashby:meow:d877b189-6f43-4e4e-ac89-54936b57dac8",
-      "ashby:meow:277055dc-d55f-4afd-93df-ac2b659fcec8",
-      "greenhouse:verkada:5328023007"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
