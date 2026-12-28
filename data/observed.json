@@ -531,10 +531,11 @@
     "New Grad 2026": {
      "first_posted": "2026-09-17",
      "role_ids": [
+      "ashby:meow:277055dc-d55f-4afd-93df-ac2b659fcec8",
       "ashby:meow:56e3b840-11a0-4e98-baca-44e8e26b5218",
       "ashby:meow:9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
      ],
-     "count": 2
+     "count": 3
     }
    }
   },
@@ -996,5 +997,5 @@
    }
   }
  },
- "updated_at": "2026-12-28T09:00:51Z"
+ "updated_at": "2026-12-28T20:15:34Z"
 }
