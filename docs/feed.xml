@@ -5,15 +5,87 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-29T11:03:05Z</updated>
+  <updated>2026-12-29T19:01:12Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:workable:altrenai:CCC6CDEF45</id>
+    <title>ALTREN AI: Associate AI Regulatory Compliance</title>
+    <link href="https://apply.workable.com/altrenai/j/CCC6CDEF45/"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate AI · asks 2+ yrs · ML/AI &amp; Research · New York, New York, United States; Santa Monica, California, United States</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:eofe.fa.us2.oraclecloud.com:84983</id>
+    <title>BNY: Associate, Full-Stack Engineer</title>
+    <link href="https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · Software · New York, NY, United States · Java, C#, JavaScript, Node.js, Angular</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:ashby:newtson:831eded6-d4f6-4e18-ae3c-d98cc0ca28d6</id>
+    <title>Newtson Industries: Founding Software Engineer</title>
+    <link href="https://jobs.ashbyhq.com/newtson/831eded6-d4f6-4e18-ae3c-d98cc0ca28d6"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "early-career engineers" · Software · San Francisco, CA · Python, C++, Rust, TypeScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:recruitee:transperfect:2874945</id>
+    <title>TransPerfect: Junior Frontend Engineer (Only Open in Myrtle Beach)</title>
+    <link href="https://transperfect.com/o/junior-frontend-engineer-only-open-in-myrtle-beach-1"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · Software · Myrtle Beach, South Carolina, United States (Hybrid) · TypeScript, React, Next.js, HTML/CSS, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:mthreerecruitingportal:4739114006</id>
+    <title>mthree: Junior Developer 🛂</title>
+    <link href="https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739114006"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · Software · Chicago, Illinois, United States · Java, SQL · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:relativity:8999086002</id>
+    <title>Relativity Space: Avionics Test Engineer I</title>
+    <link href="https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · Hardware &amp; Silicon · Long Beach, California, United States · Python, MATLAB</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:rocketlab:8241866003</id>
+    <title>Rocket Lab: Electrical Engineer I 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/rocketlab/jobs/8241866003"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · Hardware &amp; Silicon · Phoenix, AZ · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:8996194002</id>
+    <title>SpaceX: Design Verification Engineer (Silicon Engineering)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/8996194002?gh_jid=8996194002"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Redmond, WA · Python, MATLAB, Verilog</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:9001199002</id>
+    <title>SpaceX: RFIC Engineer (Starshield Silicon)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/9001199002?gh_jid=9001199002"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · $20k/yr</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:9000974002</id>
     <title>SpaceX: DFT Engineer (Silicon Engineering)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/9000974002?gh_jid=9000974002"/>
+    <link href="https://boards.greenhouse.io/spacex/jobs/9000996002?gh_jid=9000996002"/>
     <updated>2026-12-29T11:03:05Z</updated>
     <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Austin, TX · Python, Bash, Verilog</summary>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Palo Alto, CA · Python, Bash, Verilog</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:meow:277055dc-d55f-4afd-93df-ac2b659fcec8</id>
@@ -734,77 +806,5 @@
     <updated>2026-12-16T19:43:31Z</updated>
     <category term="From posting"/>
     <summary>Posting: "no experience required" · Hardware &amp; Silicon · 319 N Bernardo Ave, Mountain View, CA 94043 · 120,000–145,000 USD/yr · Python, C++</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:lever:txse:5853e3e9-24d2-4c36-b23f-d527fa911a21</id>
-    <title>TXSE: Core Exchange Developer</title>
-    <link href="https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "recent graduates" · Software · Dallas, TX · Python, Java, C++, Kotlin, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:ehzq.fa.us2.oraclecloud.com:116544</id>
-    <title>Grant Thornton: AI Data Engineer Associate 🛂</title>
-    <link href="https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116544"/>
-    <updated>2026-12-17T07:17:09Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · ML/AI &amp; Research · Edison, NJ, United States; Atlanta, GA, United States; Chicago, IL, United States; Baltimore, MD, United States; Minneapolis, MN, United States; New York, NY, United States; Charlotte, NC, United States; Austin, TX, United States; Dallas, TX, United States; Houston, TX, United States; Milwaukee, WI, United States; Boston, MA, United States; Philadelphia, PA, United States; Arlington, VA, United States · Python, SQL, LLMs, Git, Databricks · sponsorship: no-sponsorship · status: closed · H-1B track record: ~118 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2441628</id>
-    <title>Cummins: Electronic Systems Engineer - Software</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "early career professional" · Infra &amp; Cloud · Columbus, IN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:shield:278bdf33-85f0-49ab-a448-567e7e362ca2</id>
-    <title>Shield AI: Electrical Engineer I, Integration &amp; Test - New Grad (R5136) 🇺🇸</title>
-    <link href="https://jobs.ashbyhq.com/shield/278bdf33-85f0-49ab-a448-567e7e362ca2"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="New Grad"/>
-    <summary>New Grad · Hardware &amp; Silicon · Seattle, WA, US · $35 – $75 per hour · Python · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:ashby:shield:bc09cfab-c16d-4996-9a75-f61a509f077a</id>
-    <title>Shield AI: Junior 3D Graphics Software Engineer - KS</title>
-    <link href="https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="Entry level"/>
-    <summary>Junior · Software · Overland Park, KS, US · $108,800 – $151,320 · Python, C++, JavaScript, Bash, CUDA</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:impiricus:5511994008</id>
-    <title>Impiricus: Software Engineer</title>
-    <link href="https://job-boards.greenhouse.io/impiricus/jobs/5511994008"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "recent graduate" · Software · Atlanta, GA, New York, NY, or Remote, USA · Python, TypeScript, JavaScript, SQL, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:inversionspace:4764905005</id>
-    <title>Inversion Space: RF Engineer I (Entry-Level) 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/inversionspace/jobs/4764905005"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="New Grad"/>
-    <summary>Entry-Level · asks 1+ yr · Hardware &amp; Silicon · Playa Vista, California, United States · Python, MATLAB · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:roblox:8430269</id>
-    <title>Roblox: [2027] Frontend Software Engineer, Early Career</title>
-    <link href="https://careers.roblox.com/jobs/8430269?gh_jid=8430269"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Software · San Mateo, CA, United States · React · H-1B track record: ~186 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:roblox:8431693</id>
-    <title>Roblox: [2027] Security Software Engineer, Early Career</title>
-    <link href="https://careers.roblox.com/jobs/8431693?gh_jid=8431693"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Security · San Mateo, CA, United States · Python, Rust · H-1B track record: ~186 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
