@@ -5,8 +5,16 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-29T03:11:11Z</updated>
+  <updated>2026-12-29T11:03:05Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:9000974002</id>
+    <title>SpaceX: DFT Engineer (Silicon Engineering)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/9000974002?gh_jid=9000974002"/>
+    <updated>2026-12-29T11:03:05Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Austin, TX · Python, Bash, Verilog</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:meow:277055dc-d55f-4afd-93df-ac2b659fcec8</id>
     <title>Meow: Software Engineer - December 2026 Graduates 🛂</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-16T09:05:06Z</updated>
     <category term="New Grad"/>
     <summary>Early Career · Class of 2027 · Security · San Mateo, CA, United States · Python, Rust · H-1B track record: ~186 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:roblox:8435831</id>
-    <title>Roblox: [2027] Engine Software Engineer, Early Career</title>
-    <link href="https://careers.roblox.com/jobs/8435831?gh_jid=8435831"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · Software · San Mateo, CA, United States · C++, C#, Rust, TypeScript · H-1B track record: ~186 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

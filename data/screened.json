@@ -16899,7 +16899,7 @@
 "clearance": "TS/SCI + Poly",
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-28",
+"seen": "2026-12-29",
 "v": 1,
 "yoe_general": [
 8.0
@@ -20216,7 +20216,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-21",
+"seen": "2026-12-29",
 "v": 1,
 "yoe_general": [
 2.0
@@ -20244,6 +20244,42 @@
 "v": 1,
 "yoe_general": [
 1.0
+],
+"yoe_specific": []
+},
+"greenhouse:spacex:9000399002": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-29",
+"v": 1,
+"yoe_general": [
+2.0
+],
+"yoe_specific": []
+},
+"greenhouse:spacex:9000974002": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-29",
+"v": 1,
+"yoe_general": [
+1.0
+],
+"yoe_specific": []
+},
+"greenhouse:spacex:9001002002": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "",
+"seen": "2026-12-29",
+"v": 1,
+"yoe_general": [
+2.0
 ],
 "yoe_specific": []
 },
@@ -21165,7 +21201,7 @@
 "clearance": "Top Secret",
 "degree": "BS/MS",
 "ng_text": "",
-"seen": "2026-12-21",
+"seen": "2026-12-29",
 "v": 1,
 "yoe_general": [
 2.0
