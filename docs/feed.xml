@@ -5,8 +5,24 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-28T20:15:34Z</updated>
+  <updated>2026-12-29T03:11:11Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:ashby:meow:277055dc-d55f-4afd-93df-ac2b659fcec8</id>
+    <title>Meow: Software Engineer - December 2026 Graduates 🛂</title>
+    <link href="https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8"/>
+    <updated>2026-12-28T20:15:34Z</updated>
+    <category term="New Grad"/>
+    <summary>2026 Graduates · Class of 2026 · Software · New York City · Python, TypeScript, React, PostgreSQL · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:ashby:meow:d877b189-6f43-4e4e-ac89-54936b57dac8</id>
+    <title>Meow: Software Engineer 🛂</title>
+    <link href="https://jobs.ashbyhq.com/meow/d877b189-6f43-4e4e-ac89-54936b57dac8"/>
+    <updated>2026-12-28T20:15:34Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Software · New York City · Python, TypeScript, React, AWS, PostgreSQL · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:verkada:5328023007</id>
     <title>Verkada: Backend Engineer - Intercom</title>
@@ -187,9 +203,9 @@
     <id>urn:newgrad-engine:oracle:ecyq.fa.em2.oraclecloud.com:8319</id>
     <title>DNV: Junior Software Developer</title>
     <link href="https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8319"/>
-    <updated>2026-12-22T17:48:08Z</updated>
+    <updated>2026-12-29T03:11:11Z</updated>
     <category term="Entry level"/>
-    <summary>Junior · Software · Corvallis, OR, United States · C#, TypeScript, JavaScript, React, Angular</summary>
+    <summary>Junior · Software · Corvallis, OR, United States · C#, TypeScript, JavaScript, React, Angular · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:workable:trexquant:974C6CE712</id>
@@ -259,17 +275,17 @@
     <id>urn:newgrad-engine:ashby:meow:4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c</id>
     <title>Meow: Software Engineer 🛂</title>
     <link href="https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c"/>
-    <updated>2026-12-21T21:56:11Z</updated>
+    <updated>2026-12-29T03:11:11Z</updated>
     <category term="From posting"/>
-    <summary>2 openings · Posting asks 1+ yr · Software · New York City · Python, TypeScript, React, AWS, PostgreSQL · sponsorship: no-sponsorship</summary>
+    <summary>Posting asks 1+ yr · Software · New York City · Python, TypeScript, React, AWS, PostgreSQL · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:meow:9e4b85dc-904e-4051-a2e0-83c1ede1fd8f</id>
     <title>Meow: Software Engineer - December 2026 Graduates 🛂</title>
     <link href="https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"/>
-    <updated>2026-12-21T21:56:11Z</updated>
+    <updated>2026-12-29T03:11:11Z</updated>
     <category term="New Grad"/>
-    <summary>2 openings · 2026 Graduates · Class of 2026 · Software · New York City · Python, TypeScript, React, PostgreSQL · sponsorship: no-sponsorship</summary>
+    <summary>2026 Graduates · Class of 2026 · Software · New York City · Python, TypeScript, React, PostgreSQL · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:tutor-intelligence:ce897be6-e6e5-417f-990f-1021f2e534e1</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-16T09:05:06Z</updated>
     <category term="New Grad"/>
     <summary>Early Career · Class of 2027 · Software · San Mateo, CA, United States · C++, C#, Rust, TypeScript · H-1B track record: ~186 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:roblox:8486186</id>
-    <title>Roblox: [2027] Machine Learning Engineer, Early Career</title>
-    <link href="https://careers.roblox.com/jobs/8486186?gh_jid=8486186"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="New Grad"/>
-    <summary>Early Career · Class of 2027 · ML/AI &amp; Research · San Mateo, CA, United States · Python, Java, C++, LLMs, Computer Vision · H-1B track record: ~186 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8975383002</id>
-    <title>SpaceX: Hardware Test Engineer (Starlink)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002"/>
-    <updated>2026-12-16T09:05:06Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Redmond, WA · Python, C++, MATLAB</summary>
   </entry>
 </feed>
