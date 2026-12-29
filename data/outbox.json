@@ -1,10 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "greenhouse:spacex:9000974002"
-    ],
-    "telegram": [
-      "greenhouse:spacex:9000974002"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
