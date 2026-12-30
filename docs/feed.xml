@@ -5,8 +5,40 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-30T15:18:44Z</updated>
+  <updated>2026-12-30T21:30:37Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:amazon:amazon:10595517</id>
+    <title>Amazon: Software Development Engineer I</title>
+    <link href="https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i"/>
+    <updated>2026-12-30T21:30:37Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 1+ yr · Software · Seattle, Washington, USA · Java, JavaScript, Swift, Kotlin, AWS · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:rippling:loop:a093ba53-8fd1-4b30-b44b-624e3c285e16</id>
+    <title>Loop: 2027 New Grad | AI Software Engineer (Chicago)</title>
+    <link href="https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16"/>
+    <updated>2026-12-30T21:30:37Z</updated>
+    <category term="New Grad"/>
+    <summary>New Grad · Class of 2027 · ML/AI &amp; Research · Chicago, IL</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:rippling:loop:533fb89e-0bd4-46d9-aaed-63c0391a9ee2</id>
+    <title>Loop: 2027 New Grad | AI Software Engineer (NY)</title>
+    <link href="https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2"/>
+    <updated>2026-12-30T21:30:37Z</updated>
+    <category term="New Grad"/>
+    <summary>New Grad · Class of 2027 · ML/AI &amp; Research · New York, NY</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:rippling:loop:c1fe1348-1e2e-4678-85d9-8d4c6bca498c</id>
+    <title>Loop: 2027 New Grad | AI Software Engineer (SF)</title>
+    <link href="https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c"/>
+    <updated>2026-12-30T21:30:37Z</updated>
+    <category term="New Grad"/>
+    <summary>New Grad · Class of 2027 · ML/AI &amp; Research · San Francisco, CA</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:newtson:831eded6-d4f6-4e18-ae3c-d98cc0ca28d6</id>
     <title>Newtson Industries: Founding Software Engineer</title>
@@ -21,7 +53,7 @@
     <link href="https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739114006"/>
     <updated>2026-12-29T19:01:12Z</updated>
     <category term="Entry level"/>
-    <summary>Junior · Software · Chicago, Illinois, United States · Java, SQL · sponsorship: no-sponsorship</summary>
+    <summary>2 openings · Junior · Software · Chicago, Illinois, United States · Java, SQL · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:relativity:8999086002</id>
@@ -59,9 +91,9 @@
     <id>urn:newgrad-engine:oracle:eofe.fa.us2.oraclecloud.com:84983</id>
     <title>BNY: Associate, Full-Stack Engineer</title>
     <link href="https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983"/>
-    <updated>2026-12-29T19:01:12Z</updated>
+    <updated>2026-12-30T21:30:37Z</updated>
     <category term="From posting"/>
-    <summary>Posting: "no experience required" · Software · New York, NY, United States · Java, C#, JavaScript, Node.js, Angular</summary>
+    <summary>Posting: "no experience required" · Software · New York, NY, United States · Java, C#, JavaScript, Node.js, Angular · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:recruitee:transperfect:2874945</id>
@@ -153,11 +185,11 @@
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:databricks:8975456002</id>
-    <title>Databricks: AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)</title>
+    <title>Databricks: AI FDE (Forward Deployed Engineer) - New Grad (2027)</title>
     <link href="https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"/>
     <updated>2026-12-23T22:24:21Z</updated>
     <category term="New Grad"/>
-    <summary>PhD New Grad · Class of 2027 · ML/AI &amp; Research · New York City, New York; San Francisco, California · Python, LLMs, Databricks · H-1B track record: ~308 approvals (FY2022–2023)</summary>
+    <summary>New Grad · Class of 2027 · ML/AI &amp; Research · New York City, New York; San Francisco, California · Python, LLMs, Databricks · H-1B track record: ~308 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:mthreerecruitingportal:4728037006</id>
@@ -774,37 +806,5 @@
     <updated>2026-12-17T01:20:12Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bay Saint Louis, Mississippi, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:lyft:8986952002</id>
-    <title>Lyft: Data Scientist, Algorithms - Integrity &amp; Identity</title>
-    <link href="https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Data &amp; Analytics · San Francisco, CA · Python · H-1B track record: ~348 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:spacex:8939697002</id>
-    <title>SpaceX: New Graduate Engineer, Aerospace Software (Starfall)</title>
-    <link href="https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="New Grad"/>
-    <summary>New Graduate · Class of 2027 · Software · Hawthorne, CA · C++, Bash, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:zscaler:5283494007</id>
-    <title>Zscaler: Software Development Engineer</title>
-    <link href="https://job-boards.greenhouse.io/zscaler/jobs/5283494007"/>
-    <updated>2026-12-19T02:51:16Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Software · Santa Clara, California, USA · Python, Java, SQL, GCP, Azure · status: closed · H-1B track record: ~162 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:lever:subsense:2d93beb2-7226-4ffc-95e8-c27936a1f10c</id>
-    <title>Subsense: Electrical Engineer, Hardware</title>
-    <link href="https://jobs.lever.co/subsense/2d93beb2-7226-4ffc-95e8-c27936a1f10c"/>
-    <updated>2026-12-16T19:43:31Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Hardware &amp; Silicon · 319 N Bernardo Ave, Mountain View, CA 94043 · 120,000–145,000 USD/yr · Python, C++</summary>
   </entry>
 </feed>

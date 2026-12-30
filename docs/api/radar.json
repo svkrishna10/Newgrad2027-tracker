@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T15:18:44Z",
- "data_as_of": "2026-12-30T15:18:44Z",
- "rendered_at": "2026-12-30T15:18:44Z",
+ "generated_at": "2026-12-30T21:30:37Z",
+ "data_as_of": "2026-12-30T21:30:37Z",
+ "rendered_at": "2026-12-30T21:30:37Z",
  "cycle": "New Grad 2027",
  "source": "https://github.com/svkrishna10/Newgrad2027-tracker",
  "companies": [
@@ -975,6 +975,24 @@
    }
   },
   {
+   "company": "Loop",
+   "last_cycle_posted": "",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "",
+   "days_until": null,
+   "status": "open",
+   "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "note": "",
+   "provenance": {
+    "type": "live-role",
+    "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16"
+   }
+  },
+  {
    "company": "Astera Labs",
    "last_cycle_posted": "2026-06-16",
    "posted_on": "",
@@ -1184,5 +1202,5 @@
    }
   }
  ],
- "count": 62
+ "count": 63
 }

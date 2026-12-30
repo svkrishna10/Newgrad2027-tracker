@@ -1,6 +1,18 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "amazon:amazon:10595517",
+      "rippling:loop:a093ba53-8fd1-4b30-b44b-624e3c285e16",
+      "rippling:loop:533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+      "rippling:loop:c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+      "greenhouse:mthreerecruitingportal:4739248006"
+    ],
+    "telegram": [
+      "amazon:amazon:10595517",
+      "rippling:loop:a093ba53-8fd1-4b30-b44b-624e3c285e16",
+      "rippling:loop:533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+      "rippling:loop:c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+      "greenhouse:mthreerecruitingportal:4739248006"
+    ]
   }
 }
