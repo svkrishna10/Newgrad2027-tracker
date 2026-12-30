@@ -5,24 +5,8 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-29T19:01:12Z</updated>
+  <updated>2026-12-30T00:38:18Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
-  <entry>
-    <id>urn:newgrad-engine:workable:altrenai:CCC6CDEF45</id>
-    <title>ALTREN AI: Associate AI Regulatory Compliance</title>
-    <link href="https://apply.workable.com/altrenai/j/CCC6CDEF45/"/>
-    <updated>2026-12-29T19:01:12Z</updated>
-    <category term="Entry level"/>
-    <summary>Associate AI · asks 2+ yrs · ML/AI &amp; Research · New York, New York, United States; Santa Monica, California, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:eofe.fa.us2.oraclecloud.com:84983</id>
-    <title>BNY: Associate, Full-Stack Engineer</title>
-    <link href="https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983"/>
-    <updated>2026-12-29T19:01:12Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Software · New York, NY, United States · Java, C#, JavaScript, Node.js, Angular</summary>
-  </entry>
   <entry>
     <id>urn:newgrad-engine:ashby:newtson:831eded6-d4f6-4e18-ae3c-d98cc0ca28d6</id>
     <title>Newtson Industries: Founding Software Engineer</title>
@@ -30,14 +14,6 @@
     <updated>2026-12-29T19:01:12Z</updated>
     <category term="From posting"/>
     <summary>Posting: "early-career engineers" · Software · San Francisco, CA · Python, C++, Rust, TypeScript, SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:recruitee:transperfect:2874945</id>
-    <title>TransPerfect: Junior Frontend Engineer (Only Open in Myrtle Beach)</title>
-    <link href="https://transperfect.com/o/junior-frontend-engineer-only-open-in-myrtle-beach-1"/>
-    <updated>2026-12-29T19:01:12Z</updated>
-    <category term="Entry level"/>
-    <summary>Junior · Software · Myrtle Beach, South Carolina, United States (Hybrid) · TypeScript, React, Next.js, HTML/CSS, Git</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:mthreerecruitingportal:4739114006</id>
@@ -61,7 +37,7 @@
     <link href="https://job-boards.greenhouse.io/rocketlab/jobs/8241866003"/>
     <updated>2026-12-29T19:01:12Z</updated>
     <category term="Entry level"/>
-    <summary>Engineer I · Hardware &amp; Silicon · Phoenix, AZ · sponsorship: citizens-only</summary>
+    <summary>Engineer I · Hardware &amp; Silicon · Tempe, AZ · sponsorship: citizens-only</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:8996194002</id>
@@ -78,6 +54,30 @@
     <updated>2026-12-29T19:01:12Z</updated>
     <category term="From posting"/>
     <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · $20k/yr</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:eofe.fa.us2.oraclecloud.com:84983</id>
+    <title>BNY: Associate, Full-Stack Engineer</title>
+    <link href="https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "no experience required" · Software · New York, NY, United States · Java, C#, JavaScript, Node.js, Angular</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:recruitee:transperfect:2874945</id>
+    <title>TransPerfect: Junior Frontend Engineer (Only Open in Myrtle Beach)</title>
+    <link href="https://transperfect.com/o/junior-frontend-engineer-only-open-in-myrtle-beach-1"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Junior · Software · Myrtle Beach, South Carolina, United States (Hybrid) · TypeScript, React, Next.js, HTML/CSS, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:workable:altrenai:CCC6CDEF45</id>
+    <title>ALTREN AI: Associate AI Regulatory Compliance</title>
+    <link href="https://apply.workable.com/altrenai/j/CCC6CDEF45/"/>
+    <updated>2026-12-29T19:01:12Z</updated>
+    <category term="Entry level"/>
+    <summary>Associate AI · asks 2+ yrs · ML/AI &amp; Research · New York, New York, United States; Santa Monica, California, United States</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:spacex:9000974002</id>
@@ -331,9 +331,9 @@
     <id>urn:newgrad-engine:greenhouse:everlaw:4705236006</id>
     <title>Everlaw: Software Engineer I</title>
     <link href="https://job-boards.greenhouse.io/everlaw/jobs/4705236006"/>
-    <updated>2026-12-22T03:11:07Z</updated>
+    <updated>2026-12-30T00:19:42Z</updated>
     <category term="Entry level"/>
-    <summary>Engineer I · Software · Oakland, California, United States · $140k/yr · Python, Java, C++, JavaScript, Linux</summary>
+    <summary>Engineer I · Software · Oakland, California, United States · $140k/yr · Python, Java, C++, JavaScript, Linux · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:katalyst:6303873004</id>
