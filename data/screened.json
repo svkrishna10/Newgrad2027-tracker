@@ -14677,7 +14677,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [
 3.0
@@ -14689,7 +14689,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [
 3.0
@@ -14701,7 +14701,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [
 2.0
@@ -14713,7 +14713,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [
 2.0
@@ -14725,7 +14725,7 @@
 "clearance": null,
 "degree": "BS/MS/PhD",
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -14735,7 +14735,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -14745,7 +14745,7 @@
 "clearance": null,
 "degree": "BS",
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -14755,7 +14755,7 @@
 "clearance": null,
 "degree": "MS/PhD",
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -14765,7 +14765,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -14775,7 +14775,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [
 5.0
@@ -14787,7 +14787,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [
 5.0
@@ -14799,7 +14799,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": [
@@ -14811,7 +14811,7 @@
 "clearance": null,
 "degree": "BS/MS",
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": [
@@ -14847,7 +14847,7 @@
 "clearance": null,
 "degree": "PhD",
 "ng_text": "Recent graduates",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -14869,7 +14869,7 @@
 "clearance": null,
 "degree": null,
 "ng_text": "",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -15473,6 +15473,16 @@
 0.0,
 0.0
 ],
+"yoe_specific": []
+},
+"greenhouse:quberesearchandtechnologies:8642412002": {
+"classes": [],
+"clearance": null,
+"degree": "BS/MS/PhD",
+"ng_text": "",
+"seen": "2026-12-30",
+"v": 1,
+"yoe_general": [],
 "yoe_specific": []
 },
 "greenhouse:quberesearchandtechnologies:8863499002": {
@@ -22682,6 +22692,18 @@
 ],
 "yoe_specific": []
 },
+"greenhouse:twosixtechnologies:6306863004": {
+"classes": [],
+"clearance": "TS/SCI",
+"degree": null,
+"ng_text": "",
+"seen": "2026-12-30",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": [
+5.0
+]
+},
 "greenhouse:ujet:4736897005": {
 "classes": [],
 "clearance": null,
@@ -25208,6 +25230,19 @@
 "yoe_general": [
 1.0,
 1.0
+],
+"yoe_specific": []
+},
+"oracle:eimy.fa.us6.oraclecloud.com:54922": {
+"classes": [],
+"clearance": null,
+"degree": "BS/MS",
+"ng_text": "",
+"seen": "2026-12-30",
+"v": 1,
+"yoe_general": [
+4.0,
+3.0
 ],
 "yoe_specific": []
 },

@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 593 open roles (511 listed below) · 23 new this week
+### 592 open roles (511 listed below) · 22 new this week
 
-5,476 employers tracked · data as of Dec 30, 2026 at 07:24 UTC
+5,476 employers tracked · data as of Dec 30, 2026 at 15:18 UTC
 
-[New Grad: 171](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 95](#section-level) · [Entry level (posting): 144](#section-text) · [Hardware: 171](#section-hardware)
+[New Grad: 171](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 95](#section-level) · [Entry level (posting): 143](#section-text) · [Hardware: 171](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 139 · New Grad 2026: 24 · Not stated: 439_
+_Graduating class named by the employer: New Grad 2027: 139 · New Grad 2026: 24 · Not stated: 438_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -649,6 +649,7 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 
 | Company | Role | Closed |
 |---|---|---|
+| SpaceX | Reliability Engineer, Data Center Infrastructure | 2026-12-30 |
 | Accenture | Associate Software Engineer-Hire-to-Train Program (Pega) | 2026-12-30 |
 | ALTEN Mexico | Junior Hardware Engineer (Secteur Automobile) | 2026-12-30 |
 | ALTEN Mexico | Junior Test & Validation system engineer (Embedded Systems) | 2026-12-30 |
@@ -688,7 +689,6 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | Edgehog Trading | Graduate Quantitative Trader | 2026-12-22 |
 | City and County of San Francisco | Project & Data Analyst (1822), GovOps Contracting & Procurement Reform Team, Office of the City Administrator | 2026-12-21 |
 | NewsBreak | Applied AI Engineer, Advertising Agents (New Grad) | 2026-12-20 |
-| Renesas Electronics | Associate Validation Engineer | 2026-12-19 |
 
 </details>
 
@@ -707,7 +707,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,268 of 5,863 registered boards returned successfully across 12 ATS platforms (80% of boards attempted, 72% of the full registry) · completed in 1204.3s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,248 of 5,863 registered boards returned successfully across 12 ATS platforms (82% of boards attempted, 73% of the full registry) · completed in 1189.8s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
