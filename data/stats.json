@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T00:38:18Z",
-  "fetched_at": "2026-12-30T00:38:18Z",
-  "duration_seconds": 1115.3,
+  "generated_at": "2026-12-30T07:24:46Z",
+  "fetched_at": "2026-12-30T07:24:46Z",
+  "duration_seconds": 1204.3,
   "companies_total": 5863,
   "companies_by_source": {
     "greenhouse": 1276,
@@ -17,30 +17,30 @@
     "breezy": 26,
     "eightfold": 1
   },
-  "quarantined": 463,
-  "rotated_out_this_run": 1388,
-  "fetched_ok": 3245,
-  "fetch_errors": 767,
+  "quarantined": 473,
+  "rotated_out_this_run": 1338,
+  "fetched_ok": 3268,
+  "fetch_errors": 784,
   "errors_by_source": {
-    "workday": 694,
-    "greenhouse": 58,
-    "ashby": 5,
-    "workable": 9,
-    "lever": 1
+    "workday": 744,
+    "ashby": 1,
+    "lever": 1,
+    "workable": 4,
+    "greenhouse": 34
   },
   "turned_away_by_source": {
-    "workday": 694
+    "workday": 743
   },
-  "fetch_success_rate": 0.809,
-  "fetch_success_rate_registry": 0.725,
-  "snapshots_complete": 3177,
+  "fetch_success_rate": 0.807,
+  "fetch_success_rate_registry": 0.722,
+  "snapshots_complete": 3200,
   "snapshots_partial": 68,
   "partial_by_reason": {
     "result-cap": 68
   },
   "degraded_fetches": 0,
-  "roles_matched": 574,
-  "dropped_stale_unstated": 6864,
+  "roles_matched": 575,
+  "dropped_stale_unstated": 6928,
   "dropped_other_class": 0,
   "roles_cycle_inferred": 439,
   "roles_by_tier": {
@@ -95,9 +95,9 @@
   "new_this_run": 0,
   "open_total": 593,
   "detection_latency": {
-    "median_minutes": 197.6,
+    "median_minutes": 175.6,
     "p95_minutes": 4256.1,
-    "sample_size": 16,
+    "sample_size": 15,
     "window_days": 7,
     "basis": "roles published in the window with an exact source timestamp"
   },
@@ -105,15 +105,15 @@
     "median_days": 35,
     "sample_size": 81
   },
-  "workday_shard": 2,
+  "workday_shard": 0,
   "workday_shards": 3,
   "screening": {
-    "screen_fetched": 13,
+    "screen_fetched": 7,
     "screen_deferred": 0,
-    "screen_rejected": 2491,
+    "screen_rejected": 2521,
     "screen_kept": 213,
     "screen_failed": 0,
     "final_rejected": 23
   },
-  "rendered_at": "2026-12-30T00:38:18Z"
+  "rendered_at": "2026-12-30T07:24:46Z"
 }
