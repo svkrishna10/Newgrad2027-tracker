@@ -5,7 +5,7 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-30T21:30:37Z</updated>
+  <updated>2026-12-31T02:12:04Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
   <entry>
     <id>urn:newgrad-engine:amazon:amazon:10595517</id>
@@ -16,20 +16,20 @@
     <summary>Engineer I · asks 1+ yr · Software · Seattle, Washington, USA · Java, JavaScript, Swift, Kotlin, AWS · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:rippling:loop:a093ba53-8fd1-4b30-b44b-624e3c285e16</id>
-    <title>Loop: 2027 New Grad | AI Software Engineer (Chicago)</title>
-    <link href="https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16"/>
-    <updated>2026-12-30T21:30:37Z</updated>
-    <category term="New Grad"/>
-    <summary>New Grad · Class of 2027 · ML/AI &amp; Research · Chicago, IL</summary>
-  </entry>
-  <entry>
     <id>urn:newgrad-engine:rippling:loop:533fb89e-0bd4-46d9-aaed-63c0391a9ee2</id>
     <title>Loop: 2027 New Grad | AI Software Engineer (NY)</title>
     <link href="https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2"/>
     <updated>2026-12-30T21:30:37Z</updated>
     <category term="New Grad"/>
     <summary>New Grad · Class of 2027 · ML/AI &amp; Research · New York, NY</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:rippling:loop:a093ba53-8fd1-4b30-b44b-624e3c285e16</id>
+    <title>Loop: 2027 New Grad | AI Software Engineer (Chicago)</title>
+    <link href="https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16"/>
+    <updated>2026-12-30T21:30:37Z</updated>
+    <category term="New Grad"/>
+    <summary>New Grad · Class of 2027 · ML/AI &amp; Research · Chicago, IL</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:rippling:loop:c1fe1348-1e2e-4678-85d9-8d4c6bca498c</id>
