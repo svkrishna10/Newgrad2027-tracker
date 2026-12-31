@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T02:12:04Z",
- "fetched_at": "2026-12-31T02:12:04Z",
- "duration_seconds": 1183.5,
+ "generated_at": "2026-12-31T09:31:00Z",
+ "fetched_at": "2026-12-31T09:31:00Z",
+ "duration_seconds": 1213.1,
  "companies_total": 5866,
  "companies_by_source": {
   "greenhouse": 1276,
@@ -18,40 +18,41 @@
   "eightfold": 1
  },
  "quarantined": 472,
- "rotated_out_this_run": 1339,
- "fetched_ok": 3230,
- "fetch_errors": 825,
+ "rotated_out_this_run": 1437,
+ "fetched_ok": 3265,
+ "fetch_errors": 692,
  "errors_by_source": {
-  "workday": 743,
-  "greenhouse": 72,
-  "workable": 10
+  "workday": 642,
+  "greenhouse": 45,
+  "workable": 4,
+  "ashby": 1
  },
  "turned_away_by_source": {
-  "workday": 743
+  "workday": 640
  },
- "fetch_success_rate": 0.797,
- "fetch_success_rate_registry": 0.713,
- "snapshots_complete": 3162,
+ "fetch_success_rate": 0.825,
+ "fetch_success_rate_registry": 0.737,
+ "snapshots_complete": 3197,
  "snapshots_partial": 68,
  "partial_by_reason": {
   "result-cap": 68
  },
  "degraded_fetches": 0,
- "roles_matched": 550,
- "dropped_stale_unstated": 6877,
+ "roles_matched": 570,
+ "dropped_stale_unstated": 6925,
  "dropped_other_class": 0,
  "roles_cycle_inferred": 435,
  "roles_by_tier": {
-  "new_grad": 228,
-  "level": 130,
+  "new_grad": 229,
+  "level": 129,
   "text": 218,
   "program": 14
  },
  "roles_by_category": {
   "Software": 196,
   "Infra & Cloud": 24,
-  "Hardware & Silicon": 171,
-  "Data & Analytics": 38,
+  "Hardware & Silicon": 172,
+  "Data & Analytics": 37,
   "Embedded & Firmware": 26,
   "Security": 26,
   "ML/AI & Research": 75,
@@ -62,10 +63,10 @@
  "roles_with_clearance": 67,
  "roles_by_source": {
   "amazon": 18,
-  "ashby": 76,
+  "ashby": 77,
   "breezy": 9,
   "greenhouse": 327,
-  "lever": 42,
+  "lever": 41,
   "oracle": 71,
   "recruitee": 1,
   "rippling": 7,
@@ -90,28 +91,28 @@
  "enriched_this_run": 157,
  "enrichment_detail_fetches": 10,
  "purged_this_run": 0,
- "new_this_run": 0,
+ "new_this_run": 1,
  "open_total": 590,
  "detection_latency": {
-  "median_minutes": 175.6,
+  "median_minutes": 197.6,
   "p95_minutes": 886.5,
-  "sample_size": 11,
+  "sample_size": 12,
   "window_days": 7,
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 35.5,
-  "sample_size": 88
+  "median_days": 35,
+  "sample_size": 89
  },
- "workday_shard": 0,
+ "workday_shard": 1,
  "workday_shards": 3,
  "screening": {
-  "screen_fetched": 3,
+  "screen_fetched": 2,
   "screen_deferred": 0,
-  "screen_rejected": 2461,
-  "screen_kept": 205,
+  "screen_rejected": 2507,
+  "screen_kept": 207,
   "screen_failed": 0,
   "final_rejected": 23
  },
- "rendered_at": "2026-12-31T02:12:04Z"
+ "rendered_at": "2026-12-31T09:31:00Z"
 }

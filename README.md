@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 590 open roles (509 listed below) · 22 new this week
+### 590 open roles (509 listed below) · 23 new this week
 
-5,477 employers tracked · data as of Dec 31, 2026 at 02:12 UTC
+5,477 employers tracked · data as of Dec 31, 2026 at 09:31 UTC
 
-[New Grad: 173](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 95](#section-level) · [Entry level (posting): 139](#section-text) · [Hardware: 171](#section-hardware)
+[New Grad: 173](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 94](#section-level) · [Entry level (posting): 139](#section-text) · [Hardware: 172](#section-hardware)
 
 _Graduating class named by the employer: New Grad 2027: 140 · New Grad 2026: 24 · Not stated: 435_
 
@@ -247,7 +247,7 @@ _Structured programs for recent graduates: graduate schemes, rotational and deve
 
 <a id="section-level"></a>
 
-## 🟢 Entry Level: Level I · Associate · Junior  (92)
+## 🟢 Entry Level: Level I · Associate · Junior  (91)
 
 _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, Junior Developer) and the posting doesn't ask for 3+ years. Open to new grads in practice, though not exclusively for them._
 
@@ -268,7 +268,6 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | EXL | Junior Developer | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855) | United States | Junior · asks 0 yrs | Dec 17, 2026 |
 | Sherwin-Williams ✓ | Associate Full Stack Application Developer - Industrial Automation | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) | Cleveland, OH, United States | Associate Full Stack · asks 2+ yrs | Dec 17, 2026 |
 | TransPerfect | Junior Frontend Engineer (Only Open in Myrtle Beach) 🆕 | [Apply](https://transperfect.com/o/junior-frontend-engineer-only-open-in-myrtle-beach-1) | Myrtle Beach +2 more | Junior | Dec 16, 2026 |
-| Protective Life | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance | [Apply](https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0) | New York Metropolitan Area | Associate Data · asks 1.5+ yrs | Dec 16, 2026 |
 | Amazon ✓ | Security Engineer I, RTA Security Engineering | [Apply](https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering) | Seattle, Washington, USA | Engineer I | Dec 16, 2026 |
 | Shield AI | Junior 3D Graphics Software Engineer - KS | [Apply](https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a) | Overland Park, KS, US | Junior | Dec 15, 2026 |
 | Keenfinity | Associate Firmware Engineer | [Apply](https://jobs.smartrecruiters.com/Keenfinity/744000167041429) | Fairport, NY, United States (Hybrid) | Associate Firmware · asks 1+ yr | Dec 14, 2026 |
@@ -494,7 +493,7 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | Voyager Technologies | Electrical Integration and Test Engineer I | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4555390009) | Pittsburgh, PA | Engineer I · asks 2+ yrs | Dec 21, 2026 |
 | WSP | Electrical Engineering (Power Generation) - Summer 2027 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401) | Oradell, NJ, United States | Posting: "graduation date" · Class of 2027 | Dec 21, 2026 |
 | Avery Dennison ✓ | Test Engineer I | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000168306736) | Little Rock, AR, United States (Hybrid) | Engineer I · asks 2+ yrs | Dec 21, 2026 |
-| Tutor Intelligence | Electrical Engineer, Robotics (Early Career) | [Apply](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1) | Watertown, MA | Early Career | Dec 20, 2026 |
+| Tutor Intelligence | Electrical Engineer, Robotics (Early Career) 🆕 _(2 openings)_ | [Apply](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1) [#2](https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611) | Watertown, MA | Early Career | Dec 20, 2026 |
 | Aurora Innovation ✓ | Systems Test Engineer I | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f) | Pittsburgh, PA | Engineer I · asks 1+ yr | Dec 18, 2026 |
 | Rocket Lab | Test Engineer I 🇺🇸 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8238645003) | Middle River, MD | Engineer I | Dec 18, 2026 |
 | WSP | Early Career Electrical Engineer- Summer 2027 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101519) | Lawrencevi​lle, NJ, United States | Early Career · Class of 2027 · asks 0 yrs | Dec 18, 2026 |
@@ -646,6 +645,7 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 
 | Company | Role | Closed |
 |---|---|---|
+| Protective Life | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance | 2026-12-31 |
 | Aurora Innovation | Software Engineer, Performance Engineering Optimization | 2026-12-31 |
 | DV Trading | 2027 Quantitative Trader Graduate (DV Equities) | 2026-12-31 |
 | Garner Health | Associate Applied Scientist | 2026-12-31 |
@@ -685,7 +685,6 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | Rhoda AI | Associate Electrical Hardware Engineer | 2026-12-22 |
 | Clera | AI Researcher / Engineer | 2026-12-22 |
 | Ellipsis Labs | Software Engineer - 2027 New Grads | 2026-12-22 |
-| Madhive | Software Engineer, Financial Systems | 2026-12-22 |
 
 </details>
 
@@ -704,7 +703,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,230 of 5,866 registered boards returned successfully across 12 ATS platforms (79% of boards attempted, 71% of the full registry) · completed in 1183.5s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 98% of open roles._
+_Engine (last run): 3,265 of 5,866 registered boards returned successfully across 12 ATS platforms (82% of boards attempted, 73% of the full registry) · completed in 1213.1s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 98% of open roles._
 
 ## How this list is built
 
