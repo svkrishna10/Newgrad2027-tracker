@@ -1,10 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "ashby:tutor-intelligence:a76329b0-b3bb-44bc-a682-84c858478611"
-    ],
-    "telegram": [
-      "ashby:tutor-intelligence:a76329b0-b3bb-44bc-a682-84c858478611"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
