@@ -5,8 +5,32 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-31T09:31:00Z</updated>
+  <updated>2026-12-31T17:47:08Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:amazon:amazon:10627335</id>
+    <title>Amazon: Cloud Hardware Engineer, AWS - Early Career (2027)</title>
+    <link href="https://www.amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027"/>
+    <updated>2026-12-31T17:47:08Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Class of 2027 · Hardware &amp; Silicon · Seattle, Washington, USA · Python, MATLAB · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:karmanspacedefense:4513581009</id>
+    <title>Karman Space &amp; Defense: Electrical Engineer I 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/karmanspacedefense/jobs/4513581009"/>
+    <updated>2026-12-31T17:47:08Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · asks 0 yrs · Hardware &amp; Silicon · Seattle, Washington · Python, C++, C#, MATLAB, Verilog · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:ashby:tutor-intelligence:a76329b0-b3bb-44bc-a682-84c858478611</id>
+    <title>Tutor Intelligence: Electrical Engineer, Robotics (Early Career)</title>
+    <link href="https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611"/>
+    <updated>2026-12-31T09:31:00Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Career · Hardware &amp; Silicon · Watertown, MA · $115K – $135K • Plus equity.</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:amazon:amazon:10595517</id>
     <title>Amazon: Software Development Engineer I</title>
@@ -203,9 +227,9 @@
     <id>urn:newgrad-engine:greenhouse:capstoneinvestmentadvisors:8998891002</id>
     <title>Capstone Investment Advisors: 2027 - Software Engineer, Digital Transformation</title>
     <link href="https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002"/>
-    <updated>2026-12-23T17:28:36Z</updated>
+    <updated>2026-12-31T17:47:08Z</updated>
     <category term="New Grad"/>
-    <summary>2027 in title · Class of 2027 · asks 2+ yrs · Software · New York, New York · Python, Java, C++</summary>
+    <summary>2027 in title · Class of 2027 · asks 2+ yrs · Software · New York, New York · Python, Java, C++ · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:lever:datalabusa:48aee321-77e5-41f2-b847-06274c190c28</id>
@@ -403,9 +427,9 @@
     <id>urn:newgrad-engine:ashby:tutor-intelligence:ce897be6-e6e5-417f-990f-1021f2e534e1</id>
     <title>Tutor Intelligence: Electrical Engineer, Robotics (Early Career)</title>
     <link href="https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1"/>
-    <updated>2026-12-21T21:56:11Z</updated>
+    <updated>2026-12-31T17:47:08Z</updated>
     <category term="New Grad"/>
-    <summary>2 openings · Early Career · Hardware &amp; Silicon · Watertown, MA · $115K – $135K • Plus equity.</summary>
+    <summary>Early Career · Hardware &amp; Silicon · Watertown, MA · $115K – $135K • Plus equity. · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:mw-tech-grad:8636830002</id>
@@ -760,14 +784,6 @@
     <summary>Associate Full Stack · asks 2+ yrs · Software · Cleveland, OH, United States · Python, Java, C++, Ruby, Git · H-1B track record: ~94 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:smartrecruiters:RenesasElectronics:744000167681699</id>
-    <title>Renesas Electronics: Associate Validation Engineer</title>
-    <link href="https://jobs.smartrecruiters.com/RenesasElectronics/744000167681699"/>
-    <updated>2026-12-19T14:50:13Z</updated>
-    <category term="Entry level"/>
-    <summary>Associate Validation · Hardware &amp; Silicon · San Jose, CALIFORNIA, United States · Python, C++ · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:newgrad-engine:amazon:amazon:10631544</id>
     <title>Amazon: Security Engineer I, RTA Security Engineering</title>
     <link href="https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering"/>
@@ -790,21 +806,5 @@
     <updated>2026-12-17T01:20:12Z</updated>
     <category term="From posting"/>
     <summary>2 openings · Posting asks 1+ yr · Software · Menlo Park, CA · $165.131k–$189.9k/yr · Python, Java, Go, Kotlin, Scala</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:robinhood:8477149</id>
-    <title>Robinhood: Data Scientist Product, Corporate Strategy</title>
-    <link href="https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&amp;gh_jid=8477149"/>
-    <updated>2026-12-17T01:20:12Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Data &amp; Analytics · Menlo Park, CA · $79.269k–$91.159k/yr · Python, SQL, Tableau</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:smartrecruiters:MissionCriticalGroup:3743990017495066</id>
-    <title>Mission Critical Group: Electrical Engineer</title>
-    <link href="https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017495066"/>
-    <updated>2026-12-17T01:20:12Z</updated>
-    <category term="From posting"/>
-    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Bay Saint Louis, Mississippi, United States</summary>
   </entry>
 </feed>

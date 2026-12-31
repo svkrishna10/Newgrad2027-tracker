@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T09:31:00Z",
- "data_as_of": "2026-12-31T09:31:00Z",
- "rendered_at": "2026-12-31T09:31:00Z",
+ "generated_at": "2026-12-31T17:47:08Z",
+ "data_as_of": "2026-12-31T17:47:08Z",
+ "rendered_at": "2026-12-31T17:47:08Z",
  "cycle": "New Grad 2027",
  "source": "https://github.com/svkrishna10/Newgrad2027-tracker",
  "companies": [
@@ -937,25 +937,6 @@
    }
   },
   {
-   "company": "Capstone Investment Advisors",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-23",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-23",
-   "days_until": -8,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "New Grad 2027",
-    "observed_on": "2026-12-23"
-   }
-  },
-  {
    "company": "Databricks",
    "last_cycle_posted": "",
    "posted_on": "2026-12-23",
@@ -1199,6 +1180,25 @@
     "type": "engine-observed",
     "cycle": "New Grad 2027",
     "observed_on": "2026-12-02"
+   }
+  },
+  {
+   "company": "Capstone Investment Advisors",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": -8,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "New Grad 2027",
+    "observed_on": "2026-12-23"
    }
   }
  ],
