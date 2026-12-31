@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T17:47:08Z",
- "fetched_at": "2026-12-31T17:47:08Z",
- "duration_seconds": 1173.9,
+ "generated_at": "2026-12-31T23:07:14Z",
+ "fetched_at": "2026-12-31T23:07:14Z",
+ "duration_seconds": 1169.9,
  "companies_total": 5879,
  "companies_by_source": {
   "greenhouse": 1280,
@@ -17,45 +17,48 @@
   "breezy": 27,
   "eightfold": 1
  },
- "quarantined": 483,
- "rotated_out_this_run": 1389,
- "fetched_ok": 3255,
- "fetch_errors": 752,
+ "quarantined": 462,
+ "rotated_out_this_run": 1342,
+ "fetched_ok": 3241,
+ "fetch_errors": 834,
  "errors_by_source": {
-  "workday": 698,
-  "greenhouse": 54
+  "workday": 744,
+  "greenhouse": 75,
+  "ashby": 7,
+  "lever": 1,
+  "workable": 7
  },
  "turned_away_by_source": {
-  "workday": 697
+  "workday": 744
  },
- "fetch_success_rate": 0.812,
- "fetch_success_rate_registry": 0.725,
- "snapshots_complete": 3187,
+ "fetch_success_rate": 0.795,
+ "fetch_success_rate_registry": 0.714,
+ "snapshots_complete": 3173,
  "snapshots_partial": 68,
  "partial_by_reason": {
   "result-cap": 68
  },
  "degraded_fetches": 0,
- "roles_matched": 564,
- "dropped_stale_unstated": 6884,
+ "roles_matched": 573,
+ "dropped_stale_unstated": 6922,
  "dropped_other_class": 0,
- "roles_cycle_inferred": 435,
+ "roles_cycle_inferred": 437,
  "roles_by_tier": {
-  "new_grad": 228,
+  "new_grad": 229,
   "level": 130,
-  "text": 218,
+  "text": 219,
   "program": 14
  },
  "roles_by_category": {
-  "Software": 195,
+  "Software": 194,
   "Infra & Cloud": 24,
-  "Hardware & Silicon": 173,
+  "Hardware & Silicon": 174,
   "Data & Analytics": 37,
   "Embedded & Firmware": 26,
   "Security": 26,
-  "ML/AI & Research": 75,
+  "ML/AI & Research": 76,
   "Solutions & Forward Deployed": 8,
-  "Quant": 23,
+  "Quant": 24,
   "QA & Test": 3
  },
  "roles_with_clearance": 67,
@@ -63,9 +66,9 @@
   "amazon": 19,
   "ashby": 76,
   "breezy": 9,
-  "greenhouse": 327,
+  "greenhouse": 328,
   "lever": 41,
-  "oracle": 71,
+  "oracle": 72,
   "recruitee": 1,
   "rippling": 7,
   "smartrecruiters": 29,
@@ -74,43 +77,43 @@
  "roles_by_cycle": {
   "New Grad 2026": 24,
   "New Grad 2027": 140,
-  "Not stated": 435
+  "Not stated": 437
  },
  "roles_by_region": {
-  "US": 590
+  "US": 592
  },
  "sponsorship_counts": {
   "citizens-only": 74,
-  "unknown": 448,
+  "unknown": 449,
   "offers": 9,
-  "no-sponsorship": 59
+  "no-sponsorship": 60
  },
  "posted_date_coverage": 0.988,
- "enriched_this_run": 158,
- "enrichment_detail_fetches": 10,
+ "enriched_this_run": 160,
+ "enrichment_detail_fetches": 12,
  "purged_this_run": 0,
- "new_this_run": 2,
- "open_total": 590,
+ "new_this_run": 3,
+ "open_total": 592,
  "detection_latency": {
-  "median_minutes": 197.6,
+  "median_minutes": 224.4,
   "p95_minutes": 886.5,
-  "sample_size": 12,
+  "sample_size": 14,
   "window_days": 7,
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 35.0,
-  "sample_size": 90
+  "median_days": 35,
+  "sample_size": 91
  },
- "workday_shard": 2,
+ "workday_shard": 0,
  "workday_shards": 3,
  "screening": {
-  "screen_fetched": 6,
+  "screen_fetched": 11,
   "screen_deferred": 0,
-  "screen_rejected": 2504,
-  "screen_kept": 206,
+  "screen_rejected": 2509,
+  "screen_kept": 209,
   "screen_failed": 0,
-  "final_rejected": 21
+  "final_rejected": 23
  },
- "rendered_at": "2026-12-31T17:47:08Z"
+ "rendered_at": "2026-12-31T23:07:14Z"
 }

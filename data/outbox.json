@@ -1,6 +1,14 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "oracle:edel.fa.us2.oraclecloud.com:25587",
+      "greenhouse:headlandstechnologiesllc:4573515009",
+      "greenhouse:spacex:9003873002"
+    ],
+    "telegram": [
+      "oracle:edel.fa.us2.oraclecloud.com:25587",
+      "greenhouse:headlandstechnologiesllc:4573515009",
+      "greenhouse:spacex:9003873002"
+    ]
   }
 }

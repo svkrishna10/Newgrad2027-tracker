@@ -5,8 +5,32 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2026-12-31T17:47:08Z</updated>
+  <updated>2026-12-31T23:07:14Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:oracle:edel.fa.us2.oraclecloud.com:25587</id>
+    <title>Fortinet: Early Careers: Applied AI Engineer 🛂</title>
+    <link href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587"/>
+    <updated>2026-12-31T23:07:14Z</updated>
+    <category term="New Grad"/>
+    <summary>Early Careers · ML/AI &amp; Research · Sunnyvale, CA, United States · Python, C++, LLMs, PostgreSQL · sponsorship: no-sponsorship · H-1B track record: ~245 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:headlandstechnologiesllc:4573515009</id>
+    <title>Headlands Tech Holdings: Quantitative Researcher (Math PhD)</title>
+    <link href="https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4573515009"/>
+    <updated>2026-12-31T23:07:14Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "New Grad" · Quant · Amsterdam; Chicago; London; New York; Singapore</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:greenhouse:spacex:9003873002</id>
+    <title>SpaceX: Integration &amp; Test Engineer (Composites Test)</title>
+    <link href="https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002"/>
+    <updated>2026-12-31T23:07:14Z</updated>
+    <category term="From posting"/>
+    <summary>Posting asks 1+ yr · Hardware &amp; Silicon · Hawthorne, CA · Python, JavaScript, HTML/CSS</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:amazon:amazon:10627335</id>
     <title>Amazon: Cloud Hardware Engineer, AWS - Early Career (2027)</title>
@@ -269,7 +293,7 @@
     <link href="https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d"/>
     <updated>2026-12-22T22:40:44Z</updated>
     <category term="New Grad"/>
-    <summary>New Grad · Class of 2027 · QA &amp; Test · San Diego, CA, US · $77.2K – $115.8K · Python, Computer Vision, Docker, Linux, Git</summary>
+    <summary>New Grad · Class of 2027 · QA &amp; Test · San Diego, CA, US · $108K – $160K · Python, Computer Vision, Docker, Linux, Git</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:boomilp:6303431004</id>
@@ -736,14 +760,6 @@
     <summary>Posting: "no experience required" · Hardware &amp; Silicon · Austin, Texas, United States · Python, C++, Bash, Linux, Verilog · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
-    <id>urn:newgrad-engine:greenhouse:clear:8486476</id>
-    <title>CLEAR: Data Engineer I</title>
-    <link href="https://job-boards.greenhouse.io/clear/jobs/8486476"/>
-    <updated>2026-12-18T02:21:16Z</updated>
-    <category term="Entry level"/>
-    <summary>Engineer I · asks 0 yrs · Data &amp; Analytics · New York, NY, United States · Python, SQL, dbt, Snowflake · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:newgrad-engine:oracle:efds.fa.em5.oraclecloud.com:75396</id>
     <title>Ford Motor Company: Electronics Hardware Engineer – Failure Analysis</title>
     <link href="https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75396"/>
@@ -790,21 +806,5 @@
     <updated>2026-12-17T01:20:12Z</updated>
     <category term="Entry level"/>
     <summary>Engineer I · Security · Seattle, Washington, USA · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:castelioncorporation:4557418009</id>
-    <title>Castelion: Junior Avionics Test Engineer</title>
-    <link href="https://job-boards.greenhouse.io/castelioncorporation/jobs/4557418009"/>
-    <updated>2026-12-17T01:20:12Z</updated>
-    <category term="Entry level"/>
-    <summary>Junior · asks 2+ yrs · Hardware &amp; Silicon · Torrance, CA · Python, C++</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:greenhouse:robinhood:8469139</id>
-    <title>Robinhood: Software Engineer</title>
-    <link href="https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&amp;gh_jid=8469139"/>
-    <updated>2026-12-17T01:20:12Z</updated>
-    <category term="From posting"/>
-    <summary>2 openings · Posting asks 1+ yr · Software · Menlo Park, CA · $165.131k–$189.9k/yr · Python, Java, Go, Kotlin, Scala</summary>
   </entry>
 </feed>
