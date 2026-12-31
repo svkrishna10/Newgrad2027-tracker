@@ -1,12 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "amazon:amazon:10627335",
-      "greenhouse:karmanspacedefense:4513581009"
-    ],
-    "telegram": [
-      "amazon:amazon:10627335",
-      "greenhouse:karmanspacedefense:4513581009"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
