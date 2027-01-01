@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 592 open roles (509 listed below) · 27 new this week
+### 587 open roles (505 listed below) · 27 new this week
 
-5,487 employers tracked · data as of Dec 31, 2026 at 23:07 UTC
+5,487 employers tracked · data as of Jan 01, 2027 at 12:48 UTC
 
-[New Grad: 173](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 94](#section-level) · [Entry level (posting): 139](#section-text) · [Hardware: 174](#section-hardware)
+[New Grad: 173](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 95](#section-level) · [Entry level (posting): 136](#section-text) · [Hardware: 171](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 140 · New Grad 2026: 24 · Not stated: 437_
+_Graduating class named by the employer: New Grad 2027: 140 · New Grad 2026: 24 · Not stated: 432_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -246,7 +246,7 @@ _Structured programs for recent graduates: graduate schemes, rotational and deve
 
 <a id="section-level"></a>
 
-## 🟢 Entry Level: Level I · Associate · Junior  (91)
+## 🟢 Entry Level: Level I · Associate · Junior  (92)
 
 _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, Junior Developer) and the posting doesn't ask for 3+ years. Open to new grads in practice, though not exclusively for them._
 
@@ -308,6 +308,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | Pendo | Associate Security Engineer | [Apply](https://job-boards.greenhouse.io/pendo/jobs/8940085002) | Raleigh, NC | Associate Security | Nov 23, 2026 |
 | CWILL | TrackingMore R&D Trainee - Full-Stack Engineer (Backend) - Bilingual Mandarin | [Apply](https://apply.workable.com/cwill-us/j/D6136D8314/) | cary +2 more | Trainee · Class of 2026 | Nov 23, 2026 |
 | Accenture ✓ | ServiceNow Jr. Developer (O&M) 🇺🇸 🔒 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4707684006?gh_jid=4707684006) | Herndon, VA | Jr. · asks 2+ yrs | Nov 20, 2026 |
+| Redwood Credit Union | DevOps Engineer I | [Apply](https://jobs.lever.co/redwoodcu/69c327df-2541-4395-b14a-2f66d3236bf4) | Napa, California | Engineer I · asks 3+ yrs | Nov 19, 2026 |
 | Integra FEC | Junior Data Scientist 🛂 | [Apply](https://job-boards.greenhouse.io/integra/jobs/5487065008) | Austin, Texas | Junior | Nov 18, 2026 |
 | CWILL | AI Agent R&D Trainee - Full-Stack Engineer - Bilingual Mandarin | [Apply](https://apply.workable.com/cwill-us/j/1BC6285A3C/) | cary +2 more | Trainee · Class of 2026 | Nov 18, 2026 |
 | Navaide | Power Platform Developer, Junior | [Apply](https://navaide.breezy.hr/p/a45b6e022f0e-power-platform-developer-junior) | San Diego, CA | Junior | Nov 17, 2026 |
@@ -346,7 +347,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 
 <a id="section-text"></a>
 
-## 📄 Entry Level by Posting: the posting asks for little or no experience  (119)
+## 📄 Entry Level by Posting: the posting asks for little or no experience  (117)
 
 _The title says nothing about level, but the posting itself asks for at most 1 year of experience (or explicitly welcomes recent graduates). Read once from the posting text and cited in the last column._
 
@@ -469,12 +470,10 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 | Castelion | Flight Software Engineer (All Levels) 🔒 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386832009) | Torrance, CA | Posting: "early-career engineers" | Sep 07, 2026 |
 | Accenture ✓ | Appian Developer 🇺🇸 🔒 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4711282006?gh_jid=4711282006) | Washington, DC | Posting asks 1+ yr | Sep 04, 2026 |
 | Valinor | Full-Stack Software Engineer, C2 & Tactical Integration 🔒 | [Apply](https://jobs.ashbyhq.com/valinor/c2fbf6c0-fa83-4f51-885d-3ac09eb1e80e) | Cookeville, TN | Posting asks 1+ yr | Sep 03, 2026 |
-| UtiliSave 🆁 | Forensic Regulatory Data Analyst 🛂 | [Apply](https://apply.workable.com/utilisave-llc-1/j/9ED27658CC/) | New York +3 more | Posting asks 1+ yr | Sep 02, 2026 |
-| Handshake | Forward Deployed Engineer, Enterprise AI | [Apply](https://jobs.ashbyhq.com/handshake/c91b7ebf-2c69-4d91-809d-a30ea0b9dc18) | San Francisco, CA | Posting asks 1+ yr | Sep 02, 2026 |
 
 <a id="section-hardware"></a>
 
-## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (128)
+## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (125)
 
 _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence level above, kept together for EE/CE grads._
 
@@ -595,9 +594,6 @@ _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence l
 | Castelion | Electrical Engineer 🔒 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4395018009) | Allen, TX | Posting: "early-career engineer" | Sep 07, 2026 |
 | Mach Industries | RF Engineer 🛂 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4394986009) | Huntington Beach +2 more | Posting asks 1+ yr | Sep 03, 2026 |
 | Arcadis | Entry-Level Electrical Engineer (Power) | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43843) | Columbus +11 more | Entry-Level · asks 0 yrs | Sep 03, 2026 |
-| Mach Industries | Flight Test Engineer 🛂 🔒 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4387970009) | Huntington Beach +2 more | Posting: "This is an entry-level" | Sep 02, 2026 |
-| Mach Industries | Electrical Engineer 🛂 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4393392009) | Huntington Beach +2 more | Posting asks 1+ yr | Sep 02, 2026 |
-| VAST | Avionics Test Engineer | [Apply](https://boards.greenhouse.io/vast/jobs/4708985006?gh_jid=4708985006) | Long Beach, California, United States | Posting asks 1+ yr | Sep 02, 2026 |
 | Hudson River Trading ✓ | Design Verification (DV) Engineer - 2027 Grads | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167806) | New York, NY, United States | 2027 Grads · Class of 2027 | Aug 31, 2026 |
 | Hudson River Trading ✓ | Hardware Design Engineer - 2027 Grads | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8167807) | New York, NY, United States | 2027 Grads · Class of 2027 | Aug 31, 2026 |
 | Freeform | Electrical Engineer (New Grad Summer 2027) | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895658003) | Los Angeles, CA (On-site) | New Grad · Class of 2027 | Aug 19, 2026 |
@@ -667,7 +663,6 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | DNV | Junior Software Developer | 2026-12-29 |
 | NOV | Associate Software Engineer - Pathway (June 2027 & January 2027) | 2026-12-29 |
 | Voyager Technologies | Electrical Hardware Engineer I | 2026-12-26 |
-| Redwood Credit Union | DevOps Engineer I | 2026-12-25 |
 | BNY | Associate, Full-Stack Engineer | 2026-12-25 |
 | Quantum Space | Flight Software Engineer I | 2026-12-24 |
 | Accenture | Cleared Junior Data Engineer | 2026-12-24 |
@@ -686,6 +681,7 @@ _Closed = two consecutive complete reads of the employer's board no longer retur
 | tastytrade | Junior Software Engineer | 2026-12-22 |
 | Anduril | Systems Test Engineer, IBCS-M | 2026-12-22 |
 | Rhoda AI | Associate Electrical Hardware Engineer | 2026-12-22 |
+| Clera | AI Researcher / Engineer | 2026-12-22 |
 
 </details>
 
@@ -704,7 +700,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,241 of 5,879 registered boards returned successfully across 12 ATS platforms (79% of boards attempted, 71% of the full registry) · completed in 1169.9s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 98% of open roles._
+_Engine (last run): 3,250 of 5,879 registered boards returned successfully across 12 ATS platforms (75% of boards attempted, 73% of the full registry) · completed in 1200.6s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 98% of open roles._
 
 ## How this list is built
 
