@@ -6,13 +6,13 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/svkrishna10/Newgrad2027-tracker/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/svkrishna10/Newgrad2027-tracker/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fsvkrishna10.github.io%2FNewgrad2027-tracker%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)
 
-### 587 open roles (505 listed below) · 27 new this week
+### 589 open roles (507 listed below) · 29 new this week
 
-5,487 employers tracked · data as of Jan 01, 2027 at 12:48 UTC
+5,490 employers tracked · data as of Jan 01, 2027 at 20:40 UTC
 
-[New Grad: 173](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 95](#section-level) · [Entry level (posting): 136](#section-text) · [Hardware: 171](#section-hardware)
+[New Grad: 173](#section-new-grad) · [Program: 12](#section-program) · [Entry level: 96](#section-level) · [Entry level (posting): 136](#section-text) · [Hardware: 172](#section-hardware)
 
-_Graduating class named by the employer: New Grad 2027: 140 · New Grad 2026: 24 · Not stated: 432_
+_Graduating class named by the employer: New Grad 2027: 140 · New Grad 2026: 24 · Not stated: 434_
 
 **[🖥️ Live dashboard](https://svkrishna10.github.io/Newgrad2027-tracker/)** · **[📡 RSS](https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml)** · **[⚙️ JSON API](https://svkrishna10.github.io/Newgrad2027-tracker/api/jobs.json)** · **[📊 CSV](data/newgrad.csv)**
 
@@ -31,7 +31,7 @@ Only about **1 in 50** entry-level tech postings says "new grad" in the title. T
 | 📄 **Reads the posting, not just the title** | A level-less title is listed only if its posting asks for at most 1 year(s) of experience or explicitly welcomes recent graduates. A *New Grad* title whose posting asks for 3+ years gets a ⚠️ instead of being hidden. |
 | 🧾 **Shows its evidence** | Every row's *Why it's here* column quotes the phrase that put it on the list, the graduating class when the employer named one, and the experience the posting asks for. |
 | 🛂 **Visa & clearance intel** | 🇺🇸 / 🛂 flags read from every posting, ✓ for employers with a real H-1B record (USCIS data), and 🔒 when a security clearance is required. |
-| ⚙️ **An engine, not a spreadsheet** | 5,879 job-board endpoints (5,487 employers) across 12 ATS platforms, polled automatically through GitHub Actions. Full source and tests in this repo. |
+| ⚙️ **An engine, not a spreadsheet** | 5,883 job-board endpoints (5,490 employers) across 12 ATS platforms, polled automatically through GitHub Actions. Full source and tests in this repo. |
 
 ## Scope
 
@@ -246,7 +246,7 @@ _Structured programs for recent graduates: graduate schemes, rotational and deve
 
 <a id="section-level"></a>
 
-## 🟢 Entry Level: Level I · Associate · Junior  (92)
+## 🟢 Entry Level: Level I · Associate · Junior  (93)
 
 _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, Junior Developer) and the posting doesn't ask for 3+ years. Open to new grads in practice, though not exclusively for them._
 
@@ -336,6 +336,7 @@ _The title names an entry rung (Engineer I, SDE I, Associate Software Engineer, 
 | Built Technologies | Innovation Software Engineer 1 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) | Nashville, Tennessee, United States | Engineer 1 · asks 0 yrs | Oct 30, 2026 |
 | Gelber Group | Associate Software Engineer / Software Engineer - Trading Integrations Team | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4724799006) | Chicago, IL | Associate Software · asks 1+ yr | Oct 26, 2026 |
 | Twitch | Software Engineer I - Engagement Growth | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8917377002) | San Francisco, CA | Engineer I | Oct 26, 2026 |
+| Ebfr | Software Engineer I 🇺🇸 🔒 🆕 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11710) | Hanover, MD, United States | Engineer I | Oct 12, 2026 |
 | Forge Nano | Software Engineer I | [Apply](https://forge-nano.breezy.hr/p/66630c61f7e4-software-engineer-i) | Thornton, CO | Engineer I | Oct 09, 2026 |
 | Eulerity | Associate Backend Engineer | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4718113006) | New York, New York | Associate Backend · asks 1+ yr | Sep 30, 2026 |
 | Laminar | Junior Software Engineer, Edge Platform | [Apply](https://jobs.lever.co/runlaminar/1112d528-3de4-4be2-b889-faa7f80381b6) | Boston, MA | Junior | Sep 24, 2026 |
@@ -473,12 +474,13 @@ _The title says nothing about level, but the posting itself asks for at most 1 y
 
 <a id="section-hardware"></a>
 
-## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (125)
+## 🔌 Hardware & Silicon (New Grad, NCG & Entry Level)  (126)
 
 _Chip, electronics, RF, FPGA/ASIC, validation and test roles at every evidence level above, kept together for EE/CE grads._
 
 | Company | Role | Apply | Location | Why it's here | Posted |
 |---|---|---|---|---|---|
+| Cummins ✓ | Electronic Systems Product Engineer - Calibration Tuning 🆕 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238) | Columbus, IN, United States | Posting: "early career profession​al" | Jan 01, 2027 |
 | SpaceX | Integration & Test Engineer (Composites Test) 🆕 | [Apply](https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002) | Hawthorne, CA | Posting asks 1+ yr | Dec 31, 2026 |
 | Tutor Intelligence | Electrical Engineer, Robotics (Early Career) 🆕 | [Apply](https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611) | Watertown, MA | Early Career | Dec 31, 2026 |
 | Relativity Space | Avionics Test Engineer I 🎓PhD | [Apply](https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002) | Long Beach, California, United States | Engineer I | Dec 29, 2026 |
@@ -700,7 +702,7 @@ New-grad roles posted per week, from each role's real published date, redrawn on
 
 A small Python engine reads public company hiring feeds directly, keeps the roles open to new graduates, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions.
 
-_Engine (last run): 3,250 of 5,879 registered boards returned successfully across 12 ATS platforms (75% of boards attempted, 73% of the full registry) · completed in 1200.6s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 98% of open roles._
+_Engine (last run): 3,188 of 5,883 registered boards returned successfully across 12 ATS platforms (78% of boards attempted, 71% of the full registry) · completed in 1198.0s · 68 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 98% of open roles._
 
 ## How this list is built
 

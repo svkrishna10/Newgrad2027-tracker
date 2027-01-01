@@ -5,8 +5,24 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2027-01-01T12:48:46Z</updated>
+  <updated>2027-01-01T20:40:00Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
+  <entry>
+    <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2443238</id>
+    <title>Cummins: Electronic Systems Product Engineer - Calibration Tuning</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238"/>
+    <updated>2027-01-01T20:40:00Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "early career professional" · Hardware &amp; Silicon · Columbus, IN, United States · C++ · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:ebfr.fa.us2.oraclecloud.com:11710</id>
+    <title>Ebfr: Software Engineer I 🇺🇸</title>
+    <link href="https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11710"/>
+    <updated>2027-01-01T20:40:00Z</updated>
+    <category term="Entry level"/>
+    <summary>Engineer I · Software · Hanover, MD, United States · Python, Java, C++, C#, React · sponsorship: citizens-only</summary>
+  </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:headlandstechnologiesllc:4573515009</id>
     <title>Headlands Tech Holdings: Quantitative Researcher (Math PhD)</title>
@@ -622,22 +638,6 @@
     <updated>2026-12-18T23:49:30Z</updated>
     <category term="New Grad"/>
     <summary>Early Career · Class of 2027 · asks 0 yrs · Hardware &amp; Silicon · Lawrenceville, NJ, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:lever:protective:cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0</id>
-    <title>Protective Life: Associate Data Engineer (Fabric, Power BI, SQL) – P&amp;C Specialty Insurance</title>
-    <link href="https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0"/>
-    <updated>2026-12-31T09:31:00Z</updated>
-    <category term="Entry level"/>
-    <summary>Associate Data · asks 1.5+ yrs · Data &amp; Analytics · New York Metropolitan Area · 70,000–110,000 USD/yr · SQL, Python, Azure, Snowflake · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:oracle:eofe.fa.us2.oraclecloud.com:84367</id>
-    <title>BNY: Associate, Full-Stack Engineer</title>
-    <link href="https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367"/>
-    <updated>2026-12-25T02:39:34Z</updated>
-    <category term="From posting"/>
-    <summary>Posting: "no experience required" · Software · Jersey City, NJ, United States · Java, C#, JavaScript, Node.js, Angular · status: closed</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com:10006243</id>

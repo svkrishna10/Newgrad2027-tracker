@@ -14693,7 +14693,7 @@
 "clearance": null,
 "degree": "PhD",
 "ng_text": "early-career engineers",
-"seen": "2026-12-24",
+"seen": "2027-01-01",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
@@ -24525,6 +24525,16 @@
 ],
 "yoe_specific": []
 },
+"oracle:ebfr.fa.us2.oraclecloud.com:11710": {
+"classes": [],
+"clearance": "Clearance",
+"degree": "BS",
+"ng_text": "",
+"seen": "2027-01-01",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
 "oracle:ebwh.fa.us2.oraclecloud.com:91780": {
 "classes": [],
 "clearance": null,
@@ -28479,6 +28489,16 @@
 "degree": null,
 "ng_text": "early career professional",
 "seen": "2026-12-14",
+"v": 1,
+"yoe_general": [],
+"yoe_specific": []
+},
+"oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2443238": {
+"classes": [],
+"clearance": null,
+"degree": "BS",
+"ng_text": "early career professional",
+"seen": "2027-01-01",
 "v": 1,
 "yoe_general": [],
 "yoe_specific": []
