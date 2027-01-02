@@ -1,10 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2443154"
-    ],
-    "telegram": [
-      "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2443154"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
