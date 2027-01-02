@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T01:49:34Z",
-  "fetched_at": "2027-01-02T01:49:34Z",
-  "duration_seconds": 1201.6,
+  "generated_at": "2027-01-02T08:38:22Z",
+  "fetched_at": "2027-01-02T08:38:22Z",
+  "duration_seconds": 1171.8,
   "companies_total": 5883,
   "companies_by_source": {
     "greenhouse": 1280,
@@ -17,30 +17,29 @@
     "breezy": 27,
     "eightfold": 1
   },
-  "quarantined": 467,
-  "rotated_out_this_run": 1343,
-  "fetched_ok": 3261,
-  "fetch_errors": 812,
+  "quarantined": 479,
+  "rotated_out_this_run": 1444,
+  "fetched_ok": 3237,
+  "fetch_errors": 723,
   "errors_by_source": {
-    "workday": 745,
-    "greenhouse": 54,
-    "ashby": 5,
-    "workable": 7,
-    "lever": 1
+    "workday": 645,
+    "ashby": 2,
+    "workable": 2,
+    "greenhouse": 74
   },
   "turned_away_by_source": {
-    "workday": 745
+    "workday": 645
   },
-  "fetch_success_rate": 0.801,
-  "fetch_success_rate_registry": 0.718,
-  "snapshots_complete": 3193,
+  "fetch_success_rate": 0.817,
+  "fetch_success_rate_registry": 0.729,
+  "snapshots_complete": 3169,
   "snapshots_partial": 68,
   "partial_by_reason": {
     "result-cap": 68
   },
   "degraded_fetches": 0,
-  "roles_matched": 563,
-  "dropped_stale_unstated": 6974,
+  "roles_matched": 562,
+  "dropped_stale_unstated": 6920,
   "dropped_other_class": 0,
   "roles_cycle_inferred": 431,
   "roles_by_tier": {
@@ -90,9 +89,9 @@
   },
   "posted_date_coverage": 0.988,
   "enriched_this_run": 156,
-  "enrichment_detail_fetches": 9,
+  "enrichment_detail_fetches": 10,
   "purged_this_run": 0,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "open_total": 586,
   "detection_latency": {
     "median_minutes": 224.4,
@@ -105,15 +104,15 @@
     "median_days": 35.0,
     "sample_size": 90
   },
-  "workday_shard": 0,
+  "workday_shard": 1,
   "workday_shards": 3,
   "screening": {
-    "screen_fetched": 3,
+    "screen_fetched": 1,
     "screen_deferred": 0,
-    "screen_rejected": 2469,
-    "screen_kept": 203,
+    "screen_rejected": 2465,
+    "screen_kept": 202,
     "screen_failed": 0,
-    "final_rejected": 21
+    "final_rejected": 23
   },
-  "rendered_at": "2027-01-02T01:49:34Z"
+  "rendered_at": "2027-01-02T08:38:22Z"
 }
