@@ -5,15 +5,15 @@
   <subtitle>New grad and entry-level tech roles, newest finds first.</subtitle>
   <link href="https://svkrishna10.github.io/Newgrad2027-tracker/feed.xml" rel="self"/>
   <link href="https://github.com/svkrishna10/Newgrad2027-tracker"/>
-  <updated>2027-01-01T20:40:00Z</updated>
+  <updated>2027-01-02T01:49:34Z</updated>
   <author><name>New Grad Engine</name><uri>https://github.com/svkrishna10/Newgrad2027-tracker</uri></author>
   <entry>
-    <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2443238</id>
-    <title>Cummins: Electronic Systems Product Engineer - Calibration Tuning</title>
-    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238"/>
-    <updated>2027-01-01T20:40:00Z</updated>
+    <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2443154</id>
+    <title>Cummins: Electronic Systems Product Engineer</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443154"/>
+    <updated>2027-01-02T01:49:34Z</updated>
     <category term="From posting"/>
-    <summary>Posting: "early career professional" · Hardware &amp; Silicon · Columbus, IN, United States · C++ · H-1B track record: ~917 approvals (FY2022–2023)</summary>
+    <summary>Posting: "early career professional" · Hardware &amp; Silicon · Shoreview, MN, United States · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:oracle:ebfr.fa.us2.oraclecloud.com:11710</id>
@@ -22,6 +22,14 @@
     <updated>2027-01-01T20:40:00Z</updated>
     <category term="Entry level"/>
     <summary>Engineer I · Software · Hanover, MD, United States · Python, Java, C++, C#, React · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:newgrad-engine:oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com:2443238</id>
+    <title>Cummins: Electronic Systems Product Engineer - Calibration Tuning</title>
+    <link href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238"/>
+    <updated>2027-01-01T20:40:00Z</updated>
+    <category term="From posting"/>
+    <summary>Posting: "early career professional" · Hardware &amp; Silicon · Columbus, IN, United States · C++ · H-1B track record: ~917 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:newgrad-engine:greenhouse:headlandstechnologiesllc:4573515009</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-17T14:26:48Z</updated>
     <category term="Entry level"/>
     <summary>Associate Full Stack · asks 2+ yrs · Software · Cleveland, OH, United States · Python, Java, C++, Ruby, Git · H-1B track record: ~94 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:newgrad-engine:amazon:amazon:10631544</id>
-    <title>Amazon: Security Engineer I, RTA Security Engineering</title>
-    <link href="https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering"/>
-    <updated>2026-12-17T01:20:12Z</updated>
-    <category term="Entry level"/>
-    <summary>Engineer I · Security · Seattle, Washington, USA · H-1B track record: ~23.1k approvals (FY2022–2023)</summary>
   </entry>
 </feed>
